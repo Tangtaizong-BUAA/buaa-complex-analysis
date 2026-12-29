@@ -1,0 +1,5007 @@
+[
+    {
+        "type": "text",
+        "text": "Topic 1 Notes Jeremy Orloff",
+        "text_level": 1,
+        "bbox": [
+            398,
+            89,
+            540,
+            126
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1 Complex algebra and the complex plane",
+        "text_level": 2,
+        "bbox": [
+            112,
+            157,
+            555,
+            178
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "We will start with a review of the basic algebra and geometry of complex numbers. Most likely you have encountered this previously in 18.03 or elsewhere.",
+        "bbox": [
+            111,
+            196,
+            825,
+            232
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1.1 Motivation",
+        "text_level": 2,
+        "bbox": [
+            114,
+            257,
+            254,
+            273
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "The equation $x^{2} = -1$ has no real solutions, yet we know that this equation arises naturally and we want to use its roots. So we make up a new symbol for the roots and call it a complex number.",
+        "bbox": [
+            111,
+            289,
+            825,
+            325
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Definition. The symbols $\\pm i$ will stand for the solutions to the equation $x^{2} = -1$ . We will call these new numbers complex numbers. We will also write",
+        "bbox": [
+            111,
+            330,
+            825,
+            364
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\sqrt {- 1} = \\pm i\n$$",
+        "text_format": "latex",
+        "bbox": [
+            428,
+            377,
+            513,
+            398
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Note: Engineers typically use $j$ while mathematicians and physicists use $i$ . We'll follow the mathematical custom in 18.04.",
+        "bbox": [
+            111,
+            412,
+            823,
+            446
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "The number $i$ is called an imaginary number. This is a historical term. These are perfectly valid numbers that don't happen to lie on the real number line. $^{1}$ We're going to look at the algebra, geometry and, most important for us, the exponentiation of complex numbers.",
+        "bbox": [
+            111,
+            452,
+            825,
+            503
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Before starting a systematic exposition of complex numbers, we'll work a simple example.",
+        "bbox": [
+            111,
+            510,
+            764,
+            527
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Example 1.1. Solve the equation $z^{2} + z + 1 = 0$ .",
+        "bbox": [
+            112,
+            532,
+            467,
+            549
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Solution: We can apply the quadratic formula to get",
+        "bbox": [
+            111,
+            556,
+            490,
+            573
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz = \\frac {- 1 \\pm \\sqrt {1 - 4}}{2} = \\frac {- 1 \\pm \\sqrt {- 3}}{2} = \\frac {- 1 \\pm \\sqrt {3} \\sqrt {- 1}}{2} = \\frac {- 1 \\pm \\sqrt {3} i}{2}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            228,
+            584,
+            707,
+            625
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Think: Do you know how to solve quadratic equations by completing the square? This is how the quadratic formula is derived and is well worth knowing!",
+        "bbox": [
+            111,
+            638,
+            825,
+            674
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1.2 Fundamental theorem of algebra",
+        "text_level": 2,
+        "bbox": [
+            114,
+            699,
+            437,
+            715
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "One of the reasons for using complex numbers is because allowing complex roots means every polynomial has exactly the expected number of roots. This is called the fundamental theorem of algebra.",
+        "bbox": [
+            111,
+            733,
+            825,
+            782
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Theorem. (Fundamental theorem of algebra) A polynomial of degree $n$ has exactly $n$ complex roots (repeated roots are counted with multiplicity).",
+        "bbox": [
+            111,
+            789,
+            823,
+            824
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_footnote",
+        "text": "$x^{2} = -1$",
+        "bbox": [
+            232,
+            847,
+            287,
+            859
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_footnote",
+        "text": "$^{1}$ Our motivation for using complex numbers is not the same as the historical motivation. Historically, mathematicians were willing to say $x^{2} = -1$ had no solutions. The issue that pushed them to accept complex numbers had to do with the formula for the roots of cubics. Cubics always have at least one real root, and when square roots of negative numbers appeared in this formula, even for the real roots, mathematicians were forced to take a closer look at these (seemingly) exotic objects.",
+        "bbox": [
+            111,
+            833,
+            826,
+            902
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "1",
+        "bbox": [
+            462,
+            926,
+            473,
+            939
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "In a few weeks, we will be able to prove this theorem as a remarkably simple consequence of one of our main theorems.",
+        "bbox": [
+            109,
+            93,
+            826,
+            126
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "1.3 Terminology and basic arithmetic",
+        "text_level": 2,
+        "bbox": [
+            112,
+            152,
+            444,
+            170
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Definitions",
+        "text_level": 2,
+        "bbox": [
+            112,
+            185,
+            202,
+            200
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- Complex numbers are defined as the set of all numbers",
+        "bbox": [
+            138,
+            219,
+            563,
+            234
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz = x + y i,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            447,
+            250,
+            534,
+            265
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "where $x$ and $y$ are real numbers.",
+        "bbox": [
+            156,
+            279,
+            393,
+            295
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- We denote the set of all complex numbers by C. (On the blackboard we will usually write $\\mathbb{C}$ -this font is called blackboard bold.)",
+        "bbox": [
+            138,
+            306,
+            825,
+            340
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- We call $x$ the real part of $z$ . This is denoted by $x = \\operatorname{Re}(z)$ .",
+        "bbox": [
+            138,
+            353,
+            584,
+            369
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- We call $y$ the imaginary part of $z$ . This is denoted by $y = \\operatorname{Im}(z)$ .",
+        "bbox": [
+            138,
+            381,
+            630,
+            398
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Important: The imaginary part of z is a real number. It does not include the i.",
+        "bbox": [
+            112,
+            414,
+            700,
+            431
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "The basic arithmetic operations follow the standard rules. All you have to remember is that $i^{2} = -1$ . We will go through these quickly using some simple examples. It almost goes without saying that in 18.04 it is essential that you become fluent with these manipulations.",
+        "bbox": [
+            111,
+            444,
+            825,
+            496
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- Addition: $(3 + 4i) + (7 + 11i) = 10 + 15i$",
+        "bbox": [
+            138,
+            516,
+            475,
+            532
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- Subtraction: $(3 + 4i) - (7 + 11i) = -4 - 7i$",
+        "bbox": [
+            138,
+            544,
+            493,
+            560
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- Multiplication:",
+        "bbox": [
+            140,
+            571,
+            277,
+            588
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n(3 + 4 i) (7 + 1 1 i) = 2 1 + 2 8 i + 3 3 i + 4 4 i ^ {2} = - 2 3 + 6 1 i.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            287,
+            602,
+            692,
+            618
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Here we have used the fact that $44i^{2} = -44$ .",
+        "bbox": [
+            156,
+            632,
+            477,
+            648
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Before talking about division and absolute value we introduce a new operation called conjugation. It will prove useful to have a name and symbol for this, since we will use it frequently.",
+        "bbox": [
+            111,
+            669,
+            823,
+            704
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Complex conjugation is denoted with a bar and defined by",
+        "bbox": [
+            112,
+            710,
+            544,
+            727
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\overline {{x + i y}} = x - i y.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            406,
+            739,
+            529,
+            756
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "If $z = x + iy$ then its conjugate is $\\overline{z} = x - iy$ and we read this as “z-bar = x - iy”.",
+        "bbox": [
+            111,
+            768,
+            702,
+            786
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Example 1.2.",
+        "bbox": [
+            112,
+            792,
+            217,
+            809
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\overline {{3 + 5 i}} = 3 - 5 i.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            408,
+            808,
+            527,
+            825
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "The following is a very useful property of conjugation: If $z = x + iy$ then",
+        "bbox": [
+            111,
+            857,
+            658,
+            875
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz \\overline {{z}} = (x + i y) (x - i y) = x ^ {2} + y ^ {2}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            348,
+            886,
+            588,
+            904
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "COMPLEX ALGEBRA AND THE COMPLEX PLANE",
+        "bbox": [
+            138,
+            47,
+            535,
+            61
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "2",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Note that $z\\overline{z}$ is real. We will use this property in the next example to help with division.",
+        "bbox": [
+            109,
+            92,
+            743,
+            109
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Example 1.3. (Division.) Write $\\frac{3+4i}{1+2i}$ in the standard form $x+iy$ .",
+        "bbox": [
+            111,
+            112,
+            611,
+            145
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Solution: We use the useful property of conjugation to clear the denominator:",
+        "bbox": [
+            111,
+            147,
+            674,
+            164
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n{\\frac {3 + 4 i}{1 + 2 i}} = {\\frac {3 + 4 i}{1 + 2 i}} \\cdot {\\frac {1 - 2 i}{1 - 2 i}} = {\\frac {1 1 - 2 i}{5}} = {\\frac {1 1}{5}} - {\\frac {2}{5}} i.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            292,
+            167,
+            643,
+            202
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "In the next section we will discuss the geometry of complex numbers, which gives some insight into the meaning of the magnitude of a complex number. For now we just give the definition.",
+        "bbox": [
+            111,
+            214,
+            825,
+            248
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Definition. The magnitude of the complex number $x + iy$ is defined as",
+        "bbox": [
+            111,
+            253,
+            630,
+            271
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n| z | = \\sqrt {x ^ {2} + y ^ {2}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            406,
+            277,
+            531,
+            297
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "The magnitude is also called the absolute value, norm or modulus.",
+        "bbox": [
+            111,
+            306,
+            604,
+            321
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Example 1.4. The norm of $3 + 5i = \\sqrt{9 + 25} = \\sqrt{34}$ .",
+        "bbox": [
+            111,
+            328,
+            506,
+            348
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Important. The norm is the sum of $x^{2}$ and $y^{2}$ . It does not include the i and is therefore always positive.",
+        "bbox": [
+            111,
+            353,
+            825,
+            388
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "1.4 The complex plane",
+        "text_level": 2,
+        "bbox": [
+            112,
+            412,
+            321,
+            431
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "1.4.1 The geometry of complex numbers",
+        "text_level": 2,
+        "bbox": [
+            112,
+            446,
+            437,
+            464
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Because it takes two numbers x and y to describe the complex number $z = x + iy$ we can visualize complex numbers as points in the xy-plane. When we do this we call it the complex plane. Since x is the real part of z we call the x-axis the real axis. Likewise, the y-axis is the imaginary axis.",
+        "bbox": [
+            111,
+            479,
+            826,
+            530
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/50729c138a40d27cca8d6e7ad66460790da43c0733bc02922fc11d2fb69f774a.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            112,
+            536,
+            419,
+            690
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/3eb0b05e75d944e5ce59c4eb1fe3b9a063eb4fd14d4f968bf16f63be9107d960.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            457,
+            537,
+            777,
+            691
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "1.4.2 The triangle inequality",
+        "text_level": 2,
+        "bbox": [
+            112,
+            719,
+            346,
+            736
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "The triangle inequality says that for a triangle the sum of the lengths of any two legs is greater than the length of the third leg.",
+        "bbox": [
+            111,
+            752,
+            825,
+            786
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/2d6cdfb5cb7becf01f237e1fd4fc5377b083c048afc233a7f285a584ed200ac7.jpg",
+        "image_caption": [
+            "Triangle inequality: $|AB| + |BC| > |AC|$"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            357,
+            792,
+            584,
+            881
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "1",
+        "bbox": [
+            114,
+            47,
+            127,
+            61
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "COMPLEX ALGEBRA AND THE COMPLEX PLANE",
+        "bbox": [
+            140,
+            47,
+            535,
+            61
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "3",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "For complex numbers the triangle inequality translates to a statement about complex magnitudes. Precisely: for complex numbers $z_{1}$ , $z_{2}$",
+        "bbox": [
+            109,
+            93,
+            823,
+            127
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n| z _ {1} | + | z _ {2} | \\geq | z _ {1} + z _ {2} |\n$$",
+        "text_format": "latex",
+        "bbox": [
+            383,
+            136,
+            553,
+            154
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "with equality only if one of them is 0 or if $\\arg(z_{1}) = \\arg(z_{2})$ . This is illustrated in the following figure.",
+        "bbox": [
+            111,
+            162,
+            825,
+            196
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/3bd9a8fb882a881989bcea19deac1d1922f24f321f3e95e7529a70efd1053c22.jpg",
+        "image_caption": [
+            "Triangle inequality: $|z_1| + |z_2| \\geq |z_1 + z_2|$"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            354,
+            204,
+            581,
+            345
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "We get equality only if $z_{1}$ and $z_{2}$ are on the same ray from the origin, i.e. they have the same argument.",
+        "bbox": [
+            111,
+            375,
+            825,
+            409
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "1.5 Polar coordinates",
+        "text_level": 2,
+        "bbox": [
+            112,
+            434,
+            310,
+            450
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "In the figures above we have marked the length r and polar angle $\\theta$ of the vector from the origin to the point $z = x + iy$ . These are the same polar coordinates you saw in 18.02 and 18.03. There are a number of synonyms for both r and $\\theta$",
+        "bbox": [
+            111,
+            467,
+            826,
+            518
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\nr = | z | = \\text { magnitude } = \\text { length } = \\text { norm } = \\text { absolute   value } = \\text { modulus }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            223,
+            529,
+            712,
+            545
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\theta = \\arg (z) = \\text { argument   of } z = \\text { polar   angle   of } z\n$$",
+        "text_format": "latex",
+        "bbox": [
+            225,
+            549,
+            571,
+            566
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "As in 18.02 you should be able to visualize polar coordinates by thinking about the distance r from the origin and the angle $\\theta$ with the x-axis.",
+        "bbox": [
+            111,
+            575,
+            825,
+            611
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Example 1.5. Let's make a table of $z$ , $r$ and $\\theta$ for some complex numbers. Notice that $\\theta$ is not uniquely defined since we can always add a multiple of $2\\pi$ to $\\theta$ and still be at the same point in the plane.",
+        "bbox": [
+            111,
+            616,
+            825,
+            666
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{c c c c} z = a + b i & r & \\theta \\\\ 1 & 1 & 0,   2 \\pi ,   4 \\pi , \\ldots & \\text {Argument} = 0,   \\text {means} z   \\text {is along the} x \\text {-axis} \\\\ i & 1 & \\pi / 2,   \\pi / 2 + 2 \\pi \\ldots & \\text {Argument} = \\pi / 2,   \\text {means} z   \\text {is along the} y \\text {-axis} \\\\ 1 + i & \\sqrt {2} & \\pi / 4,   \\pi / 4 + 2 \\pi \\ldots & \\text {Argument} = \\pi / 4,   \\text {means} z   \\text {is along the ray at} 4 5 ^ {\\circ}   \\text {to the} x \\text {-axis} \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            117,
+            667,
+            844,
+            739
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/83eb388e36d3957b844f98a689387a39863bc4a5b37e3ea7782eca7c061a82ee.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            334,
+            748,
+            596,
+            901
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "page_number",
+        "text": "1",
+        "bbox": [
+            114,
+            47,
+            127,
+            61
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "COMPLEX ALGEBRA AND THE COMPLEX PLANE",
+        "bbox": [
+            140,
+            47,
+            535,
+            61
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "page_number",
+        "text": "4",
+        "bbox": [
+            810,
+            47,
+            825,
+            60
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "When we want to be clear which value of $\\theta$ is meant, we will specify a branch of arg. For example, $0 \\leq \\theta < 2\\pi$ or $-\\pi < \\theta \\leq \\pi$ . This will be discussed in much more detail in the coming weeks. Keeping careful track of the branches of arg will turn out to be one of the key requirements of complex analysis.",
+        "bbox": [
+            109,
+            92,
+            826,
+            161
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "1.6 Euler's Formula",
+        "text_level": 2,
+        "bbox": [
+            112,
+            186,
+            300,
+            203
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Euler's (pronounced 'oilers') formula connects complex exponentials, polar coordinates, and sines and cosines. It turns messy trig identities into tidy rules for exponentials. We will use it a lot. The formula is the following:",
+        "bbox": [
+            109,
+            219,
+            825,
+            268
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{e} ^ {i \\theta} = \\cos (\\theta) + i \\sin (\\theta).\\tag{1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            383,
+            268,
+            553,
+            287
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "There are many ways to approach Euler's formula. Our approach is to simply take Equation 1 as the definition of complex exponentials. This is legal, but does not show that it's a good definition. To do that we need to show the $\\mathrm{e}^{i\\theta}$ obeys all the rules we expect of an exponential. To do that we go systematically through the properties of exponentials and check that they hold for complex exponentials.",
+        "bbox": [
+            109,
+            292,
+            826,
+            378
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "1.6.1 $e^{i\\theta}$ behaves like a true exponential",
+        "text_level": 2,
+        "bbox": [
+            112,
+            402,
+            431,
+            419
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "P1. $e^{it}$ differentiates as expected:",
+        "bbox": [
+            111,
+            435,
+            356,
+            450
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {d \\mathrm{e} ^ {i t}}{d t} = i \\mathrm{e} ^ {i t}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            426,
+            449,
+            511,
+            483
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Proof. This follows directly from the definition:",
+        "bbox": [
+            111,
+            489,
+            460,
+            507
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {d \\mathrm{e} ^ {i t}}{d t} = \\frac {d}{d t} (\\cos (t) + i \\sin (t)) = - \\sin (t) + i \\cos (t) = i (\\cos (t) + i \\sin (t)) = i \\mathrm{e} ^ {i t}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            197,
+            513,
+            738,
+            546
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "P2. $e^{i\\cdot0}=1$ .",
+        "bbox": [
+            112,
+            556,
+            205,
+            573
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Proof. $e^{i\\cdot0} = \\cos(0) + i \\sin(0) = 1$ .",
+        "bbox": [
+            112,
+            580,
+            364,
+            597
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "P3. The usual rules of exponents hold:",
+        "bbox": [
+            112,
+            604,
+            395,
+            619
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{e} ^ {i a} \\mathrm{e} ^ {i b} = \\mathrm{e} ^ {i (a + b)}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            411,
+            627,
+            526,
+            643
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Proof. This relies on the cosine and sine addition formulas.",
+        "bbox": [
+            112,
+            654,
+            540,
+            670
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} & {\\mathrm{e} ^ {i a} \\cdot \\mathrm{e} ^ {i b} = (\\cos (a) + i \\sin (a)) \\cdot (\\cos (b) + i \\sin (b))} \\\\ & {\\qquad = \\cos (a) \\cos (b) - \\sin (a) \\sin (b) + i (\\cos (a) \\sin (b) + \\sin (a) \\cos (b))} \\\\ & {\\qquad = \\cos (a + b) + i \\sin (a + b) = \\mathrm{e} ^ {i (a + b)}.} \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            209,
+            678,
+            725,
+            739
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "P4. The definition of $e^{i\\theta}$ is consistent with the power series for $e^{x}$ .",
+        "bbox": [
+            111,
+            753,
+            589,
+            770
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Proof. To see this we have to recall the power series for $e^{x}$ , $\\cos(x)$ and $\\sin(x)$ . They are",
+        "bbox": [
+            112,
+            777,
+            741,
+            792
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{e} ^ {x} = 1 + x + \\frac {x ^ {2}}{2 !} + \\frac {x ^ {3}}{3 !} + \\frac {x ^ {4}}{4 !} + \\dots\n$$",
+        "text_format": "latex",
+        "bbox": [
+            357,
+            799,
+            606,
+            833
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\cos (x) = 1 - \\frac {x ^ {2}}{2 !} + \\frac {x ^ {4}}{4 !} - \\frac {x ^ {6}}{6 !} + \\dots\n$$",
+        "text_format": "latex",
+        "bbox": [
+            330,
+            834,
+            576,
+            868
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\sin (x) = x - \\frac {x ^ {3}}{3 !} + \\frac {x ^ {5}}{5 !} + \\ldots\n$$",
+        "text_format": "latex",
+        "bbox": [
+            333,
+            869,
+            537,
+            902
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "COMPLEX ALGEBRA AND THE COMPLEX PLANE",
+        "bbox": [
+            138,
+            47,
+            535,
+            61
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "page_number",
+        "text": "5",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Now we can write the power series for $e^{i\\theta}$ and then split it into the power series for sine and cosine:",
+        "bbox": [
+            111,
+            92,
+            823,
+            109
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\mathrm{e} ^ {i \\theta} = \\sum_ {0} ^ {\\infty} \\frac {(i \\theta) ^ {n}}{n !} \\\\ \\qquad = \\sum_ {0} ^ {\\infty} (- 1) ^ {k} \\frac {\\theta^ {2 k}}{(2 k) !} + i \\sum_ {0} ^ {\\infty} (- 1) ^ {k} \\frac {\\theta^ {2 k + 1}}{(2 k + 1) !} \\\\ \\qquad = \\cos (\\theta) + i \\sin (\\theta). \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            310,
+            119,
+            624,
+            229
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "So the Euler formula definition is consistent with the usual power series for $\\mathbf{e}^x$ .",
+        "bbox": [
+            112,
+            243,
+            678,
+            258
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Properties P1-P4 should convince you that $e^{i\\theta}$ behaves like an exponential.",
+        "bbox": [
+            112,
+            265,
+            653,
+            282
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "1.6.2 Complex exponentials and polar form",
+        "text_level": 2,
+        "bbox": [
+            112,
+            309,
+            460,
+            325
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Now let's turn to the relation between polar coordinates and complex exponentials.",
+        "bbox": [
+            111,
+            340,
+            709,
+            358
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Suppose $z = x + iy$ has polar coordinates $r$ and $\\theta$ . That is, we have $x = r\\cos (\\theta)$ and $y = r\\sin (\\theta)$ . Thus, we get the important relationship",
+        "bbox": [
+            111,
+            364,
+            823,
+            398
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz = x + i y = r \\cos (\\theta) + i r \\sin (\\theta) = r (\\cos (\\theta) + i \\sin (\\theta)) = r e ^ {i \\theta}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            243,
+            410,
+            692,
+            428
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "This is so important you shouldn't proceed without understanding. We also record it without the intermediate equation.",
+        "bbox": [
+            111,
+            441,
+            823,
+            474
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz = x + i y = r \\mathrm{e} ^ {i \\theta}.\\tag{2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            401,
+            474,
+            535,
+            491
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Because r and $\\theta$ are the polar coordinates of $(x, y)$ we call $z = r e^{i\\theta}$ the polar form of z.",
+        "bbox": [
+            112,
+            500,
+            736,
+            517
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Let's now verify that magnitude, argument, conjugate, multiplication and division are easy in polar form.",
+        "bbox": [
+            111,
+            523,
+            825,
+            556
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Magnitude. $|\\mathrm{e}^{i\\theta}| = 1$",
+        "bbox": [
+            112,
+            563,
+            271,
+            580
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Proof.",
+        "bbox": [
+            112,
+            587,
+            163,
+            603
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n| \\mathrm{e} ^ {i \\theta} | = | \\cos (\\theta) + i \\sin (\\theta) | = \\sqrt {\\cos^ {2} (\\theta) + \\sin^ {2} (\\theta)} = 1.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            274,
+            602,
+            663,
+            628
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "In words, this says that $e^{i\\theta}$ is always on the unit circle – this is useful to remember!",
+        "bbox": [
+            112,
+            638,
+            710,
+            654
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Likewise, if $z = r e^{i\\theta}$ then $|z| = r$ . You can calculate this, but it should be clear from the definitions: $|z|$ is the distance from z to the origin, which is exactly the same definition as for r.",
+        "bbox": [
+            112,
+            660,
+            823,
+            694
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Argument. If $z = r\\mathrm{e}^{i\\theta}$ then $\\arg (z) = \\theta$ .",
+        "bbox": [
+            112,
+            700,
+            393,
+            717
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Proof. This is again the definition: the argument is the polar angle $\\theta$ .",
+        "bbox": [
+            112,
+            724,
+            607,
+            741
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Conjugate. $(r\\mathrm{e}^{i\\theta}) = r\\mathrm{e}^{-i\\theta}$ .",
+        "bbox": [
+            112,
+            748,
+            303,
+            765
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Proof.",
+        "bbox": [
+            112,
+            773,
+            163,
+            789
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\overline {{(r \\mathrm{e} ^ {i \\theta})}} = \\overline {{r (\\cos (\\theta) + i \\sin (\\theta))}} = r (\\cos (\\theta) - i \\sin (\\theta)) = r (\\cos (- \\theta) + i \\sin (- \\theta)) = r \\mathrm{e} ^ {- i \\theta}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            166,
+            803,
+            767,
+            821
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "In words: complex conjugation changes the sign of the argument.",
+        "bbox": [
+            111,
+            835,
+            584,
+            852
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Multiplication. If $z_{1}=r_{1}e^{i\\theta_{1}}$ and $z_{2}=r_{2}e^{i\\theta_{2}}$ then",
+        "bbox": [
+            111,
+            857,
+            473,
+            875
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz _ {1} z _ {2} = r _ {1} r _ {2} \\mathrm{e} ^ {i (\\theta_ {1} + \\theta_ {2})}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            393,
+            885,
+            542,
+            906
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "page_number",
+        "text": "1",
+        "bbox": [
+            114,
+            47,
+            127,
+            61
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "COMPLEX ALGEBRA AND THE COMPLEX PLANE",
+        "bbox": [
+            140,
+            47,
+            535,
+            61
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "page_number",
+        "text": "6",
+        "bbox": [
+            810,
+            49,
+            825,
+            61
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "This is what mathematicians call trivial to see, just write the multiplication down. In words, the formula says the for $z_{1}z_{2}$ the magnitudes multiply and the arguments add.",
+        "bbox": [
+            111,
+            92,
+            825,
+            127
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Division. Again it's trivial that",
+        "bbox": [
+            111,
+            133,
+            339,
+            148
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {r _ {1} \\mathrm{e} ^ {i \\theta_ {1}}}{r _ {2} \\mathrm{e} ^ {i \\theta_ {2}}} = \\frac {r _ {1}}{r _ {2}} \\mathrm{e} ^ {i (\\theta_ {1} - \\theta_ {2})}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            393,
+            147,
+            542,
+            186
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Example 1.6. (Multiplication by $2i$ ) Here's a simple but important example. By looking at the graph we see that the number $2i$ has magnitude 2 and argument $\\pi/2$ . So in polar coordinates it equals $2e^{i\\pi/2}$ . This means that multiplication by $2i$ multiplies lengths by 2 and adds $\\pi/2$ to arguments, i.e. rotates by $90^{\\circ}$ . The effect is shown in the figures below",
+        "bbox": [
+            111,
+            204,
+            825,
+            273
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/bd051fd5fc184486e9fdfb9ffac014cc58ab8879a09cac1f5271c2ae909bc313.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            119,
+            282,
+            334,
+            434
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/9ea268c55128259e20d06648e67fb41e1104468082abb1a2f032795d53511fa4.jpg",
+        "image_caption": [
+            "Multiplication by 2i rotates by $\\pi/2$ and scales by 2"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            369,
+            281,
+            833,
+            434
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Example 1.7. (Raising to a power) Let's compute $(1 + i)^6$ and $\\left(\\frac{1 + i\\sqrt{3}}{2}\\right)^3$",
+        "bbox": [
+            111,
+            470,
+            643,
+            511
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Solution: $1 + i$ has magnitude = $\\sqrt{2}$ and arg = $\\pi/4$ , so $1 + i = \\sqrt{2}e^{i\\pi/4}$ . Raising to a power is now easy:",
+        "bbox": [
+            111,
+            518,
+            823,
+            555
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n(1 + i) ^ {6} = \\left(\\sqrt {2} \\mathrm{e} ^ {i \\pi / 4}\\right) ^ {6} = 8 \\mathrm{e} ^ {6 i \\pi / 4} = 8 \\mathrm{e} ^ {3 i \\pi / 2} = - 8 i.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            284,
+            554,
+            651,
+            584
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Similarly, $\\frac{1 + i\\sqrt{3}}{2} = \\mathrm{e}^{i\\pi /3}$ , so $\\left(\\frac{1 + i\\sqrt{3}}{2}\\right)^3 = (1\\cdot \\mathrm{e}^{i\\pi /3})^3 = \\mathrm{e}^{i\\pi} = -1$",
+        "bbox": [
+            111,
+            592,
+            633,
+            638
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "1.6.3 Complexification or complex replacement",
+        "text_level": 2,
+        "bbox": [
+            112,
+            662,
+            490,
+            679
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "In the next example we will illustrate the technique of complexification or complex replacement. This can be used to simplify a trigonometric integral. It will come in handy when we need to compute certain integrals.",
+        "bbox": [
+            111,
+            696,
+            825,
+            747
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Example 1.8. Use complex replacement to compute",
+        "bbox": [
+            112,
+            753,
+            493,
+            770
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\nI = \\int \\mathrm{e} ^ {x} \\cos (2 x) d x.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            387,
+            780,
+            550,
+            815
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Solution: We have Euler's formula",
+        "bbox": [
+            116,
+            827,
+            372,
+            842
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{e} ^ {2 i x} = \\cos (2 x) + i \\sin (2 x),\n$$",
+        "text_format": "latex",
+        "bbox": [
+            370,
+            856,
+            565,
+            875
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "page_number",
+        "text": "1",
+        "bbox": [
+            114,
+            47,
+            127,
+            61
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "COMPLEX ALGEBRA AND THE COMPLEX PLANE",
+        "bbox": [
+            140,
+            47,
+            535,
+            61
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "page_number",
+        "text": "7",
+        "bbox": [
+            810,
+            47,
+            823,
+            61
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "so $\\cos(2x) = \\operatorname{Re}(\\mathrm{e}^{2ix})$ . The complex replacement trick is to replace $\\cos(2x)$ by $\\mathrm{e}^{2ix}$ . We get (justification below)",
+        "bbox": [
+            111,
+            92,
+            823,
+            125
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\nI _ {c} = \\int \\mathrm{e} ^ {x} \\cos 2 x + i \\mathrm{e} ^ {x} \\sin 2 x d x, \\qquad I = \\operatorname{Re} (I _ {c}).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            282,
+            125,
+            653,
+            157
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Computing $I_{c}$ is straightforward:",
+        "bbox": [
+            111,
+            162,
+            354,
+            179
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\nI _ {c} = \\int \\mathrm{e} ^ {x} \\mathrm{e} ^ {i 2 x} d x = \\int \\mathrm{e} ^ {x (1 + 2 i)} d x = \\frac {\\mathrm{e} ^ {x (1 + 2 i)}}{1 + 2 i}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            300,
+            186,
+            635,
+            223
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Here we will do the computation first in rectangular coordinates. In applications, for example throughout 18.03, polar form is often preferred because it is easier and gives the answer in a more useable form.",
+        "bbox": [
+            111,
+            231,
+            826,
+            281
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} & I _ {c} = \\frac {\\mathrm{e} ^ {x (1 + 2 i)}}{1 + 2 i} \\cdot \\frac {1 - 2 i}{1 - 2 i} \\\\ & \\quad = \\frac {\\mathrm{e} ^ {x} (\\cos (2 x) + i \\sin (2 x)) (1 - 2 i)}{5} \\\\ & \\quad = \\frac {1}{5} \\mathrm{e} ^ {x} (\\cos (2 x) + 2 \\sin (2 x) + i (- 2 \\cos (2 x) + \\sin (2 x))) \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            263,
+            287,
+            674,
+            388
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "So,",
+        "bbox": [
+            112,
+            395,
+            143,
+            410
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\nI = \\mathrm{Re} (I _ {c}) = \\frac {1}{5} \\mathrm{e} ^ {x} (\\cos (2 x) + 2 \\sin (2 x)).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            323,
+            407,
+            614,
+            439
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Justification of complex replacement. The trick comes by cleverly adding a new integral to $I$ as follows. Let $J = \\int \\mathrm{e}^x\\sin (2x)dx$ . Then we let",
+        "bbox": [
+            109,
+            443,
+            825,
+            489
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\nI _ {c} = I + i J = \\int \\mathrm{e} ^ {x} (\\cos (2 x) + i \\sin (2 x)) d x = \\int \\mathrm{e} ^ {x} \\mathrm{e} ^ {2 i x} d x.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            248,
+            500,
+            687,
+            536
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Clearly, by construction, $\\operatorname{Re}(I_c) = I$ as claimed above.",
+        "bbox": [
+            111,
+            542,
+            508,
+            560
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Alternative using polar coordinates to simplify the expression for $I_{c}$ :",
+        "bbox": [
+            112,
+            566,
+            607,
+            583
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "In polar form, we have $1 + 2i = r\\mathrm{e}^{i\\phi}$ , where $r = \\sqrt{5}$ and $\\phi = \\arg (1 + 2i) = \\tan^{-1}(2)$ in the first quadrant. Then:",
+        "bbox": [
+            111,
+            585,
+            825,
+            621
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\nI _ {c} = \\frac {\\mathrm{e} ^ {x (1 + 2 i)}}{\\sqrt {5} \\mathrm{e} ^ {i \\phi}} = \\frac {\\mathrm{e} ^ {x}}{\\sqrt {5}} \\mathrm{e} ^ {i (2 x - \\phi)} = \\frac {\\mathrm{e} ^ {x}}{\\sqrt {5}} (\\cos (2 x - \\phi) + i \\sin (2 x - \\phi)).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            232,
+            628,
+            704,
+            670
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Thus,",
+        "bbox": [
+            111,
+            678,
+            160,
+            694
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\nI = \\mathrm{Re} (I _ {c}) = \\frac {\\mathrm{e} ^ {x}}{\\sqrt {5}} \\cos (2 x - \\phi).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            352,
+            689,
+            584,
+            729
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "1.6.4 Nth roots",
+        "text_level": 2,
+        "bbox": [
+            112,
+            752,
+            250,
+            768
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "We are going to need to be able to find the nth roots of complex numbers, i.e., solve equations of the form",
+        "bbox": [
+            111,
+            784,
+            825,
+            816
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz ^ {N} = c,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            437,
+            816,
+            501,
+            834
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "where c is a given complex number. This can be done most conveniently by expressing c and z in polar form, $c = Re^{i\\phi}$ and $z = re^{i\\theta}$ . Then, upon substituting, we have to solve",
+        "bbox": [
+            111,
+            843,
+            825,
+            877
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\nr ^ {N} \\mathrm{e} ^ {i N \\theta} = R \\mathrm{e} ^ {i \\phi}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            410,
+            883,
+            527,
+            902
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "COMPLEX ALGEBRA AND THE COMPLEX PLANE",
+        "bbox": [
+            140,
+            47,
+            535,
+            61
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "page_number",
+        "text": "8",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "For the complex numbers on the left and right to be equal, their magnitudes must be the same and their arguments can only differ by an integer multiple of $2\\pi$ . This gives",
+        "bbox": [
+            109,
+            92,
+            826,
+            127
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\nr = R ^ {1 / N} \\qquad N \\theta = \\phi + 2 \\pi n, \\mathrm{where} n = 0, \\pm 1, \\pm 2, \\ldots\n$$",
+        "text_format": "latex",
+        "bbox": [
+            264,
+            137,
+            669,
+            156
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Solving for $\\theta$ , we have",
+        "bbox": [
+            111,
+            169,
+            281,
+            185
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\theta = \\frac {\\phi}{N} + \\frac {2 \\pi n}{N}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            408,
+            183,
+            527,
+            215
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Example 1.9. Find all 5 fifth roots of 2.",
+        "bbox": [
+            111,
+            224,
+            403,
+            241
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Solution: For c = 2, we have R = 2 and $\\phi = 0$ , so the fifth roots of 2 are",
+        "bbox": [
+            111,
+            248,
+            637,
+            265
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz _ {n} = 2 ^ {1 / 5} \\mathrm{e} ^ {2 n \\pi i / 5}, \\mathrm{where} n = 0, \\pm 1, \\pm 2, \\ldots\n$$",
+        "text_format": "latex",
+        "bbox": [
+            316,
+            275,
+            620,
+            295
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Looking at the right hand side we see that for n = 5 we have $2^{1/5}e^{2\\pi i}$ which is exactly the same as the root when n = 0, i.e. $2^{1/5}e^{0i}$ . Likewise n = 6 gives exactly the same root as n = 1, and so on. This means, we have 5 different roots corresponding to n = 0, 1, 2, 3, 4.",
+        "bbox": [
+            109,
+            306,
+            825,
+            359
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz _ {n} = 2 ^ {1 / 5}, 2 ^ {1 / 5} \\mathrm{e} ^ {2 \\pi i / 5}, 2 ^ {1 / 5} \\mathrm{e} ^ {4 \\pi i / 5}, 2 ^ {1 / 5} \\mathrm{e} ^ {6 \\pi i / 5}, 2 ^ {1 / 5} \\mathrm{e} ^ {8 \\pi i / 5}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            264,
+            368,
+            671,
+            388
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Similarly we can say that in general $c = Re^{i\\phi}$ has N distinct Nth roots:",
+        "bbox": [
+            111,
+            407,
+            630,
+            424
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz _ {n} = r ^ {1 / N} \\mathrm{e} ^ {i \\phi / N + i 2 \\pi (n / N)} \\mathrm{for} n = 0, 1, 2, \\ldots N - 1.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            282,
+            434,
+            653,
+            454
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Example 1.10. Find the 4 fourth roots of 1.",
+        "bbox": [
+            111,
+            472,
+            429,
+            489
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Solution: We need to solve $z^{4}=1$ , so $\\phi=0$ . So the 4 distinct fourth roots are in polar form",
+        "bbox": [
+            111,
+            494,
+            772,
+            512
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz _ {n} = 1, \\mathrm{e} ^ {i \\pi / 2}, \\mathrm{e} ^ {i \\pi}, \\mathrm{e} ^ {i 3 \\pi / 2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            374,
+            522,
+            563,
+            542
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "and in Cartesian representation",
+        "bbox": [
+            111,
+            554,
+            341,
+            571
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz _ {n} = 1, i, - 1, - i.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            398,
+            571,
+            539,
+            589
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Example 1.11. Find the 3 cube roots of -1.",
+        "bbox": [
+            111,
+            602,
+            424,
+            618
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Solution: $z^2 = -1 = \\mathrm{e}^{i\\pi + i2\\pi n}$ . So, $z_n = \\mathrm{e}^{i\\pi / 3 + i2\\pi (n / 3)}$ and the 3 cube roots are $\\mathrm{e}^{i\\pi / 3}, \\mathrm{e}^{i\\pi}, \\mathrm{e}^{i5\\pi / 3}$ . Since $\\pi / 3$ radians is $60^\\circ$ we can simplify:",
+        "bbox": [
+            111,
+            621,
+            823,
+            659
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{e} ^ {i \\pi / 3} = \\cos (\\pi / 3) + i \\sin (\\pi / 3) = \\frac {1}{2} + i \\frac {\\sqrt {3}}{2} \\quad \\Rightarrow \\quad z _ {n} = - 1, \\frac {1}{2} \\pm i \\frac {\\sqrt {3}}{2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            207,
+            670,
+            728,
+            708
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Example 1.12. Find the 5 fifth roots of $1 + i$ .",
+        "bbox": [
+            111,
+            722,
+            441,
+            739
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Solution: $z^{5} = 1 + i = \\sqrt{2}e^{i(\\pi/4+2n\\pi)}$ , for $n = 0, 1, 2, \\ldots$ . So, the 5 fifth roots are",
+        "bbox": [
+            109,
+            744,
+            691,
+            763
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n2 ^ {1 / 1 0} \\mathrm{e} ^ {i \\pi / 2 0}, 2 ^ {1 / 1 0} \\mathrm{e} ^ {i 9 \\pi / 2 0}, 2 ^ {1 / 1 0} \\mathrm{e} ^ {i 1 7 \\pi / 2 0}, 2 ^ {1 / 1 0} \\mathrm{e} ^ {i 2 5 \\pi / 2 0}, 2 ^ {1 / 1 0} \\mathrm{e} ^ {i 3 3 \\pi / 2 0}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            225,
+            773,
+            707,
+            792
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Using a calculator we could write these numerically as $a + bi$ , but there is no easy simplification.",
+        "bbox": [
+            111,
+            806,
+            810,
+            824
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Example 1.13. We should check that our technique works as expected for a simple problem. Find the 2 square roots of 4.",
+        "bbox": [
+            109,
+            830,
+            825,
+            864
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Solution: $z^{2} = 4e^{i2\\pi n}$ . So, $z_{n} = 2e^{i\\pi n}$ , with n = 0, 1. So the two roots are $2e^{0} = 2$ and $2e^{i\\pi} = -2$ as expected!",
+        "bbox": [
+            111,
+            868,
+            825,
+            904
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "page_number",
+        "text": "1",
+        "bbox": [
+            114,
+            47,
+            127,
+            61
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "header",
+        "text": "COMPLEX ALGEBRA AND THE COMPLEX PLANE",
+        "bbox": [
+            140,
+            47,
+            535,
+            61
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "page_number",
+        "text": "9",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "1.6.5 The geometry of $N$ th roots",
+        "text_level": 2,
+        "bbox": [
+            112,
+            92,
+            377,
+            109
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Looking at the examples above we see that roots are always spaced evenly around a circle centered at the origin. For example, the fifth roots of $1 + i$ are spaced at increments of $2\\pi/5$ radians around the circle of radius $2^{1/5}$ .",
+        "bbox": [
+            109,
+            125,
+            826,
+            175
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Note also that the roots of real numbers always come in conjugate pairs.",
+        "bbox": [
+            111,
+            181,
+            632,
+            199
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/3b7c32798ede4656f9633d58616b538dfc37ea7c8a8748bd03ba5fb8c4e4a626.jpg",
+        "image_caption": [
+            "Cube roots of -1"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            215,
+            205,
+            424,
+            364
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/ec5621cab97ada188de6efc63f689ec891238c4627751512bc54d5f93adeab42.jpg",
+        "image_caption": [
+            "Fifth roots of 1 + i"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            511,
+            205,
+            718,
+            364
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "1.7 Inverse Euler formula",
+        "text_level": 2,
+        "bbox": [
+            112,
+            404,
+            348,
+            422
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Euler's formula gives a complex exponential in terms of sines and cosines. We can turn this around to get the inverse Euler formulas.",
+        "bbox": [
+            111,
+            438,
+            825,
+            472
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Euler's formula says:",
+        "bbox": [
+            112,
+            479,
+            269,
+            494
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{e} ^ {i t} = \\cos (t) + i \\sin (t) \\quad \\mathrm{and} \\quad \\mathrm{e} ^ {- i t} = \\cos (t) - i \\sin (t).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            274,
+            508,
+            661,
+            526
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "By adding and subtracting we get:",
+        "bbox": [
+            112,
+            540,
+            362,
+            556
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\cos (t) = \\frac {\\mathrm{e} ^ {i t} + \\mathrm{e} ^ {- i t}}{2} \\quad \\text { and } \\quad \\sin (t) = \\frac {\\mathrm{e} ^ {i t} - \\mathrm{e} ^ {- i t}}{2 i}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            297,
+            566,
+            638,
+            601
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Please take note of these formulas we will use them frequently!",
+        "bbox": [
+            112,
+            618,
+            594,
+            633
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "1.8 de Moivre's formula",
+        "text_level": 2,
+        "bbox": [
+            112,
+            660,
+            334,
+            678
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "For positive integers $n$ we have de Moivre's formula:",
+        "bbox": [
+            111,
+            694,
+            496,
+            710
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n(\\cos (\\theta) + i \\sin (\\theta)) ^ {n} = \\cos (n \\theta) + i \\sin (n \\theta)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            320,
+            724,
+            617,
+            741
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Proof. This is a simple consequence of Euler's formula:",
+        "bbox": [
+            111,
+            761,
+            517,
+            777
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n(\\cos (\\theta) + i \\sin (\\theta)) ^ {n} = (\\mathrm{e} ^ {i \\theta}) ^ {n} = \\mathrm{e} ^ {i n \\theta} = \\cos (n \\theta) + i \\sin (n \\theta).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            263,
+            791,
+            674,
+            809
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "The reason this simple fact has a name is that historically de Moivre stated it before Euler's formula was known. Without Euler's formula there is not such a simple proof.",
+        "bbox": [
+            111,
+            824,
+            825,
+            857
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "COMPLEX ALGEBRA AND THE COMPLEX PLANE",
+        "bbox": [
+            140,
+            47,
+            535,
+            61
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "page_number",
+        "text": "10",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "1.9 Representing complex multiplication as matrix multiplication",
+        "text_level": 2,
+        "bbox": [
+            112,
+            92,
+            674,
+            109
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Consider two complex numbers $z_{1}=a+bi$ and $z_{2}=c+di$ and their product",
+        "bbox": [
+            111,
+            125,
+            676,
+            142
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz _ {1} z _ {2} = (a + b i) (c + i d) = (a c - b d) + i (b c + a d) =: w\\tag{3}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            267,
+            151,
+            671,
+            167
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Now let's define two matrices",
+        "bbox": [
+            111,
+            176,
+            331,
+            191
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\nZ _ {1} = \\left[ \\begin{array}{c c} a & - b \\\\ b & a \\end{array} \\right] \\qquad Z _ {2} = \\left[ \\begin{array}{c c} c & - d \\\\ d & c \\end{array} \\right]\n$$",
+        "text_format": "latex",
+        "bbox": [
+            336,
+            196,
+            599,
+            234
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Note that these matrices store the same information as $z_{1}$ and $z_{2}$ , respectively. Let's compute their matrix product",
+        "bbox": [
+            111,
+            239,
+            825,
+            273
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\nZ _ {1} Z _ {2} = \\left[ \\begin{array}{c c} a & - b \\\\ b & a \\end{array} \\right] \\left[ \\begin{array}{c c} c & - d \\\\ d & c \\end{array} \\right] = \\left[ \\begin{array}{c c} a c - b d & - (b c + a d) \\\\ b c + a d & a c - b d \\end{array} \\right] := W.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            241,
+            279,
+            694,
+            318
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Comparing $W$ just above with $w$ in Equation 3, we see that $W$ is indeed the matrix corresponding to the complex number $w = z_1z_2$ . Thus, we can represent any complex number $z$ equivalently by the matrix",
+        "bbox": [
+            111,
+            323,
+            825,
+            375
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\nZ = \\left[ \\begin{array}{c c} \\operatorname{Re} z & - \\operatorname{Im} z \\\\ \\operatorname{Im} z & \\operatorname{Re} z \\end{array} \\right]\n$$",
+        "text_format": "latex",
+        "bbox": [
+            390,
+            369,
+            545,
+            406
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "and complex multiplication then simply becomes matrix multiplication. Further note that we can write",
+        "bbox": [
+            111,
+            409,
+            825,
+            441
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\nZ = \\operatorname{Re} z \\left[ \\begin{array}{c c} 1 & 0 \\\\ 0 & 1 \\end{array} \\right] + \\operatorname{Im} z \\left[ \\begin{array}{c c} 0 & - 1 \\\\ 1 & 0 \\end{array} \\right],\n$$",
+        "text_format": "latex",
+        "bbox": [
+            339,
+            438,
+            598,
+            474
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "i.e., the imaginary unit $i$ corresponds to the matrix $\\begin{bmatrix} 0 & -1 \\\\ 1 & 0 \\end{bmatrix}$ and $i^2 = -1$ becomes",
+        "bbox": [
+            111,
+            479,
+            705,
+            516
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left[ \\begin{array}{c c} 0 & - 1 \\\\ 1 & 0 \\end{array} \\right] \\left[ \\begin{array}{c c} 0 & - 1 \\\\ 1 & 0 \\end{array} \\right] = - \\left[ \\begin{array}{c c} 1 & 0 \\\\ 0 & 1 \\end{array} \\right].\n$$",
+        "text_format": "latex",
+        "bbox": [
+            352,
+            522,
+            586,
+            561
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Polar form (decomposition). Writing $z = r e^{i\\theta} = r (\\cos \\theta + i \\sin \\theta)$ , we find",
+        "bbox": [
+            112,
+            574,
+            656,
+            590
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\nZ = r \\left[ \\begin{array}{c c} \\cos \\theta & - \\sin \\theta \\\\ \\sin \\theta & \\cos \\theta \\end{array} \\right] = \\left[ \\begin{array}{c c} r & 0 \\\\ 0 & r \\end{array} \\right] \\left[ \\begin{array}{c c} \\cos \\theta & - \\sin \\theta \\\\ \\sin \\theta & \\cos \\theta \\end{array} \\right]\n$$",
+        "text_format": "latex",
+        "bbox": [
+            284,
+            598,
+            650,
+            636
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "corresponding to a stretch factor r multiplied by a 2D rotation matrix. In particular, multiplication by i corresponds to the rotation with angle $\\theta = \\pi/2$ and r = 1.",
+        "bbox": [
+            111,
+            641,
+            823,
+            675
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "We will not make a lot of use of the matrix representation of complex numbers, but later it will help us remember certain formulas and facts.",
+        "bbox": [
+            111,
+            681,
+            825,
+            714
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "1.10 The exponential function",
+        "text_level": 2,
+        "bbox": [
+            112,
+            739,
+            380,
+            757
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "We have Euler's formula: $\\mathrm{e}^{i\\theta} = \\cos (\\theta) + i\\sin (\\theta)$ . We can extend this to the complex exponential function $\\mathrm{e}^z$ .",
+        "bbox": [
+            111,
+            773,
+            825,
+            806
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Definition. For $z = x + iy$ the complex exponential function is defined as",
+        "bbox": [
+            111,
+            814,
+            645,
+            829
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{e} ^ {z} = \\mathrm{e} ^ {x + i y} = \\mathrm{e} ^ {x} \\mathrm{e} ^ {i y} = \\mathrm{e} ^ {x} (\\cos (y) + i \\sin (y)).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            313,
+            838,
+            620,
+            854
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "In this definition $\\mathbf{e}^x$ is the usual exponential function for a real variable $x$ .",
+        "bbox": [
+            111,
+            864,
+            640,
+            881
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "It is easy to see that all the usual rules of exponents hold:",
+        "bbox": [
+            111,
+            888,
+            527,
+            904
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "header",
+        "text": "1 COMPLEX ALGEBRA AND THE COMPLEX PLANE",
+        "bbox": [
+            114,
+            47,
+            535,
+            61
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "page_number",
+        "text": "11",
+        "bbox": [
+            803,
+            47,
+            823,
+            61
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "1. $e^{0}=1$",
+        "bbox": [
+            135,
+            90,
+            210,
+            108
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "2. $\\mathrm{e}^{z_1 + z_2} = \\mathrm{e}^{z_1}\\mathrm{e}^{z_2}$",
+        "bbox": [
+            133,
+            119,
+            269,
+            135
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "3. $(\\mathrm{e}^{z})^{n} = \\mathrm{e}^{nz}$ for positive integers n.",
+        "bbox": [
+            133,
+            148,
+            405,
+            166
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "4. $(\\mathrm{e}^z)^{-1} = \\mathrm{e}^{-z}$",
+        "bbox": [
+            133,
+            176,
+            254,
+            194
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "5. $e^{z} \\neq 0$",
+        "bbox": [
+            133,
+            205,
+            212,
+            222
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "It will turn out that the property $\\frac{d\\mathrm{e}^z}{dz} = \\mathrm{e}^z$ also holds, but we can't prove this yet because we haven't defined what we mean by the complex derivative $\\frac{d}{dz}$ .",
+        "bbox": [
+            153,
+            224,
+            823,
+            285
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Here are some more simple, but extremely important properties of $e^{z}$ . You should become fluent in their use and know how to prove them.",
+        "bbox": [
+            155,
+            287,
+            825,
+            320
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "6. $|\\mathrm{e}^{i\\theta}| = 1$",
+        "bbox": [
+            133,
+            330,
+            225,
+            349
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Proof.",
+        "bbox": [
+            156,
+            354,
+            209,
+            372
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n| \\mathrm{e} ^ {i \\theta} | = | \\cos (\\theta) + i \\sin (\\theta) | = \\sqrt {\\cos^ {2} (\\theta) + \\sin^ {2} (\\theta)} = 1.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            295,
+            371,
+            684,
+            398
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "7. $|e^{x+iy}| = e^{x}$ (as usual $z = x + iy$ and x, y are real).",
+        "bbox": [
+            133,
+            410,
+            524,
+            426
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Proof. You should be able to supply this. If not: ask a teacher or TA.",
+        "bbox": [
+            155,
+            433,
+            653,
+            450
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "8. The path $e^{it}$ for $0 < t < \\infty$ wraps counterclockwise around the unit circle. It does so infinitely many times. This is illustrated in the following picture.",
+        "bbox": [
+            133,
+            460,
+            825,
+            496
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/999eb36bad0618520be9d20c85fe267b7056a530352087dbf62a1fbf8b0fdde1.jpg",
+        "image_caption": [
+            "The map $t \\rightarrow e^{it}$ wraps the real axis around the unit circle."
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            161,
+            505,
+            839,
+            636
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "1.11 Complex functions as mappings",
+        "text_level": 2,
+        "bbox": [
+            112,
+            688,
+            437,
+            707
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "A complex function $w = f(z)$ is hard to graph because it takes 4 dimensions: 2 for z and 2 for w. So, to visualize them we will think of complex functions as mappings. That is we will think of $w = f(z)$ as taking a point in the complex z-plane and mapping (sending) it to a point in the complex w-plane.",
+        "bbox": [
+            111,
+            722,
+            825,
+            773
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "We will use the following terms and symbols to discuss mappings.",
+        "bbox": [
+            111,
+            779,
+            594,
+            796
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "\\- A function $w = f(z)$ will also be called a mapping of $z$ to $w$ .",
+        "bbox": [
+            138,
+            814,
+            598,
+            830
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "\\- Alternatively we will write $z \\mapsto w$ or $z \\mapsto f(z)$ . This is read as “ $z$ maps to $w$ ”.",
+        "bbox": [
+            138,
+            842,
+            723,
+            858
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "\\- We will say that “w is the image of z under the mapping” or more simply “w is the image of z”.",
+        "bbox": [
+            138,
+            869,
+            825,
+            902
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "header",
+        "text": "COMPLEX ALGEBRA AND THE COMPLEX PLANE",
+        "bbox": [
+            138,
+            47,
+            535,
+            61
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "page_number",
+        "text": "12",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "\\- If we have a set of points in the $z$ -plane we will talk of the image of that set under the mapping. For example, under the mapping $z \\mapsto iz$ the image of the imaginary $z$ -axis is the real $w$ -axis.",
+        "bbox": [
+            138,
+            92,
+            825,
+            127
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/d0f265eb4a3257eb6d7c335a60fe8c88c453f7b8faf4a8837e236168046ae29e.jpg",
+        "image_caption": [
+            "The image of the imaginary axis under $z \\mapsto iz$ ."
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            204,
+            133,
+            818,
+            304
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "Next, we'll illustrate visualizing mappings with some examples:",
+        "bbox": [
+            111,
+            343,
+            578,
+            361
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "Example 1.14. The mapping $w = z^{2}$ . We visualize this by putting the z-plane on the left and the w-plane on the right. We then draw various curves and regions in the z-plane and the corresponding image under $z^{2}$ in the w-plane.",
+        "bbox": [
+            111,
+            366,
+            825,
+            419
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "In the first figure we show that rays from the origin are mapped by $z^{2}$ to rays from the origin. We see that",
+        "bbox": [
+            111,
+            422,
+            825,
+            457
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "1. The ray $L_{2}$ at $\\pi/4$ radians is mapped to the ray $f(L_{2})$ at $\\pi/2$ radians.",
+        "bbox": [
+            112,
+            464,
+            633,
+            481
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "2. The rays $L_{2}$ and $L_{6}$ are both mapped to the same ray. This is true for each pair of diametrically opposed rays.",
+        "bbox": [
+            111,
+            487,
+            825,
+            521
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "3. A ray at angle $\\theta$ is mapped to the ray at angle $2\\theta$ .",
+        "bbox": [
+            111,
+            527,
+            488,
+            544
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/0c57d84d99e9d13154ceabf17091fd6709c799a3ed312380ac57c8cc38983c10.jpg",
+        "image_caption": [
+            "$f(z) = z^{2}$ maps rays from the origin to rays from the origin."
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            187,
+            551,
+            750,
+            751
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "The next figure gives another view of the mapping. Here we see vertical stripes in the first quadrant are mapped to parabolic stripes that live in the first and second quadrants.",
+        "bbox": [
+            111,
+            781,
+            825,
+            816
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "header",
+        "text": "COMPLEX ALGEBRA AND THE COMPLEX PLANE",
+        "bbox": [
+            138,
+            46,
+            535,
+            63
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "page_number",
+        "text": "13",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/8c39e1476c34c2705f7d0776b039a25faa971a22799d55ffdb256aebcccfb98a.jpg",
+        "image_caption": [
+            "$z^{2}=(x^{2}-y^{2})+i2xy$ maps vertical lines to left facing parabolas."
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            130,
+            90,
+            803,
+            397
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "The next figure is similar to the previous one, except in this figure we look at vertical stripes in both the first and second quadrants. We see that they map to parabolic stripes that live in all four quadrants.",
+        "bbox": [
+            109,
+            430,
+            826,
+            482
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/9a6371e7a6e7e666fe5e7ccd332ee1c6c107dc5de4c16a104b2793c9aa2322dd.jpg",
+        "image_caption": [
+            "$f(z) = z^{2}$ maps the first two quadrants to the entire plane."
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            214,
+            487,
+            725,
+            780
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "The next figure shows the mapping of stripes in the first and fourth quadrants. The image map is identical to the previous figure. This is because the fourth quadrant is minus the second quadrant, but $z^{2} = (-z)^{2}$ .",
+        "bbox": [
+            109,
+            811,
+            825,
+            864
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "header",
+        "text": "COMPLEX ALGEBRA AND THE COMPLEX PLANE",
+        "bbox": [
+            140,
+            46,
+            535,
+            63
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "page_number",
+        "text": "14",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/94abe4df7a964a2533dc17fc213c9cc8d061169a74dad8d7e4c9b4342da7199f.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            183,
+            90,
+            753,
+            417
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/f610714919657e2a719e8719dd6759a7a249e40bbfb2d546a738848bd5417459.jpg",
+        "image_caption": [
+            "Vertical stripes in quadrant 4 are mapped identically to vertical stripes in quadrant 2.",
+            "Simplified view of the first quadrant being mapped to the first two quadrants."
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            218,
+            450,
+            718,
+            609
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/61744b03bcc3e911ddb3fcacc9d3224a304f330838bf0cc8b02eb69dc8434248.jpg",
+        "image_caption": [
+            "Simplified view of the first two quadrants being mapped to the entire plane.",
+            "Example 1.15. The mapping $w = \\mathrm{e}^z$ . Here we present a series of plots showing how the exponential function maps $z$ to $w$ ."
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            218,
+            638,
+            718,
+            797
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "header",
+        "text": "COMPLEX ALGEBRA AND THE COMPLEX PLANE",
+        "bbox": [
+            140,
+            46,
+            535,
+            63
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "page_number",
+        "text": "15",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/03b2f694c584dbf6a5ec11f6257d10e880afb764eb1614c8799669e93557888c.jpg",
+        "image_caption": [
+            "Notice that vertical lines are mapped to circles and horizontal lines to rays from the origin."
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            179,
+            92,
+            756,
+            281
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "The next four figures all show essentially the same thing: the exponential function maps horizontal stripes to circular sectors. Any horizontal stripe of width $2\\pi$ gets mapped to the entire plane minus the origin,",
+        "bbox": [
+            111,
+            310,
+            825,
+            362
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "Because the plane minus the origin comes up frequently we give it a name:",
+        "bbox": [
+            112,
+            368,
+            655,
+            385
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "Definition. The punctured plane is the complex plane minus the origin. In symbols we can write it as $\\mathbf{C} - \\{0\\}$ or $\\mathbf{C} / \\{0\\}$ .",
+        "bbox": [
+            111,
+            391,
+            825,
+            424
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "image",
+        "img_path": "images/03b8da1d9acd955ebe9703f5f7cc0b37c6b5de6736c19fef9f619805a029c78e.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            186,
+            433,
+            750,
+            638
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "image",
+        "img_path": "images/d666f4b2c1ec38fef24f8d0b4c6fc38554725c1fa79d8e8a37a600bec15dd18a.jpg",
+        "image_caption": [
+            "The horizontal strip $0 \\leq y < 2\\pi$ is mapped to the punctured plane",
+            "The horizontal strip $-\\pi < y \\leq \\pi$ is mapped to the punctured plane"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            184,
+            674,
+            751,
+            875
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "header",
+        "text": "COMPLEX ALGEBRA AND THE COMPLEX PLANE",
+        "bbox": [
+            140,
+            47,
+            535,
+            61
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "page_number",
+        "text": "16",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "chart",
+        "img_path": "images/c16f676d9edc3ffad5e20e3573b245d2c12cb0f4ecf5dcf83ab42153adb97f5b.jpg",
+        "content": "",
+        "chart_caption": [],
+        "chart_footnote": [],
+        "bbox": [
+            184,
+            93,
+            751,
+            290
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "chart",
+        "img_path": "images/9cbf37990c264128a3d7e3bcfea9eed7eee9ddba302a9e51d06bfe3a04ed7dd4.jpg",
+        "content": "",
+        "chart_caption": [
+            "Simplified view showing $e^{z}$ maps the horizontal stripe $0 \\leq y < 2\\pi$ to the punctured plane.",
+            "Simplified view showing $e^{z}$ maps the horizontal stripe $-\\pi < y \\leq \\pi$ to the punctured plane."
+        ],
+        "chart_footnote": [],
+        "bbox": [
+            184,
+            323,
+            751,
+            505
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "1.12 The function $\\arg (z)$",
+        "text_level": 2,
+        "bbox": [
+            112,
+            558,
+            334,
+            575
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "1.12.1 Many-to-one functions",
+        "text_level": 2,
+        "bbox": [
+            112,
+            590,
+            354,
+            608
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "The function $f(z) = z^{2}$ maps $\\pm z$ to the same value, e.g. $f(2) = f(-2) = 4$ . We say that $f(z)$ is a 2-to-1 function. That is, it maps 2 different points to each value. (Technically, it only maps one point to 0, but we will gloss over that for now.) Here are some other examples of many-to-one functions.",
+        "bbox": [
+            111,
+            623,
+            826,
+            675
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "Example 1.16. $w = z^{3}$ is a 3-to-1 function. For example, 3 different z values get mapped to w = 1:",
+        "bbox": [
+            111,
+            680,
+            823,
+            698
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "text": "$$\n1 ^ {3} = \\left(\\frac {- 1 + \\sqrt {3} i}{2}\\right) ^ {3} = \\left(\\frac {- 1 - \\sqrt {3} i}{2}\\right) ^ {3} = 1\n$$",
+        "text_format": "latex",
+        "bbox": [
+            303,
+            709,
+            633,
+            758
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "Example 1.17. The function $w = e^{z}$ maps infinitely many points to each value. For example",
+        "bbox": [
+            111,
+            782,
+            779,
+            799
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r} \\mathrm{e} ^ {0} = \\mathrm{e} ^ {2 \\pi i} = \\mathrm{e} ^ {4 \\pi i} = \\ldots = \\mathrm{e} ^ {2 n \\pi i} = \\ldots = 1 \\\\ \\mathrm{e} ^ {i \\pi / 2} = \\mathrm{e} ^ {i \\pi / 2 + 2 \\pi i} = \\mathrm{e} ^ {i \\pi / 2 + 4 \\pi i} = \\ldots = \\mathrm{e} ^ {i \\pi / 2 + 2 n \\pi i} = \\ldots = i \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            264,
+            811,
+            674,
+            852
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "In general, $e^{z+2n\\pi i}$ has the same value for every integer n.",
+        "bbox": [
+            111,
+            866,
+            527,
+            883
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "page_number",
+        "text": "1",
+        "bbox": [
+            114,
+            47,
+            127,
+            61
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "header",
+        "text": "COMPLEX ALGEBRA AND THE COMPLEX PLANE",
+        "bbox": [
+            140,
+            47,
+            535,
+            63
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "page_number",
+        "text": "17",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "1.12.2 Branches of $\\arg (z)$",
+        "text_level": 2,
+        "bbox": [
+            112,
+            92,
+            321,
+            109
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "Important note. You should master this section. Branches of $\\arg (z)$ are the key that really underlies all our other examples. Fortunately it is reasonably straightforward.",
+        "bbox": [
+            109,
+            125,
+            825,
+            159
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "The key point is that the argument is only defined up to multiples of $2\\pi i$ so every $z$ produces infinitely many values for $\\arg (z)$ . Because of this we will say that $\\arg (z)$ is a multiple-valued function.",
+        "bbox": [
+            111,
+            164,
+            825,
+            199
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "Note. In general a function should take just one value. What that means in practice is that whenever we use such a function will have to be careful to specify which of the possible values we mean. This is known as specifying a branch of the function.",
+        "bbox": [
+            111,
+            205,
+            826,
+            257
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "Definition. By a branch of the argument function we mean a choice of range so that it becomes single-valued. By specifying a branch we are saying that we will take the single value of $\\arg(z)$ that lies in the branch.",
+        "bbox": [
+            111,
+            262,
+            826,
+            313
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "Let's look at several different branches to understand how they work:",
+        "bbox": [
+            111,
+            319,
+            611,
+            335
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "(i) If we specify the branch as $0 \\leq \\arg(z) < 2\\pi$ then we have the following arguments.",
+        "bbox": [
+            112,
+            342,
+            732,
+            359
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\arg (1) = 0; \\quad \\arg (i) = \\pi / 2; \\quad \\arg (- 1) = \\pi ; \\quad \\arg (- i) = 3 \\pi / 2\n$$",
+        "text_format": "latex",
+        "bbox": [
+            240,
+            368,
+            697,
+            385
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "This branch and these points are shown graphically in Figure (i) below.",
+        "bbox": [
+            111,
+            393,
+            625,
+            410
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "image",
+        "img_path": "images/03882d2688bc85a7ef9da8b2b2c74619f17a232aa177ea02055254cef39cdd22.jpg",
+        "image_caption": [
+            "Figure (i): The branch $0 \\leq \\arg(z) < 2\\pi$ of $\\arg(z)$ ."
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            243,
+            421,
+            674,
+            657
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "Notice that if we start at z = 1 on the positive real axis we have $\\arg(z) = 0$ . Then $\\arg(z)$ increases as we move counterclockwise around the circle. The argument is continuous until we get back to the positive real axis. There it jumps from almost $2\\pi$ back to 0.",
+        "bbox": [
+            111,
+            691,
+            825,
+            743
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "There is no getting around (no pun intended) this discontinuity. If we need $\\arg(z)$ to be continuous we will need to remove (cut) the points of discontinuity out of the domain. The branch cut for this branch of $\\arg(z)$ is shown as a thick orange line in the figure. If we make the branch cut then the domain for $\\arg(z)$ is the plane minus the cut, i.e. we will only consider $\\arg(z)$ for z not on the cut.",
+        "bbox": [
+            111,
+            748,
+            826,
+            816
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "For future reference you should note that, on this branch, $\\arg(z)$ is continuous near the negative real axis, i.e. the arguments of nearby points are close to each other.",
+        "bbox": [
+            111,
+            821,
+            826,
+            856
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "(ii) If we specify the branch as $-\\pi < \\arg(z) \\leq \\pi$ then we have the following arguments:",
+        "bbox": [
+            112,
+            863,
+            743,
+            880
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\arg (1) = 0; \\quad \\arg (i) = \\pi / 2; \\quad \\arg (- 1) = \\pi ; \\quad \\arg (- i) = - \\pi / 2\n$$",
+        "text_format": "latex",
+        "bbox": [
+            238,
+            887,
+            700,
+            905
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "header",
+        "text": "COMPLEX ALGEBRA AND THE COMPLEX PLANE",
+        "bbox": [
+            138,
+            47,
+            535,
+            61
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "page_number",
+        "text": "18",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "This branch and these points are shown graphically in Figure (ii) below.",
+        "bbox": [
+            111,
+            92,
+            630,
+            109
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "image",
+        "img_path": "images/69d96f8796e3717bdd18c3eeb7c8a2910110ed06a9c02bd2f74e8adc92253374.jpg",
+        "image_caption": [
+            "Figure (ii): The branch $-\\pi < \\arg(z) \\leq \\pi$ of $\\arg(z)$ ."
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            243,
+            119,
+            673,
+            359
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "Compare Figure (ii) with Figure (i). The values of $\\arg(z)$ are the same in the upper half plane, but in the lower half plane they differ by $2\\pi$ .",
+        "bbox": [
+            111,
+            390,
+            825,
+            424
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "For this branch the branch cut is along the negative real axis. As we cross the branch cut the value of $\\arg(z)$ jumps from $\\pi$ to something close to $-\\pi$ .",
+        "bbox": [
+            111,
+            430,
+            825,
+            464
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "(iii) Figure (iii) shows the branch of $\\arg(z)$ with $\\pi/4 \\leq \\arg(z) < 9\\pi/4$ .",
+        "bbox": [
+            111,
+            470,
+            624,
+            487
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "image",
+        "img_path": "images/616a46b839dd4da117b3abf4e9f997d73eb25dd99eb778f900ed2746b17ac6ad.jpg",
+        "image_caption": [
+            "Figure (iii): The branch $\\pi/4 \\leq \\arg(z) < 9\\pi/4$ of $\\arg(z)$ ."
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            243,
+            500,
+            673,
+            736
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "Notice that on this branch $\\arg(z)$ is continuous at both the positive and negative real axes. The jump of $2\\pi$ occurs along the ray at angle $\\pi/4$ .",
+        "bbox": [
+            111,
+            768,
+            823,
+            801
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "(iv) Obviously, there are many many possible branches. For example,",
+        "bbox": [
+            111,
+            808,
+            614,
+            825
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "equation",
+        "text": "$$\n4 2 <   \\arg (z) \\leq 4 2 + 2 \\pi .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            380,
+            835,
+            557,
+            853
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "(v) We won't make use of this in 18.04, but, in fact, the branch cut doesn't have to be a straight line. Any curve that goes from the origin to infinity will do. The argument will be continuous except for",
+        "bbox": [
+            111,
+            871,
+            826,
+            905
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "page_number",
+        "text": "1",
+        "bbox": [
+            114,
+            47,
+            127,
+            61
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "header",
+        "text": "COMPLEX ALGEBRA AND THE COMPLEX PLANE",
+        "bbox": [
+            140,
+            47,
+            535,
+            61
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "page_number",
+        "text": "19",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "a jump by $2\\pi$ when z crosses the branch cut.",
+        "bbox": [
+            111,
+            93,
+            436,
+            109
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "1.12.3 The principal branch of $\\arg(z)$",
+        "text_level": 2,
+        "bbox": [
+            112,
+            136,
+            413,
+            152
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "Branch (ii) in the previous section is singled out and given a name:",
+        "bbox": [
+            112,
+            167,
+            596,
+            185
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "Definition. The branch $-\\pi < \\arg(z) \\leq \\pi$ is called the principal branch of $\\arg(z)$ . We will use the notation $\\operatorname{Arg}(z)$ (capital A) to indicate that we are using the principal branch. (Of course, in cases where we don't want there to be any doubt we will say explicitly that we are using the principal branch.)",
+        "bbox": [
+            109,
+            191,
+            826,
+            258
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "1.12.4 Continuity of $\\arg (z)$",
+        "text_level": 2,
+        "bbox": [
+            112,
+            286,
+            333,
+            303
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "The examples above show that there is no getting around the jump of $2\\pi$ as we cross the branch cut. This means that when we need $\\arg(z)$ to be continuous we will have to restrict its domain to the plane minus a branch cut.",
+        "bbox": [
+            111,
+            318,
+            825,
+            369
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "1.13 Concise summary of branches and branch cuts",
+        "text_level": 2,
+        "bbox": [
+            112,
+            395,
+            563,
+            412
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "We discussed branches and branch cuts for $\\arg(z)$ . Before talking about $\\log(z)$ and its branches and branch cuts we will give a short review of what these terms mean. You should probably scan this section now and then come back to it after reading about $\\log(z)$ .",
+        "bbox": [
+            111,
+            428,
+            826,
+            479
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "Consider the function $w = f(z)$ . Suppose that $z = x + iy$ and $w = u + iv$ .",
+        "bbox": [
+            111,
+            486,
+            647,
+            502
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "Domain. The domain of f is the set of z where we are allowed to compute $f(z)$ .",
+        "bbox": [
+            111,
+            508,
+            694,
+            525
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "Range. The range (image) of f is the set of all $f(z)$ for z in the domain, i.e. the set of all w reached by f.",
+        "bbox": [
+            111,
+            532,
+            825,
+            565
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "Branch. For a multiple-valued function, a branch is a choice of range for the function. We choose the range to exclude all but one possible value for each element of the domain.",
+        "bbox": [
+            111,
+            571,
+            825,
+            606
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "Branch cut. A branch cut removes (cuts) points out of the domain. This is done to remove points where the function is discontinuous.",
+        "bbox": [
+            111,
+            612,
+            825,
+            646
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "1.14 The function $\\log (z)$",
+        "text_level": 2,
+        "bbox": [
+            112,
+            671,
+            333,
+            689
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "Our goal in this section is to define the log function. We want $\\log(z)$ to be the inverse of $e^{z}$ . That is, we want $\\mathrm{e}^{\\log(z)} = z$ . We will see that $\\log(z)$ is multiple-valued, so when we use it we will have to specify a branch.",
+        "bbox": [
+            111,
+            705,
+            825,
+            757
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "We start by looking at the simplest example which illustrates that $\\log(z)$ is multiple-valued.",
+        "bbox": [
+            112,
+            762,
+            767,
+            779
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "Example 1.18. Find log(1).",
+        "bbox": [
+            112,
+            785,
+            316,
+            801
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "Solution: We know that $e^{0}=1$ , so $\\log(1)=0$ is one answer.",
+        "bbox": [
+            112,
+            808,
+            547,
+            824
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "We also know that $e^{2\\pi i} = 1$ , so $\\log(1) = 2\\pi i$ is another possible answer. In fact, we can choose any multiple of $2\\pi i$ :",
+        "bbox": [
+            111,
+            830,
+            823,
+            864
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\log (1) = 2 n \\pi i, \\text { where } n \\text { is   any   integer }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            328,
+            866,
+            607,
+            883
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "header",
+        "text": "COMPLEX ALGEBRA AND THE COMPLEX PLANE",
+        "bbox": [
+            140,
+            47,
+            535,
+            61
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "page_number",
+        "text": "20",
+        "bbox": [
+            802,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "This example leads us to consider the polar form for z as we try to define $\\log(z)$ . If $z = re^{i\\theta}$ then one possible value for $\\log(z)$ is",
+        "bbox": [
+            111,
+            92,
+            825,
+            127
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\log (z) = \\log (r e ^ {i \\theta}) = \\log (r) + i \\theta ,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            348,
+            138,
+            588,
+            157
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "here $\\log(r)$ is the usual logarithm of a real positive number. For completeness we show explicitly that with this definition $e^{\\log(z)} = z$ :",
+        "bbox": [
+            111,
+            172,
+            823,
+            205
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{e} ^ {\\log (z)} = \\mathrm{e} ^ {\\log (r) + i \\theta} = \\mathrm{e} ^ {\\log (r)} \\mathrm{e} ^ {i \\theta} = r \\mathrm{e} ^ {i \\theta} = z.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            320,
+            217,
+            617,
+            234
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "Since $r = |z|$ and $\\theta = \\arg(z)$ we have arrived at our definition.",
+        "bbox": [
+            111,
+            250,
+            563,
+            267
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "Definition. The function $\\log(z)$ is defined as",
+        "bbox": [
+            111,
+            273,
+            439,
+            290
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\log (z) = \\log (| z |) + i \\arg (z),\n$$",
+        "text_format": "latex",
+        "bbox": [
+            364,
+            304,
+            571,
+            321
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "where $\\log(|z|)$ is the usual natural logarithm of a positive real number.",
+        "bbox": [
+            112,
+            335,
+            620,
+            352
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "Remarks.",
+        "bbox": [
+            112,
+            359,
+            192,
+            375
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "1. Since $\\arg(z)$ has infinitely many possible values, so does $\\log(z)$ .",
+        "bbox": [
+            133,
+            393,
+            617,
+            410
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "2. $\\log(0)$ is not defined. (Both because $\\arg(0)$ is not defined and $\\log(|0|)$ is not defined.)",
+        "bbox": [
+            133,
+            421,
+            769,
+            439
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "3. Choosing a branch for $\\arg (z)$ makes $\\log (z)$ single valued. The usual terminology is to say we have chosen a branch of the log function.",
+        "bbox": [
+            133,
+            449,
+            825,
+            484
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "4. The principal branch of log comes from the principal branch of arg. That is,",
+        "bbox": [
+            133,
+            494,
+            707,
+            513
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\log (z) = \\log (| z |) + i \\arg (z), \\text {   where   } - \\pi <   \\arg (z) \\leq \\pi \\quad (\\text { principal   branch }).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            215,
+            526,
+            763,
+            544
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "Example 1.19. Compute all the values of $\\log(i)$ . Specify which one comes from the principal branch.",
+        "bbox": [
+            111,
+            563,
+            823,
+            595
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "Solution: We have that $|i| = 1$ and $\\arg (i) = \\frac{\\pi}{2} + 2n\\pi$ , so",
+        "bbox": [
+            111,
+            599,
+            522,
+            626
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\log (i) = \\log (1) + i \\frac {\\pi}{2} + i 2 n \\pi = i \\frac {\\pi}{2} + i 2 n \\pi , \\text { where } n \\text { is   any   integer. }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            228,
+            637,
+            705,
+            666
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "The principal branch of $\\arg(z)$ is between $-\\pi$ and $\\pi$ , so $\\operatorname{Arg}(i)=\\pi/2$ . Therefore, the value of $\\log(i)$ from the principal branch is $i\\pi/2$ .",
+        "bbox": [
+            111,
+            676,
+            825,
+            710
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "Example 1.20. Compute all the values of $\\log(-1 - \\sqrt{3}i)$ . Specify which one comes from the principal branch.",
+        "bbox": [
+            111,
+            718,
+            825,
+            753
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "Solution: Let $z = -1 - \\sqrt{3}$ i. Then $|z| = 2$ and in the principal branch $\\operatorname{Arg}(z) = -2\\pi/3$ . So all the values of $\\log(z)$ are",
+        "bbox": [
+            111,
+            758,
+            825,
+            794
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\log (z) = \\log (2) - i \\frac {2 \\pi}{3} + i 2 n \\pi .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            354,
+            792,
+            580,
+            823
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "The value from the principal branch is $\\log(z)=\\log(2)-i2\\pi/3$ .",
+        "bbox": [
+            111,
+            828,
+            573,
+            845
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "header",
+        "text": "COMPLEX ALGEBRA AND THE COMPLEX PLANE",
+        "bbox": [
+            140,
+            47,
+            535,
+            61
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "page_number",
+        "text": "21",
+        "bbox": [
+            802,
+            47,
+            823,
+            61
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "1.14.1 Figures showing $w = \\log (z)$ as a mapping",
+        "text_level": 2,
+        "bbox": [
+            111,
+            92,
+            496,
+            109
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "The figures below show different aspects of the mapping given by $\\log(z)$ .",
+        "bbox": [
+            111,
+            125,
+            640,
+            143
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "In the first figure we see that a point z is mapped to (infinitely) many values of w. In this case we show $\\log(1)$ (blue dots), $\\log(4)$ (red dots), $\\log(i)$ (blue cross), and $\\log(4i)$ (red cross). The values in the principal branch are inside the shaded region in the w-plane. Note that the values of $\\log(z)$ for a given z are placed at intervals of $2\\pi i$ in the w-plane.",
+        "bbox": [
+            109,
+            148,
+            826,
+            217
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "image",
+        "img_path": "images/f8f332d3fcbd5628f46bf3316afb09e9b67854734cd8157f31a6ba027363b91b.jpg",
+        "image_caption": [
+            "Mapping $\\log(z)$ : $\\log(1)$ , $\\log(4)$ , $\\log(i)$ , $\\log(4i)$"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            117,
+            226,
+            823,
+            484
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "image",
+        "img_path": "images/5758dec7661e0bd86a684f56cc642ec8cf71da6b3dcb42c64d3e996f902fd77d.jpg",
+        "image_caption": [
+            "The next figure illustrates that the principal branch of log maps the punctured plane to the horizontal strip $-\\pi < \\operatorname{Im}(w) \\leq \\pi$ . We again show the values of $\\log(1)$ , $\\log(4)$ , $\\log(i)$ and $\\log(4i)$ . Since we've chosen a branch, there is only one value shown for each log.",
+            "Mapping $\\log(z)$ : the principal branch and the punctured plane"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            116,
+            574,
+            823,
+            830
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "The third figure shows how circles centered on 0 are mapped to vertical lines, and rays from the origin are mapped to horizontal lines. If we restrict ourselves to the principal branch the circles are mapped to vertical line segments and rays to a single horizontal line in the principal (shaded) region of the w-plane.",
+        "bbox": [
+            109,
+            859,
+            826,
+            895
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "header",
+        "text": "COMPLEX ALGEBRA AND THE COMPLEX PLANE",
+        "bbox": [
+            138,
+            47,
+            535,
+            61
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "page_number",
+        "text": "22",
+        "bbox": [
+            802,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            109,
+            92,
+            825,
+            126
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "image",
+        "img_path": "images/733bee9aa3adb09092b3f00c4480aae5a1361947bac2ea1a745229a72bd5bdf3.jpg",
+        "image_caption": [
+            "Mapping $\\log(z)$ : mapping circles and rays"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            163,
+            136,
+            771,
+            356
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "1.14.2 Complex powers",
+        "text_level": 2,
+        "bbox": [
+            112,
+            405,
+            308,
+            422
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "We can use the log function to define complex powers.",
+        "bbox": [
+            112,
+            438,
+            509,
+            455
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "Definition. Let z and a be complex numbers then the power $z^{a}$ is defined as",
+        "bbox": [
+            111,
+            460,
+            661,
+            477
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz ^ {a} = \\mathrm{e} ^ {a \\log (z)}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            418,
+            489,
+            517,
+            507
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "This is generally multiple-valued, so to specify a single value requires choosing a branch of $\\log(z)$ . Example 1.21. Compute all the values of $\\sqrt{2i}$ . Give the value associated to the principal branch of $\\log(z)$ .",
+        "bbox": [
+            111,
+            523,
+            825,
+            583
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "Solution: We have",
+        "bbox": [
+            111,
+            588,
+            253,
+            604
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\log (2 i) = \\log (2 \\mathrm{e} ^ {\\frac {i \\pi}{2}}) = \\log (2) + i \\frac {\\pi}{2} + i 2 n \\pi .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            313,
+            599,
+            624,
+            628
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "So,",
+        "bbox": [
+            111,
+            633,
+            143,
+            648
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\sqrt {2 i} = (2 i) ^ {1 / 2} = \\mathrm{e} ^ {\\frac {\\log (2 i)}{2}} = \\mathrm{e} ^ {\\frac {\\log (2)}{2} + \\frac {i \\pi}{4} + i n \\pi} = \\sqrt {2} \\mathrm{e} ^ {\\frac {i \\pi}{4} + i n \\pi}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            281,
+            647,
+            658,
+            670
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "(As usual $n$ is an integer.) As we saw earlier, this only gives two distinct values. The principal branch has $\\operatorname{Arg}(2i) = \\pi / 2$ , so",
+        "bbox": [
+            109,
+            679,
+            825,
+            713
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\sqrt {2 i} = \\sqrt {2} \\mathrm{e} ^ {\\left(\\frac {i \\pi}{4}\\right)} = \\sqrt {2} \\frac {(1 + i)}{\\sqrt {2}} = 1 + i.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            328,
+            712,
+            609,
+            751
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "The other distinct value is when n = 1 and gives minus the value just above.",
+        "bbox": [
+            111,
+            757,
+            661,
+            773
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "Example 1.22. Cube roots: Compute all the cube roots of i. Give the value which comes from the principal branch of $\\log(z)$ .",
+        "bbox": [
+            111,
+            780,
+            825,
+            814
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "Solution: We have $\\log (i) = i\\frac{\\pi}{2} + i2n\\pi$ , where $n$ is any integer. So,",
+        "bbox": [
+            111,
+            816,
+            591,
+            844
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "equation",
+        "text": "$$\ni ^ {1 / 3} = \\mathrm{e} ^ {\\frac {\\log (i)}{3}} = \\mathrm{e} ^ {i \\frac {\\pi}{6} + i \\frac {2 n \\pi}{3}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            383,
+            854,
+            550,
+            877
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "page_number",
+        "text": "1",
+        "bbox": [
+            114,
+            47,
+            127,
+            61
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "header",
+        "text": "COMPLEX ALGEBRA AND THE COMPLEX PLANE",
+        "bbox": [
+            140,
+            47,
+            535,
+            61
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "page_number",
+        "text": "23",
+        "bbox": [
+            802,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "This gives only three distinct values",
+        "bbox": [
+            112,
+            93,
+            375,
+            109
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{e} ^ {i \\pi / 6}, \\quad \\mathrm{e} ^ {i 5 \\pi / 6}, \\quad \\mathrm{e} ^ {i 9 \\pi / 6}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            380,
+            119,
+            555,
+            138
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "On the principal branch $\\log (i) = i\\frac{\\pi}{2}$ , so the value of $i^{1 / 3}$ which comes from this is",
+        "bbox": [
+            112,
+            150,
+            702,
+            178
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{e} ^ {i \\pi / 6} = \\frac {\\sqrt {3}}{2} + \\frac {i}{2}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            403,
+            190,
+            534,
+            228
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "Example 1.23. Compute all the values of $1^{i}$ . What is the value from the principal branch?",
+        "bbox": [
+            111,
+            244,
+            763,
+            262
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "Solution: This is similar to the problems above. $\\log(1)=2n\\pi i$ , so",
+        "bbox": [
+            111,
+            268,
+            591,
+            285
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "$1^{i} = \\mathrm{e}^{i\\log (1)} = \\mathrm{e}^{i2n\\pi i} = \\mathrm{e}^{-2n\\pi}$ , where $n$ is an integer.",
+        "bbox": [
+            281,
+            296,
+            655,
+            316
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "The principal branch has $\\log(1)=0$ so $1^{i}=1$ .",
+        "bbox": [
+            112,
+            329,
+            447,
+            347
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "header",
+        "text": "1 COMPLEX ALGEBRA AND THE COMPLEX PLANE",
+        "bbox": [
+            120,
+            47,
+            535,
+            61
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "page_number",
+        "text": "24",
+        "bbox": [
+            802,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "Spring 2018",
+        "bbox": [
+            104,
+            175,
+            202,
+            193
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "18.04 Complex Variables with Applications",
+        "bbox": [
+            107,
+            152,
+            483,
+            172
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms.",
+        "bbox": [
+            104,
+            244,
+            808,
+            263
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "header",
+        "text": "MIT OpenCourseWare\nhttps://ocw.mit.edu",
+        "bbox": [
+            104,
+            70,
+            277,
+            104
+        ],
+        "page_idx": 24
+    }
+]

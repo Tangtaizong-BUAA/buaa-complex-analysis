@@ -1,0 +1,2285 @@
+[
+    {
+        "type": "text",
+        "text": "Topic 3 Notes Jeremy Orloff",
+        "text_level": 1,
+        "bbox": [
+            400,
+            89,
+            539,
+            126
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "3 Line integrals and Cauchy's theorem",
+        "text_level": 2,
+        "bbox": [
+            111,
+            157,
+            524,
+            176
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "3.1 Introduction",
+        "text_level": 2,
+        "bbox": [
+            112,
+            196,
+            269,
+            214
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "The basic theme here is that complex line integrals will mirror much of what we've seen for multivariable calculus line integrals. But, just like working with $e^{i\\theta}$ is easier than working with sine and cosine, complex line integrals are easier to work with than their multivariable analogs. At the same time they will give deep insight into the workings of these integrals.",
+        "bbox": [
+            111,
+            229,
+            825,
+            299
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "To define complex line integrals, we will need the following ingredients:",
+        "bbox": [
+            112,
+            304,
+            637,
+            321
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "\\- The complex plane: $z = x + iy$",
+        "bbox": [
+            140,
+            339,
+            388,
+            354
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "\\- The complex differential $dz = dx + idy$",
+        "bbox": [
+            138,
+            367,
+            450,
+            383
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "\\- A curve in the complex plane: $\\gamma(t) = x(t) + iy(t)$ , defined for $a \\leq t \\leq b$ .",
+        "bbox": [
+            138,
+            396,
+            671,
+            412
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "\\- A complex function: $f(z) = u(x,y) + iv(x,y)$",
+        "bbox": [
+            138,
+            424,
+            490,
+            440
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "3.2 Complex line integrals",
+        "text_level": 2,
+        "bbox": [
+            112,
+            465,
+            349,
+            484
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Line integrals are also called path or contour integrals. Given the ingredients we define the complex line integral $\\int_{\\gamma} f(z) dz$ by",
+        "bbox": [
+            111,
+            500,
+            823,
+            549
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\gamma} f (z) d z := \\int_ {a} ^ {b} f (\\gamma (t)) \\gamma^ {\\prime} (t) d t.\\tag{1a}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            343,
+            549,
+            593,
+            589
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "You should note that this notation looks just like integrals of a real variable. We don't need the vectors and dot products of line integrals in $\\mathbf{R}^2$ . Also, make sure you understand that the product $f(\\gamma(t))\\gamma'(t)$ is just a product of complex numbers.",
+        "bbox": [
+            111,
+            594,
+            825,
+            646
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "An alternative notation uses dz = dx + idy to write",
+        "bbox": [
+            112,
+            652,
+            490,
+            667
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\gamma} f (z) d z = \\int_ {\\gamma} (u + i v) (d x + i d y)\\tag{1b}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            341,
+            679,
+            596,
+            717
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Let's check that Equations 1a and 1b are the same. Equation 1b is really a multivariable calculus expression, so thinking of $\\gamma(t)$ as $(x(t), y(t))$ it becomes",
+        "bbox": [
+            111,
+            727,
+            823,
+            761
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\gamma} f (z) d z = \\int_ {a} ^ {b} [ u (x (t), y (t)) + i v (x (t), y (t) ] \\left(x ^ {\\prime} (t) + i y ^ {\\prime} (t)\\right) d t\n$$",
+        "text_format": "latex",
+        "bbox": [
+            236,
+            773,
+            700,
+            813
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "But,",
+        "bbox": [
+            112,
+            824,
+            148,
+            839
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\nu (x (t), y (t)) + i v (x (t), y (t)) = f (\\gamma (t))\n$$",
+        "text_format": "latex",
+        "bbox": [
+            334,
+            840,
+            602,
+            857
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "and",
+        "bbox": [
+            112,
+            867,
+            145,
+            881
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\nx ^ {\\prime} (t) + i y ^ {\\prime} (t) = \\gamma^ {\\prime} (t)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            393,
+            882,
+            544,
+            898
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "1",
+        "bbox": [
+            464,
+            926,
+            473,
+            939
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "so the right hand side of this equation is",
+        "bbox": [
+            111,
+            93,
+            405,
+            109
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {a} ^ {b} f (\\gamma (t)) \\gamma^ {\\prime} (t) d t.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            397,
+            119,
+            540,
+            160
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "That is, it is exactly the same as the expression in Equation 1a.",
+        "bbox": [
+            111,
+            169,
+            565,
+            186
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Example 3.1. Compute $\\int_{\\gamma} z^2 dz$ along the straight line from 0 to $1 + i$ .",
+        "bbox": [
+            111,
+            198,
+            622,
+            234
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Solution: We parametrize the curve as $\\gamma(t) = t(1 + i)$ with $0 \\leq t \\leq 1$ . So $\\gamma'(t) = 1 + i$ . The line integral is",
+        "bbox": [
+            111,
+            238,
+            825,
+            272
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int z ^ {2} d z = \\int_ {0} ^ {1} t ^ {2} (1 + i) ^ {2} (1 + i) d t = \\frac {2 i (1 + i)}{3}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            295,
+            271,
+            638,
+            309
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Example 3.2. Compute $\\int_{\\gamma} \\overline{z} dz$ along the straight line from 0 to $1 + i$ .",
+        "bbox": [
+            111,
+            319,
+            619,
+            358
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Solution: We can use the same parametrization as in the previous example. So,",
+        "bbox": [
+            111,
+            361,
+            683,
+            378
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\gamma} \\overline {{z}} d z = \\int_ {0} ^ {1} t (1 - i) (1 + i) d t = 1.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            334,
+            388,
+            601,
+            429
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Example 3.3. Compute $\\int_{\\gamma} z^2 dz$ along the unit circle.",
+        "bbox": [
+            112,
+            446,
+            504,
+            484
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Solution: We parametrize the unit circle by $\\gamma(\\theta) = \\mathrm{e}^{i\\theta}$ , where $0 \\leq \\theta \\leq 2\\pi$ . We have $\\gamma'(\\theta) = i\\mathrm{e}^{i\\theta}$ . So, the integral becomes",
+        "bbox": [
+            111,
+            488,
+            823,
+            523
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\gamma} z ^ {2} d z = \\int_ {0} ^ {2 \\pi} \\mathrm{e} ^ {2 i \\theta} i \\mathrm{e} ^ {i \\theta} d \\theta = \\int_ {0} ^ {2 \\pi} i \\mathrm{e} ^ {3 i \\theta} d \\theta = \\left. \\frac {\\mathrm{e} ^ {i 3 \\theta}}{3} \\right| _ {0} ^ {2 \\pi} = 0.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            254,
+            534,
+            681,
+            575
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Example 3.4. Compute $\\int \\overline{z} dz$ along the unit circle.",
+        "bbox": [
+            111,
+            592,
+            498,
+            627
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Solution: Parametrize $C$ : $\\gamma(t) = \\mathrm{e}^{it}$ , with $0 \\leq t \\leq 2\\pi$ . So, $\\gamma'(t) = ie^{it}$ . Putting this into the integral gives",
+        "bbox": [
+            111,
+            631,
+            823,
+            666
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C} \\overline {{z}} d z = \\int_ {0} ^ {2 \\pi} \\overline {{\\mathrm{e} ^ {i t}}} i \\mathrm{e} ^ {i t} d t = \\int_ {0} ^ {2 \\pi} i d t = \\boxed {2 \\pi i.}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            300,
+            664,
+            638,
+            703
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "3.3 Fundamental theorem for complex line integrals",
+        "text_level": 2,
+        "bbox": [
+            111,
+            726,
+            566,
+            744
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "This is exactly analogous to the fundamental theorem of calculus.",
+        "bbox": [
+            111,
+            758,
+            586,
+            775
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Theorem 3.5. (Fundamental theorem of complex line integrals) If $f(z)$ is a complex analytic function on an open region $A$ and $\\gamma$ is a curve in $A$ from $z_0$ to $z_1$ then",
+        "bbox": [
+            111,
+            782,
+            823,
+            816
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\gamma} f ^ {\\prime} (z) d z = f (z _ {1}) - f (z _ {0}).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            359,
+            827,
+            576,
+            864
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "3 LINE INTEGRALS AND CAUCHY'S THEOREM",
+        "bbox": [
+            112,
+            47,
+            500,
+            61
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "2",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Proof. This is an application of the chain rule. We have",
+        "bbox": [
+            111,
+            92,
+            516,
+            109
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {d f (\\gamma (t))}{d t} = f ^ {\\prime} (\\gamma (t)) \\gamma^ {\\prime} (t).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            374,
+            117,
+            563,
+            151
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "So",
+        "bbox": [
+            112,
+            157,
+            138,
+            172
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\gamma} f ^ {\\prime} (z) d z = \\int_ {a} ^ {b} f ^ {\\prime} (\\gamma (t)) \\gamma^ {\\prime} (t) d t = \\int_ {a} ^ {b} \\frac {d f (\\gamma (t))}{d t} d t = f (\\gamma (t)) \\bigg | _ {a} ^ {b} = f (z _ {1}) - f (z _ {0}).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            168,
+            167,
+            767,
+            209
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Another equivalent way to state the fundamental theorem is: if $f$ has an antiderivative $F$ , i.e. $F' = f$ then",
+        "bbox": [
+            111,
+            219,
+            823,
+            252
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\gamma} f (z) d z = F (z _ {1}) - F (z _ {0}).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            361,
+            248,
+            575,
+            285
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Example 3.6. Redo $\\int_{\\gamma} z^2 dz$ , with $\\gamma$ the straight line from 0 to $1 + i$ .",
+        "bbox": [
+            111,
+            294,
+            607,
+            334
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Solution: We can check by inspection that $z^{2}$ has an antiderivative $F(z) = z^{3}/3$ . Therefore the fundamental theorem implies",
+        "bbox": [
+            111,
+            337,
+            825,
+            372
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\gamma} z ^ {2} d z = \\left. \\frac {z ^ {3}}{3} \\right| _ {0} ^ {1 + i} = \\frac {(1 + i) ^ {3}}{3} = \\frac {2 i (1 + i)}{3}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            313,
+            380,
+            622,
+            421
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Example 3.7. Redo $\\int_{\\gamma} z^2 dz$ , with $\\gamma$ the unit circle.",
+        "bbox": [
+            111,
+            435,
+            486,
+            474
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Solution: Again, since $z^{2}$ had antiderivative $z^{3}/3$ we can evaluate the integral by plugging the endpoints of $\\gamma$ into the $z^{3}/3$ . Since the endpoints are the same the resulting difference will be 0!",
+        "bbox": [
+            109,
+            477,
+            823,
+            513
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "3.4 Path independence",
+        "text_level": 2,
+        "bbox": [
+            111,
+            537,
+            321,
+            555
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "We say the integral $\\int_{\\gamma} f(z) dz$ is path independent if it has the same value for any two paths with the same endpoints. More precisely, if $f(z)$ is defined on a region A then $\\int_{\\gamma} f(z) dz$ is path independent in A, if it has the same value for any two paths in A with the same endpoints.",
+        "bbox": [
+            111,
+            569,
+            825,
+            655
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "The following theorem follows directly from the fundamental theorem. The proof uses the same argument as Example 3.7.",
+        "bbox": [
+            111,
+            660,
+            825,
+            694
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Theorem 3.8. If $f(z)$ has an antiderivative in an open region $A$ , then the path integral $\\int_{\\gamma} f(z) dz$ is path independent for all paths in $A$ .",
+        "bbox": [
+            111,
+            699,
+            823,
+            750
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Proof. Since $f(z)$ has an antiderivative of $f(z)$ , the fundamental theorem tells us that the integral only depends on the endpoints of $\\gamma$ , i.e.",
+        "bbox": [
+            111,
+            753,
+            825,
+            789
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\gamma} f (z) d z = F (z _ {1}) - F (z _ {0})\n$$",
+        "text_format": "latex",
+        "bbox": [
+            364,
+            797,
+            573,
+            834
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "where $z_{0}$ and $z_{1}$ are the beginning and end point of $\\gamma$ .",
+        "bbox": [
+            112,
+            842,
+            500,
+            859
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "An alternative way to express path independence uses closed paths.",
+        "bbox": [
+            112,
+            864,
+            598,
+            882
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Theorem 3.9. The following two things are equivalent.",
+        "bbox": [
+            112,
+            887,
+            514,
+            904
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "3 LINE INTEGRALS AND CAUCHY'S THEOREM",
+        "bbox": [
+            112,
+            47,
+            500,
+            63
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "3",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "1. The integral $\\int_{\\gamma} f(z) dz$ is path independent.",
+        "bbox": [
+            133,
+            88,
+            478,
+            126
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "2. The integral $\\int_{\\gamma} f(z) dz$ around any closed path is 0.",
+        "bbox": [
+            133,
+            133,
+            532,
+            171
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Proof. This is essentially identical to the equivalent multivariable proof. We have to show two things:",
+        "bbox": [
+            111,
+            178,
+            823,
+            213
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(i) Path independence implies the line integral around any closed path is 0.",
+        "bbox": [
+            111,
+            218,
+            650,
+            234
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(ii) If the line integral around all closed paths is 0 then we have path independence.",
+        "bbox": [
+            112,
+            241,
+            710,
+            258
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "To see (i), assume path independence and consider the closed path C shown in figure (i) below. Since the starting point $z_{0}$ is the same as the endpoint $z_{1}$ the line integral $\\int_{C} f(z) dz$ must have the same value as the line integral over the curve consisting of the single point $z_{0}$ . Since that is clearly 0 we must have the integral over C is 0.",
+        "bbox": [
+            111,
+            263,
+            825,
+            345
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "To see (ii), assume $\\int_{C} f(z) dz = 0$ for any closed curve. Consider the two curves $C_1$ and $C_2$ shown in figure (ii). Both start at $z_0$ and end at $z_1$ . By the assumption that integrals over closed paths are 0 we have $\\int_{C_1 - C_2} f(z) dz = 0$ . So,",
+        "bbox": [
+            111,
+            351,
+            825,
+            434
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C _ {1}} f (z) d z = \\int_ {C _ {2}} f (z) d z.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            367,
+            436,
+            568,
+            476
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "That is, any two paths from $z_0$ to $z_1$ have the same line integral. This shows that the line integrals are path independent.",
+        "bbox": [
+            111,
+            479,
+            823,
+            513
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/2fcf4f2d20cd3bc8732732ced31ae9f170383a9deaa5afab3c5a7071dd2aafcb.jpg",
+        "image_caption": [
+            "Figure (i)"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            183,
+            523,
+            397,
+            683
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/fa803518a342e3c09c7da921b4a9af837527ed11b2887e3eaa971297d7ad4a57.jpg",
+        "image_caption": [
+            "Figure (ii)"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            558,
+            523,
+            772,
+            683
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "3.5 Examples",
+        "text_level": 2,
+        "bbox": [
+            112,
+            729,
+            243,
+            747
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Example 3.10. Why can't we compute $\\int_{\\gamma} \\overline{z} dz$ using the fundamental theorem.",
+        "bbox": [
+            112,
+            758,
+            681,
+            799
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Solution: Because $\\overline{z}$ doesn't have an antiderivative. We can also see this by noting that if $\\overline{z}$ had an antiderivative, then its integral around the unit circle would have to be 0. But, we saw in Example 3.4 that this is not the case.",
+        "bbox": [
+            111,
+            801,
+            825,
+            852
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Example 3.11. Compute $\\int_{\\gamma}\\frac{1}{z}dz$ over each of the following contours (i) The line from 1 to $1+i$ .",
+        "bbox": [
+            111,
+            854,
+            614,
+            904
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "3 LINE INTEGRALS AND CAUCHY'S THEOREM",
+        "bbox": [
+            112,
+            47,
+            498,
+            61
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "page_number",
+        "text": "4",
+        "bbox": [
+            810,
+            47,
+            825,
+            60
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(ii) The circle of radius 1 around z = 3.",
+        "bbox": [
+            112,
+            92,
+            398,
+            109
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(iii) The unit circle.",
+        "bbox": [
+            112,
+            109,
+            259,
+            126
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Solution: For parts (i) and (ii) there is no problem using the antiderivative $\\log(z)$ because these curves are contained in a simply connected region that doesn't contain the origin.",
+        "bbox": [
+            109,
+            132,
+            825,
+            167
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\gamma} \\frac {1}{z} d z = \\log (1 + i) - \\log (1) = \\log (\\sqrt {2}) + i \\frac {\\pi}{4}.\\tag{i}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            295,
+            186,
+            642,
+            223
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(ii) Since the beginning and end points are the same, we get",
+        "bbox": [
+            111,
+            234,
+            545,
+            251
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\gamma} \\frac {1}{z} d z = 0\n$$",
+        "text_format": "latex",
+        "bbox": [
+            421,
+            258,
+            517,
+            297
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(iii) We parametrize the unit circle by $\\gamma (\\theta) = \\mathrm{e}^{i\\theta}$ with $0\\leq \\theta \\leq 2\\pi$ . We compute $\\gamma^{\\prime}(\\theta) = ie^{i\\theta}$ . So the integral becomes",
+        "bbox": [
+            111,
+            311,
+            825,
+            347
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\gamma} \\frac {1}{z} d z = \\int_ {0} ^ {2 \\pi} \\frac {1}{\\mathrm{e} ^ {i \\theta}} i \\mathrm{e} ^ {i \\theta} d t = \\int_ {0} ^ {2 \\pi} i d t = 2 \\pi i.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            302,
+            345,
+            633,
+            383
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Notice that we could use $\\log(z)$ if we were careful to let the argument increase by $2\\pi$ as it went around the origin once.",
+        "bbox": [
+            111,
+            388,
+            825,
+            424
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Example 3.12. Compute $\\int_{\\gamma}\\frac{1}{z^{2}}dz$ , where $\\gamma$ is the unit circle in two ways.",
+        "bbox": [
+            111,
+            428,
+            643,
+            464
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(i) Using the fundamental theorem.",
+        "bbox": [
+            112,
+            467,
+            370,
+            484
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(ii) Directly from the definition.",
+        "bbox": [
+            112,
+            489,
+            346,
+            507
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Solution: (i) Let $f(z) = -1/z$ . Since $f'(z) = 1/z^{2}$ , the fundamental theorem says",
+        "bbox": [
+            111,
+            513,
+            705,
+            531
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\gamma} \\frac {1}{z ^ {2}} d z = \\int_ {\\gamma} f ^ {\\prime} (z) d z = f (\\mathrm{endpoint}) - f (\\mathrm{startpoint}) = 0.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            250,
+            539,
+            684,
+            577
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "It equals 0 because the start and endpoints are the same.",
+        "bbox": [
+            111,
+            585,
+            517,
+            602
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(ii) As usual, we parametrize the unit circle as $\\gamma(\\theta)=\\mathrm{e}^{i\\theta}$ with $0\\leq\\theta\\leq2\\pi$ . So, $\\gamma'(\\theta)=ie^{i\\theta}$ and the integral becomes",
+        "bbox": [
+            111,
+            607,
+            825,
+            642
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\gamma} \\frac {1}{z ^ {2}} d z = \\int_ {0} ^ {2 \\pi} \\frac {1}{\\mathrm{e} ^ {2 i \\theta}} i \\mathrm{e} ^ {i \\theta} d \\theta = \\int_ {0} ^ {2 \\pi} i \\mathrm{e} ^ {- i \\theta} d \\theta = \\left. - \\mathrm{e} ^ {- i \\theta} \\right| _ {0} ^ {2 \\pi} = 0.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            243,
+            652,
+            694,
+            691
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "3.6 Cauchy's theorem",
+        "text_level": 2,
+        "bbox": [
+            112,
+            714,
+            315,
+            732
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Cauchy's theorem is analogous to Green's theorem for curl free vector fields.",
+        "bbox": [
+            111,
+            747,
+            666,
+            763
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Theorem 3.13. (Cauchy's theorem) Suppose $A$ is a simply connected region, $f(z)$ is analytic on $A$ and $C$ is a simple closed curve in $A$ . Then the following three things hold:",
+        "bbox": [
+            109,
+            770,
+            823,
+            805
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(i) $\\int_{C} f(z) dz = 0$",
+        "bbox": [
+            112,
+            809,
+            253,
+            844
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(i') We can drop the requirement that C is simple in part (i).",
+        "bbox": [
+            112,
+            847,
+            545,
+            864
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(ii) Integrals of $f$ on paths within $A$ are path independent. That is, two paths with the same endpoints integrate to the same value.",
+        "bbox": [
+            111,
+            869,
+            825,
+            905
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "3 LINE INTEGRALS AND CAUCHY'S THEOREM",
+        "bbox": [
+            112,
+            47,
+            500,
+            63
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "page_number",
+        "text": "5",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(iii) $f$ has an antiderivative in $A$ .",
+        "bbox": [
+            111,
+            92,
+            354,
+            109
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Proof. We will prove (i) using Green's theorem – we could give a proof that didn't rely on Green's, but it would be quite similar in flavor to the proof of Green's theorem.",
+        "bbox": [
+            111,
+            116,
+            825,
+            150
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Let R be the region inside the curve. And write $f = u + iv$ . Now we write out the integral as follows",
+        "bbox": [
+            109,
+            156,
+            825,
+            172
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C} f (z) d z = \\int_ {C} (u + i v) (d x + i d y) = \\int_ {C} (u d x - v d y) + i (v d x + u d y).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            202,
+            183,
+            733,
+            220
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Let's apply Green's theorem to the real and imaginary pieces separately. First the real piece:",
+        "bbox": [
+            111,
+            229,
+            774,
+            248
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C} u d x - v d y = \\int_ {R} (- v _ {x} - u _ {y}) d x d y = 0.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            310,
+            258,
+            627,
+            295
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "We get 0 because the Cauchy-Riemann equations say $u_y = -v_x$ , so $-v_x - u_y = 0$ .",
+        "bbox": [
+            111,
+            305,
+            697,
+            323
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Likewise for the imaginary piece:",
+        "bbox": [
+            111,
+            327,
+            359,
+            344
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C} v d x + u d y = \\int_ {R} (u _ {x} - v _ {y}) d x d y = 0.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            316,
+            354,
+            620,
+            393
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "We get 0 because the Cauchy-Riemann equations say $u_{x} = v_{y}$ , so $u_{x} - v_{y} = 0$ .",
+        "bbox": [
+            111,
+            402,
+            674,
+            420
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "To see part (i') you should draw a few curves that intersect themselves and convince yourself that they can be broken into a sum of simple closed curves. Thus, (i') follows from (i). $^{1}$",
+        "bbox": [
+            111,
+            425,
+            825,
+            460
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Part (ii) follows from (i) and Theorem 3.9.",
+        "bbox": [
+            112,
+            465,
+            421,
+            482
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "To see (iii), pick a base point $z_{0} \\in A$ and let",
+        "bbox": [
+            112,
+            489,
+            434,
+            505
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\nF (z) = \\int_ {z _ {0}} ^ {z} f (w) d w.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            387,
+            516,
+            550,
+            556
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Here the integral is over any path in $A$ connecting $z_0$ to $z$ . By part (ii), $F(z)$ is well defined. If we can show that $F'(z) = f(z)$ then we'll be done. Doing this amounts to managing the notation to apply the fundamental theorem of calculus and the Cauchy-Riemann equations. So, let's write",
+        "bbox": [
+            111,
+            566,
+            826,
+            619
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = u (x, y) + i v (x, y), \\quad F (z) = U (x, y) + i V (x, y).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            269,
+            632,
+            666,
+            648
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Then we can write",
+        "bbox": [
+            111,
+            662,
+            253,
+            679
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {\\partial f}{\\partial x} = u _ {x} + i v _ {x}, \\mathrm{etc.}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            392,
+            674,
+            545,
+            707
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "We can formulate the Cauchy-Riemann equations for $F(z)$ as",
+        "bbox": [
+            112,
+            712,
+            557,
+            728
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\nF ^ {\\prime} (z) = \\frac {\\partial F}{\\partial x} = \\frac {1}{i} \\frac {\\partial F}{\\partial y}\\tag{2a}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            390,
+            739,
+            545,
+            773
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "i.e.",
+        "bbox": [
+            111,
+            784,
+            140,
+            799
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\nF ^ {\\prime} (z) = U _ {x} + i V _ {x} = \\frac {1}{i} (U _ {y} + i V _ {y}) = V _ {y} - i U _ {y}.\\tag{2b}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            302,
+            795,
+            635,
+            827
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "3 LINE INTEGRALS AND CAUCHY'S THEOREM",
+        "bbox": [
+            112,
+            47,
+            500,
+            61
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "page_number",
+        "text": "6",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "page_footnote",
+        "text": "$^{1}$ In order to truly prove part (i') we would need a more technically precise definition of simply connected so we could say that all closed curves within A can be continuously deformed to each other.",
+        "bbox": [
+            111,
+            835,
+            825,
+            864
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "For reference, we note that using the path $\\gamma(t) = x(t) + iy(t)$ , with $\\gamma(0) = z_{0}$ and $\\gamma(b) = z$ we have",
+        "bbox": [
+            111,
+            93,
+            816,
+            109
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} F (z) = \\int_ {z _ {0}} ^ {z} f (w) d w & = \\int_ {z _ {0}} ^ {z} (u (x, y) + i v (x, y)) (d x + i d y) \\\\ & = \\int_ {0} ^ {b} (u (x (t), y (t)) + i v (x (t), y (t)) (x ^ {\\prime} (t) + i y ^ {\\prime} (t)) d t. \\end{array}\\tag{3}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            205,
+            119,
+            733,
+            199
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Our goal now is to prove that the Cauchy-Riemann equations given in Equation 3 hold for $F(z)$ . The figure below shows an arbitrary path from $z_0$ to $z$ , which can be used to compute $F(z)$ . To compute the partials of $F$ we'll need the straight lines that continue $C$ to $z + h$ or $z + ih$ .",
+        "bbox": [
+            111,
+            210,
+            825,
+            262
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/4989a1397a1563b171000d629114d0e4784ee507ba6b19dd14d452f6e2f267c0.jpg",
+        "image_caption": [
+            "Paths for proof of Cauchy's theorem"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            352,
+            268,
+            584,
+            445
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "To prepare the rest of the argument we remind you that the fundamental theorem of calculus implies",
+        "bbox": [
+            111,
+            476,
+            825,
+            493
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\lim _ {h \\to 0} \\frac {\\int_ {0} ^ {h} g (t) d t}{h} = g (0).\\tag{4}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            383,
+            505,
+            552,
+            544
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(That is, the derivative of the integral is the original function.)",
+        "bbox": [
+            112,
+            549,
+            563,
+            566
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "First we'll look at $\\frac{\\partial F}{\\partial x}$ . So, fix $z = x + iy$ . Looking at the paths in the figure above we have",
+        "bbox": [
+            111,
+            569,
+            769,
+            601
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\nF (z + h) - F (z) = \\int_ {C + C _ {x}} f (w) d w - \\int_ {C} f (w) d w = \\int_ {C _ {x}} f (w) d w.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            223,
+            611,
+            714,
+            648
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "The curve $C_{x}$ is parametrized by $\\gamma(t)=x+t+iy$ , with $0\\leq t\\leq h$ . So,",
+        "bbox": [
+            111,
+            661,
+            622,
+            678
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\frac {\\partial F}{\\partial x} = \\lim _ {h \\to 0} \\frac {F (z + h) - F (z)}{h} = \\lim _ {h \\to 0} \\frac {\\int_ {C _ {x}} f (w) d w}{h} \\\\ \\qquad = \\lim _ {h \\to 0} \\frac {\\int_ {0} ^ {h} u (x + t , y) + i v (x + t , y) d t}{h} \\\\ \\qquad = u (x, y) + i v (x, y) \\\\ \\qquad = f (z). \\end{array}\\tag{5}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            230,
+            689,
+            705,
+            810
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "The second to last equality follows from Equation 4.",
+        "bbox": [
+            111,
+            825,
+            491,
+            843
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "3 LINE INTEGRALS AND CAUCHY'S THEOREM",
+        "bbox": [
+            112,
+            47,
+            500,
+            61
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "page_number",
+        "text": "7",
+        "bbox": [
+            810,
+            47,
+            823,
+            61
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Similarly, we get (remember: $w = z + it$ , so $dw = i dt$ )",
+        "bbox": [
+            112,
+            93,
+            514,
+            109
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} & {\\frac {1}{i} \\frac {\\partial F}{\\partial y} = \\lim _ {h \\to 0} \\frac {F (z + i h) - F (z)}{i h} = \\lim _ {h \\to 0} \\frac {\\int_ {C _ {y}} f (w) d w}{i h}} \\\\ & {\\qquad = \\lim _ {h \\to 0} \\frac {\\int_ {0} ^ {h} u (x , y + t) + i v (x , y + t) i d t}{i h}} \\\\ & {\\qquad = u (x, y) + i v (x, y)} \\\\ & {\\qquad = f (z).} \\end{array}\\tag{6}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            217,
+            119,
+            720,
+            243
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Together Equations 5 and 6 show",
+        "bbox": [
+            111,
+            257,
+            357,
+            273
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {\\partial F}{\\partial x} = \\frac {1}{i} \\frac {\\partial F}{\\partial y}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            393,
+            270,
+            542,
+            303
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "By Equation 2a we have shown that $F$ is analytic and $F' = f$ . $\\square$",
+        "bbox": [
+            112,
+            309,
+            584,
+            325
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "3.7 Extensions of Cauchy's theorem",
+        "text_level": 2,
+        "bbox": [
+            112,
+            352,
+            431,
+            369
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Cauchy's theorem requires that the function $f(z)$ be analytic on a simply connected region. In cases where it is not, we can extend it in a useful way.",
+        "bbox": [
+            111,
+            385,
+            825,
+            419
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Suppose R is the region between the two simple closed curves $C_{1}$ and $C_{2}$ . Note, both $C_{1}$ and $C_{2}$ are oriented in a counterclockwise direction.",
+        "bbox": [
+            111,
+            425,
+            825,
+            459
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/40bfd4b07b6cc4ce927f90310ba1f9f061e534ce5a19d1c6c5eadcd401625643.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            393,
+            460,
+            537,
+            569
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Theorem 3.14. (Extended Cauchy's theorem) If $f(z)$ is analytic on $R$ then",
+        "bbox": [
+            112,
+            579,
+            653,
+            595
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C _ {1} - C _ {2}} f (z) d z = 0.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            393,
+            604,
+            542,
+            645
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Proof. The proof is based on the following figure. We ‘cut’ both $C_{1}$ and $C_{2}$ and connect them by two copies of $C_{3}$ , one in each direction. (In the figure we have drawn the two copies of $C_{3}$ as separate curves, in reality they are the same curve traversed in opposite directions.)",
+        "bbox": [
+            111,
+            667,
+            825,
+            719
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/2cd89771e340b5f0a2cd85f9d8fe867f265677fcdb771b2da15f62fcf4b6ef72.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            401,
+            724,
+            532,
+            827
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "With $C_3$ acting as a cut, the region enclosed by $C_1 + C_3 - C_2 - C_3$ is simply connected, so Cauchy's Theorem 3.13 applies. We get",
+        "bbox": [
+            111,
+            839,
+            825,
+            873
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C _ {1} + C _ {3} - C _ {2} - C _ {3}} f (z) d z = 0\n$$",
+        "text_format": "latex",
+        "bbox": [
+            372,
+            871,
+            566,
+            909
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "LINE INTEGRALS AND CAUCHY'S THEOREM",
+        "bbox": [
+            138,
+            47,
+            500,
+            61
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "page_number",
+        "text": "8",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "The contributions of $C_3$ and $-C_3$ cancel, which leaves $\\int_{C_1 - C_2} f(z) dz = 0$ . QED",
+        "bbox": [
+            112,
+            88,
+            705,
+            127
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Note. This clearly implies $\\int_{C_1} f(z) dz = \\int_{C_2} f(z) dz$ .",
+        "bbox": [
+            112,
+            128,
+            504,
+            167
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Example 3.15. Let $f(z) = 1/z$ . $f(z)$ is defined and analytic on the punctured plane.",
+        "bbox": [
+            111,
+            171,
+            720,
+            188
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/da4ce1169227d50c27e3d8b1ba8a68d80d7fcc49dbfef6e35e6f489fe0c70b65.jpg",
+        "image_caption": [
+            "Punctured plane: C - {0}"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            401,
+            199,
+            531,
+            300
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Question: What values can $\\int_{C} f(z) dz$ take for C a simple closed curve (positively oriented) in the plane?",
+        "bbox": [
+            111,
+            330,
+            825,
+            378
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Solution: We have two cases (i) $C_{1}$ not around 0, and (ii) $C_{2}$ around 0",
+        "bbox": [
+            111,
+            383,
+            616,
+            401
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/1555e3bedd8f59746672e65317846220567d9fbcedff47444549923c46c4d559.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            316,
+            410,
+            612,
+            527
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Case (i): Cauchy's theorem applies directly because the interior does not contain the problem point at the origin. Thus,",
+        "bbox": [
+            111,
+            542,
+            825,
+            575
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C _ {1}} f (z) d z = 0.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            405,
+            573,
+            531,
+            611
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Case (ii): we will show that",
+        "bbox": [
+            112,
+            622,
+            318,
+            638
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C _ {2}} f (z) d z = 2 \\pi i.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            398,
+            635,
+            539,
+            674
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Let $C_3$ be a small circle of radius $a$ centered at 0 and entirely inside $C_2$ .",
+        "bbox": [
+            111,
+            679,
+            625,
+            696
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/b839d358b8784a11e3a8fe67aa39eb988aef9edce450d6b5d6932b1a96268a02.jpg",
+        "image_caption": [
+            "Figure for part (ii)"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            367,
+            705,
+            563,
+            859
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "header",
+        "text": "3 LINE INTEGRALS AND CAUCHY'S THEOREM",
+        "bbox": [
+            112,
+            47,
+            498,
+            61
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "page_number",
+        "text": "9",
+        "bbox": [
+            810,
+            47,
+            823,
+            61
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "By the extended Cauchy theorem we have",
+        "bbox": [
+            111,
+            93,
+            419,
+            109
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C _ {2}} f (z) d z = \\int_ {C _ {3}} f (z) d z = \\int_ {0} ^ {2 \\pi} i d t = 2 \\pi i.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            300,
+            121,
+            635,
+            162
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Here, the line integral for $C_{3}$ was computed directly using the usual parametrization of a circle.",
+        "bbox": [
+            111,
+            172,
+            795,
+            190
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Answer to the question: The only possible values are 0 and $2\\pi i$ .",
+        "bbox": [
+            112,
+            195,
+            584,
+            213
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "We can extend this answer in the following way:",
+        "bbox": [
+            111,
+            226,
+            465,
+            243
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "If $C$ is not simple, then the possible values of",
+        "bbox": [
+            111,
+            250,
+            446,
+            266
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C} f (z) d z\n$$",
+        "text_format": "latex",
+        "bbox": [
+            424,
+            277,
+            513,
+            314
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "are $2\\pi ni$ , where n is the number of times C goes (counterclockwise) around the origin 0.",
+        "bbox": [
+            112,
+            324,
+            750,
+            340
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Definition. n is called the winding number of C around 0. n also equals the number of times C crosses the positive x-axis, counting +1 for crossing from below and -1 for crossing from above.",
+        "bbox": [
+            111,
+            347,
+            825,
+            382
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/ea480ac6d7f1b7f8cc4499e8af06e5d8c4e2c661f19fa7982263601fbcbaf044.jpg",
+        "image_caption": [
+            "A curve with winding number 2 around the origin."
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            370,
+            392,
+            558,
+            535
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Example 3.16. A further extension: using the same trick of cutting the region by curves to make it simply connected we can show that if f is analytic in the region R shown below then",
+        "bbox": [
+            111,
+            566,
+            825,
+            602
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C _ {1} - C _ {2} - C _ {3} - C _ {4}} f (z) d z = 0.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            370,
+            612,
+            566,
+            651
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/32514265e664568544cb014e13ff7561f300cacfa8f6fbd4c7fb6c7c8b033bc6.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            348,
+            671,
+            584,
+            772
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "That is, $C_1 - C_2 - C_3 - C_4$ is the boundary of the region $R$ .",
+        "bbox": [
+            112,
+            784,
+            545,
+            801
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Orientation. It is important to get the orientation of the curves correct. One way to do this is to make sure that the region R is always to the left as you traverse the curve. In the above example. The region is to the right as you traverse $C_{2}$ , $C_{3}$ or $C_{4}$ in the direction indicated. This is why we put a minus sign on each when describing the boundary.",
+        "bbox": [
+            111,
+            808,
+            826,
+            877
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "3 LINE INTEGRALS AND CAUCHY'S THEOREM",
+        "bbox": [
+            112,
+            47,
+            500,
+            63
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "page_number",
+        "text": "10",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Spring 2018",
+        "bbox": [
+            104,
+            175,
+            202,
+            193
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "18.04 Complex Variables with Applications",
+        "bbox": [
+            107,
+            152,
+            483,
+            172
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms.",
+        "bbox": [
+            104,
+            244,
+            808,
+            263
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "header",
+        "text": "MIT OpenCourseWare\nhttps://ocw.mit.edu",
+        "bbox": [
+            104,
+            70,
+            277,
+            104
+        ],
+        "page_idx": 10
+    }
+]

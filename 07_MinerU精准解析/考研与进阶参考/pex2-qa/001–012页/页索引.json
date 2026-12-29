@@ -1,0 +1,2752 @@
+[
+    {
+        "type": "text",
+        "text": "18.04 Practice problems exam 2, Spring 2018 Solutions",
+        "text_level": 1,
+        "bbox": [
+            192,
+            89,
+            745,
+            109
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 1. Harmonic functions",
+        "text_level": 2,
+        "bbox": [
+            112,
+            128,
+            351,
+            145
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(a) Show $u(x, y) = x^{3} - 3xy^{2} + 3x^{2} - 3y^{2}$ is harmonic and find a harmonic conjugate.",
+        "bbox": [
+            111,
+            146,
+            735,
+            164
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "It's easy to compute:",
+        "bbox": [
+            112,
+            171,
+            267,
+            186
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\nu _ {x} = 3 x ^ {2} - 3 y ^ {2} + 6 x,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            259,
+            198,
+            421,
+            219
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\nu _ {x x} = 6 x + 6\n$$",
+        "text_format": "latex",
+        "bbox": [
+            573,
+            200,
+            676,
+            219
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\nu _ {y} = - 6 x y - 6 y,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            261,
+            222,
+            390,
+            239
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\nu _ {y y} = - 6 x - 6\n$$",
+        "text_format": "latex",
+        "bbox": [
+            563,
+            222,
+            676,
+            239
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "It's clear that $\\nabla^2 u = u_{xx} + u_{yy} = 0$ , so $u$ is harmonic.",
+        "bbox": [
+            111,
+            253,
+            493,
+            271
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "If v is a conjugate harmonic function to u, then $u + iv$ is analytic and the Cauchy-Riemann equations tell us that $v_{x} = -u_{y}$ and $v_{y} = u_{x}$ . Therefore, we can integrate $u_{x}$ and $u_{y}$ to find v.",
+        "bbox": [
+            111,
+            277,
+            825,
+            311
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\nv _ {x} = - u _ {y} = 6 x y + 6 y\n$$",
+        "text_format": "latex",
+        "bbox": [
+            207,
+            325,
+            372,
+            344
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\Rightarrow v = 3 x ^ {2} y + 6 x y + g (y)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            532,
+            324,
+            728,
+            343
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\nv _ {y} = u _ {x} = 3 x ^ {2} - 3 y ^ {2} + 6 x\n$$",
+        "text_format": "latex",
+        "bbox": [
+            210,
+            347,
+            403,
+            367
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\Rightarrow v = 3 x ^ {2} y - y ^ {3} + 6 x y + h (x)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            495,
+            347,
+            728,
+            366
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Comparing the two expressions for $v$ we see that $g(y) = -y^3 + C$ and $h(x) = C$ . So $v = 3x^2y - y^3 + 6xy + C$",
+        "bbox": [
+            112,
+            404,
+            885,
+            425
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(b) Find all harmonic functions u on the unit disk such that $u(1/2) = 2$ and $u(z) \\geq 2$ for all z in the disk.",
+        "bbox": [
+            111,
+            446,
+            825,
+            481
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Solution: The only possibility is the constant function $u(z) \\equiv 2$ . The maximum principle for harmonic functions says that if u takes a relative maximum or minimum at an interior point then it is constant. (This is a consequence of the mean value theorem.)",
+        "bbox": [
+            111,
+            487,
+            825,
+            539
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(c) The temperature of the boundary of the unit disk is maintained at T = 1 in the first quadrant, T = 2 in the second quadrant, T = 3 in the third quadrant and T = 4 in the fourth quadrant. What is the temperature at the center of the disk",
+        "bbox": [
+            111,
+            545,
+            825,
+            595
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Solution: The mean value theorem says that $f(0)$ is the average over any circle centered at 0. This is clearly the average of the (constant) values in each quadrant. So $f(0) = 2.5$ .",
+        "bbox": [
+            111,
+            602,
+            825,
+            637
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(d) Show that if u and v are conjugate harmonic functions then uv is harmonic.",
+        "bbox": [
+            112,
+            642,
+            683,
+            659
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Solution: Easy method. We know $f = u + iv$ is analytic. Therefore $f^{2} = u^{2} - y^{2} + 2iuv$ is also analytic. So, $\\operatorname{Im}(f^{2}) = 2uv$ is harmonic. QED",
+        "bbox": [
+            111,
+            664,
+            825,
+            699
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Calculation method.",
+        "bbox": [
+            112,
+            705,
+            274,
+            722
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r} (u v) _ {x x} = u _ {x x} v + 2 u _ {x} v _ {x} + u v _ {x x} \\\\ (u v) _ {y y} = u _ {y y} v + 2 u _ {y} v _ {y} + u v _ {y y} \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            357,
+            737,
+            578,
+            776
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "We know $u, v$ are harmonic and satisfy the Cauchy-Riemann equations $u_x = v_y$ , $u_y = -v_x$ . So adding the above equations we get",
+        "bbox": [
+            111,
+            787,
+            823,
+            821
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n(u v) _ {x x} + (u v) _ {y y} = \\left(u _ {x x} + u _ {y y}\\right) v + 2 \\left(- u _ {x} u _ {y} + u _ {x} u _ {y}\\right) + u \\left(v _ {x x} + v _ {y y}\\right) = 0.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            215,
+            834,
+            720,
+            853
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "We have shown that uv is harmonic.",
+        "bbox": [
+            111,
+            864,
+            375,
+            881
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(e) Show that if $u$ is harmonic then $u_x$ is harmonic.",
+        "bbox": [
+            111,
+            887,
+            478,
+            905
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "1",
+        "bbox": [
+            462,
+            926,
+            473,
+            939
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Solution: Easy method. For some conjugate $v$ , $f = u + iv$ is harmonic. Since $f' = u_x + iv_x$ , we know $\\operatorname{Re}(f') = u_x$ is harmonic.",
+        "bbox": [
+            111,
+            92,
+            825,
+            125
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Direct calculation $(u_x)_{xx} + (u_x)_{yy} = (u_{xx} + u_{yy})_x = 0$ .",
+        "bbox": [
+            111,
+            132,
+            506,
+            150
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(f) Show that if u is harmonic and $u^{2}$ is harmonic the u is constant.",
+        "bbox": [
+            112,
+            155,
+            596,
+            172
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(We always assume harmonic functions are real valued.)",
+        "bbox": [
+            111,
+            179,
+            522,
+            195
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Solution: We calculate this directly.",
+        "bbox": [
+            111,
+            202,
+            374,
+            218
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n(u ^ {2}) _ {x x} = 2 (u _ {x}) ^ {2} + 2 u u _ {x x}, \\qquad (u ^ {2}) _ {y y} = 2 (u _ {y}) ^ {2} + 2 u u _ {y y}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            271,
+            229,
+            665,
+            252
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Assume that u and $u^{2}$ are harmonic, then",
+        "bbox": [
+            111,
+            263,
+            411,
+            280
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n0 = (u ^ {2}) _ {x x} + (u ^ {2}) _ {y y} = 2 ((u _ {x}) ^ {2} + (u _ {y}) ^ {2}) + 2 u (u _ {x x} + u _ {y y}) = 2 ((u _ {x}) ^ {2} + (u _ {y}) ^ {2}).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            202,
+            291,
+            732,
+            313
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "As a sum of squares, $(u_{x})^{2} + (u_{y})^{2} = 0$ implies $u_{x} = u_{y} = 0$ . This implies u is constant. QED.",
+        "bbox": [
+            112,
+            324,
+            782,
+            343
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Problem 2.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            378,
+            200,
+            393
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Let $f(z) = \\frac{1}{(z - 1)(z - 3)}$ . Find Laurent series for $f$ on each of the 3 annular regions centered at $z = 0$ where $f$ is analytic.",
+        "bbox": [
+            111,
+            393,
+            823,
+            436
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Solution: The poles are at z = 1 and z = 3. This divides the plane into 3 annular regions, with f analytic on each region:",
+        "bbox": [
+            111,
+            443,
+            825,
+            478
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\nA _ {1}: | z | <   1, \\quad A _ {2}: 1 <   | z | <   3, \\quad A _ {3}: 3 <   | z |.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            264,
+            491,
+            673,
+            508
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/09672883ade4ba1d20de267297066b7f9b42eb33eec1b420ae09d30c42242f96.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            334,
+            525,
+            594,
+            702
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Using partial fractions we get $f(z) = -\\frac{1}{2} \\cdot \\frac{1}{z-1} + \\frac{1}{2} \\cdot \\frac{1}{z-3}$ . We write each of these terms as geometric series in each region.",
+        "bbox": [
+            111,
+            714,
+            823,
+            750
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n{\\frac {1}{z - 1}} = - {\\frac {1}{1 - z}} = - (1 + z + z ^ {2} + \\ldots)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            166,
+            760,
+            450,
+            794
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(converges for $|z| < 1$ )",
+        "bbox": [
+            601,
+            768,
+            771,
+            786
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n{\\frac {1}{z - 1}} = {\\frac {1}{z (1 - 1 / z)}} = {\\frac {1}{z}} \\left(1 + {\\frac {1}{z}} + {\\frac {1}{z ^ {2}}} + \\dots\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            166,
+            794,
+            491,
+            827
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(converges for $|z| > 1$ )",
+        "bbox": [
+            601,
+            800,
+            771,
+            818
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n{\\frac {1}{z - 3}} = - {\\frac {1}{3 (1 - z / 3)}} = - (1 + (z / 3) + (z / 3) ^ {2} + \\ldots)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            166,
+            829,
+            550,
+            862
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(converges for $|z| < 3$ )",
+        "bbox": [
+            602,
+            835,
+            771,
+            854
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n{\\frac {1}{z - 3}} = {\\frac {1}{z (1 - 3 / z)}} = {\\frac {1}{z}} \\left(1 + {\\frac {3}{z}} + {\\frac {3 ^ {2}}{z ^ {2}}} + \\ldots\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            166,
+            864,
+            495,
+            901
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(converges for $|z| > 3$ )",
+        "bbox": [
+            602,
+            875,
+            771,
+            892
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "18.04 Practice problems exam 2, Spring 2018 Solutions",
+        "bbox": [
+            114,
+            47,
+            517,
+            64
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "2",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "On each region we can add the appropriate form of these series.",
+        "bbox": [
+            111,
+            92,
+            573,
+            109
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "On $A_{1}: |z| < 1$ :",
+        "bbox": [
+            112,
+            114,
+            243,
+            133
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {1}{2} \\left(1 + z + z ^ {2} + \\ldots\\right) - \\frac {1}{2} \\cdot \\frac {1}{3} \\left(1 + z / 3 + (z / 3) ^ {2} + \\ldots\\right) = \\frac {1}{2} \\sum_ {n = 0} ^ {\\infty} \\left(1 - \\frac {1}{3 ^ {n + 1}}\\right) z ^ {n}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            158,
+            143,
+            777,
+            186
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "On $A_{2}: 1 < |z| < 3$ :",
+        "bbox": [
+            112,
+            204,
+            274,
+            222
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = - \\frac {1}{2} \\cdot \\frac {1}{z} \\left(1 + \\frac {1}{z} + \\frac {1}{z ^ {2}} + \\dots\\right) - \\frac {1}{6} \\left(1 + z / 3 + (z / 3) ^ {2} + \\dots\\right) = - \\frac {1}{2} \\sum_ {n = 1} ^ {\\infty} \\frac {1}{z ^ {n}} - \\frac {1}{6} \\sum_ {n = 0} ^ {\\infty} (z / 3) ^ {n}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            129,
+            234,
+            805,
+            277
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "On $A_{3}: |z| > 3$ :",
+        "bbox": [
+            112,
+            294,
+            243,
+            311
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = - \\frac {1}{2} \\cdot \\frac {1}{z} \\left(1 + \\frac {1}{z} + \\frac {1}{z ^ {2}} + \\dots\\right) + \\frac {1}{2 z} \\left(1 + \\frac {3}{z} + \\frac {3 ^ {3}}{z ^ {2}} + \\dots\\right) = \\frac {1}{2} \\sum_ {n = 1} ^ {\\infty} \\frac {(- 1 + 3 ^ {n - 1})}{z ^ {n}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            163,
+            324,
+            771,
+            366
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Problem 3.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            406,
+            202,
+            422
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Find the first few terms of the Laurent series around 0 for the following.",
+        "bbox": [
+            111,
+            424,
+            630,
+            441
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(a) $f(z) = z^{2} \\cos(1/3z)$ for $0 < |z|$ .",
+        "bbox": [
+            112,
+            446,
+            375,
+            464
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Solution: Using the known series for $\\cos(z)$ we get",
+        "bbox": [
+            111,
+            469,
+            483,
+            487
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = z ^ {2} \\left(1 - \\frac {1}{2 ! \\cdot 3 ^ {2} z ^ {2}} + \\frac {1}{4 ! \\cdot 3 ^ {4} z ^ {4}} - \\dots\\right) = z ^ {2} - \\frac {1}{2 ! \\cdot 3 ^ {2}} + \\frac {1}{4 ! \\cdot 3 ^ {4} z ^ {2}} - \\dots\n$$",
+        "text_format": "latex",
+        "bbox": [
+            194,
+            497,
+            741,
+            532
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(b) $f(z) = \\frac{1}{\\mathrm{e}^z - 1}$ for $0 < |z| < R$ . What is $R$ ?",
+        "bbox": [
+            112,
+            547,
+            457,
+            579
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Solution: Writing out $e^{z}$ as a power series we have",
+        "bbox": [
+            111,
+            580,
+            480,
+            598
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {1}{z + z ^ {2} / 2 ! + z ^ {3} / 3 ! + \\ldots} = \\frac {1}{z} \\cdot \\frac {1}{1 + z / 2 ! + z ^ {2} / 3 ! + \\ldots}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            243,
+            608,
+            691,
+            643
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "For z near 0 the expression $z/2! + z^{2}/3! + \\ldots$ is small so we can use the geometric series:",
+        "bbox": [
+            111,
+            656,
+            763,
+            674
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {1}{z} \\left(1 - (z / 2! + z ^ {2} / 3! + \\ldots) + (z / 2! + z ^ {2} / 3! + \\ldots) ^ {2} - (z / 2! + z ^ {2} / 3! + \\ldots) ^ {3} + \\ldots\\right).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            140,
+            686,
+            795,
+            718
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "It is hard to get a general expression for the terms of this series, but we can compute the first few explicitly.",
+        "bbox": [
+            111,
+            726,
+            825,
+            761
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {1}{z} \\left(1 - \\frac {z}{2} + z ^ {2} (- 1 / 3! + 1 / 4) + z ^ {3} (- 1 / 4! + 2 / (2! 3!) - 1 / 8)\\right) = \\frac {1}{z} \\left(1 - \\frac {z}{2} + \\frac {z ^ {2}}{1 2} - 0 \\cdot z ^ {3} + \\dots\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            112,
+            772,
+            857,
+            808
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Problem 4.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            849,
+            202,
+            866
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "18.04 Practice problems exam 2, Spring 2018 Solutions",
+        "bbox": [
+            114,
+            47,
+            517,
+            64
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "3",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "footer",
+        "text": "What is the annulus of convergence for $\\sum_{n=-\\infty}^{\\infty}\\frac{z^n}{2^{|n|}}$ .",
+        "bbox": [
+            112,
+            862,
+            472,
+            904
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "footer",
+        "text": "$\\sum_{n = -\\infty}^{\\infty}\\frac{z^{n}}{2^{|n|}}.$",
+        "bbox": [
+            397,
+            862,
+            468,
+            904
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(b)",
+        "bbox": [
+            112,
+            541,
+            138,
+            556
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Solution: We find region for singular and regular parts separately.",
+        "bbox": [
+            111,
+            92,
+            586,
+            109
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Singular part: $\\sum_{n=1}^{\\infty} \\frac{1}{2^n z^n}$ . Either by recognizing this as a geometric series or using the ratio test we see it converges if $|z| > 1/2$ .",
+        "bbox": [
+            111,
+            114,
+            825,
+            171
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Regular part: $\\sum_{n=0}^{\\infty}\\frac{z^{n}}{2^{n}}$ . Either by recognizing this as a geometric series or using the ratio test we see it converges if $|z| < 2$ .",
+        "bbox": [
+            111,
+            176,
+            825,
+            233
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "The annulus of convergence is $\\boxed{1/2 < |z| < 2}$ .",
+        "bbox": [
+            112,
+            236,
+            454,
+            257
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Problem 5.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            291,
+            200,
+            306
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Find and classify the isolated singularities of each of the following. Compute the residue at each such singularity.",
+        "bbox": [
+            111,
+            309,
+            823,
+            342
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(a) $f_{1}(z) = \\frac{z^{3} + 1}{z^{2}(z + 1)}$",
+        "bbox": [
+            112,
+            347,
+            274,
+            382
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Solution: $f_{1}$ has a pole of order 2 at $z = 0$ and a apparently a simple pole at $z = -1$ . (In fact we will see that $z = -1$ is a removable singularity.)",
+        "bbox": [
+            111,
+            385,
+            823,
+            419
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "$\\text{Res}(f_1,0)$ : Let $g(z) = z^2 f_1(z) = \\frac{z^3 + 1}{z + 1}$ . Clearly we want the coefficient of $z$ in the Taylor series for $g$ . That is $\\boxed{\\text{Res}(f_1,0) = g'(0) = -1}$ . (Alternatively we could have written $1/(z + 1)$ as a geometric series and found the coefficient of $z$ from that.)",
+        "bbox": [
+            111,
+            425,
+            825,
+            484
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "$Res(f_{1},-1)$ : Let $g(z)=(z+1)f_{1}(z)=\\frac{z^{3}+1}{z^{2}}$ . $\\text{Res}(f_{1},-1)=g(-1)=0$ . So the singularity is removable. In retrospect we could have seen this because $z^{+}1=(z+1)(z^{2}-z+1)$ .",
+        "bbox": [
+            112,
+            492,
+            825,
+            530
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf _ {2} (z) = \\frac {1}{\\mathrm{e} ^ {z} - 1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            140,
+            535,
+            251,
+            565
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Solution: $f_{2}$ has poles whenever $\\mathrm{e}^{z} - 1 = 0$ , i.e. when $z = 2n\\pi i$ for any integer $n$ . We'll show the poles are simple and compute their residues all at once by computing $\\lim_{z \\to 2n\\pi i} (z - 2n\\pi i)f_{z}(z)$ .",
+        "bbox": [
+            111,
+            568,
+            823,
+            604
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (f, 2 n \\pi i) = \\lim _ {z \\rightarrow 2 n \\pi i} (z - 2 n \\pi i) f _ {z} (z) = \\lim _ {z \\rightarrow 2 n \\pi i} \\frac {z - 2 n \\pi i}{\\mathrm{e} ^ {z} - 1} = \\frac {1}{\\mathrm{e} ^ {2 n \\pi i}} = 1.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            214,
+            619,
+            723,
+            651
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(The limit was computed using L'Hospital's rule.) Since the limit exists the pole is simple and the limit is the residue.",
+        "bbox": [
+            111,
+            660,
+            823,
+            693
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf _ {3} (z) = \\cos (1 - 1 / z)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            112,
+            700,
+            295,
+            717
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Solution: $f_{3}$ has exactly one singularity, which is at $z = 0$ . We'll find the residue by computing the first few terms of the Laurent expansion.",
+        "bbox": [
+            111,
+            723,
+            823,
+            756
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\cos (1 - 1 / z) = \\frac {\\mathrm{e} ^ {i (1 - 1 / z)} + \\mathrm{e} ^ {- i (1 - 1 / z)}}{2} = \\frac {\\mathrm{e} ^ {i} \\mathrm{e} ^ {- i / z} + \\mathrm{e} ^ {- i} \\mathrm{e} ^ {i / z}}{2}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            261,
+            766,
+            674,
+            801
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Using the power series for $e^{w}$ we have",
+        "bbox": [
+            111,
+            809,
+            393,
+            825
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{e} ^ {i} \\mathrm{e} ^ {- i / z} = \\mathrm{e} ^ {i} \\left(1 - \\frac {i}{z} - \\frac {1}{2 z ^ {2}} + \\dots\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            341,
+            835,
+            586,
+            868
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{e} ^ {- i} \\mathrm{e} ^ {i / z} = \\mathrm{e} ^ {- i} \\left(1 + \\frac {i}{z} - \\frac {1}{2 z ^ {2}} + \\dots\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            341,
+            869,
+            594,
+            902
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "18.04 Practice problems exam 2, Spring 2018 Solutions",
+        "bbox": [
+            114,
+            47,
+            517,
+            64
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "page_number",
+        "text": "4",
+        "bbox": [
+            810,
+            47,
+            825,
+            60
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Looking at just the 1/z terms we have",
+        "bbox": [
+            111,
+            92,
+            393,
+            109
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (f _ {3}, 0) = \\frac {- i \\mathrm{e} ^ {i} + i \\mathrm{e} ^ {- i}}{2} = \\sin (1).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            341,
+            119,
+            594,
+            154
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Alternatively we could have used the trig identity $\\cos(1-1/z)=\\cos(1)\\cos(1/z)+\\sin(1)\\sin(1/z)$ .",
+        "bbox": [
+            112,
+            169,
+            816,
+            186
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Problem 6.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            223,
+            202,
+            238
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(a) Find a function $f$ that has a pole of order 2 at $z = 1 + i$ and essential singularies at $z = 0$ and $z = 1$ .",
+        "bbox": [
+            111,
+            239,
+            826,
+            273
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Solution: It's easiest to write this as a sum.",
+        "bbox": [
+            111,
+            280,
+            424,
+            297
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\mathrm{e} ^ {1 / z} + \\mathrm{e} ^ {1 / (z - 1)} + \\frac {1}{(z - 1 - i) ^ {2}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            330,
+            305,
+            607,
+            339
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "The term $\\mathrm{e}^{1 / z}$ has an essential singularity at $z = 0$ . Since the other two terms are analytic at $z = 1$ , $f$ has an essential singularity at $z = 0$ .",
+        "bbox": [
+            111,
+            351,
+            823,
+            386
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "The singularities at 1 and $1 + i$ can be analyzed in the same manner.",
+        "bbox": [
+            112,
+            392,
+            604,
+            409
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(b) Find a function $f$ that has a removable singularity at $z = 0$ , a pole of order 6 at $z = 1$ and an essential singularity at $z = i$ .",
+        "bbox": [
+            111,
+            415,
+            825,
+            449
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Solution: We'll do this in the same way as part (a).",
+        "bbox": [
+            111,
+            455,
+            480,
+            473
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {z ^ {2} + 8 z}{\\sin (z)} + \\frac {1}{(z - 1) ^ {6}} + \\mathrm{e} ^ {1 / (z - i)}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            328,
+            484,
+            607,
+            520
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Problem 7.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            560,
+            202,
+            575
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "True or false. If true give an argument. If false give a counterexample",
+        "bbox": [
+            111,
+            577,
+            617,
+            595
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(a) If $f$ and $g$ have a pole at $z_0$ then $f + g$ has a pole at $z_0$ .",
+        "bbox": [
+            111,
+            601,
+            544,
+            618
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(b) If f and g have a pole at $z_{0}$ and both have nonzero residues the fg has a pole at $z_{0}$ with a nonzero residue.",
+        "bbox": [
+            111,
+            625,
+            825,
+            657
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(c) If $f$ has an essential singularity at $z = 0$ and $g$ has a pole of finite order at $z = 0$ the $f + g$ has an essential singularity at $z = 0$ .",
+        "bbox": [
+            111,
+            664,
+            823,
+            698
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(d) If $f(z)$ has a pole of order m at z = 0 then $f(z^{2})$ has a pole of order 2m",
+        "bbox": [
+            112,
+            704,
+            660,
+            720
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Answers.(a) False. Counterexample: $f(z) = 1/z$ , $g(z) = -1/z$ .",
+        "bbox": [
+            112,
+            727,
+            576,
+            744
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(b) False. Counterexample: $f(z) = 1/z$ , $g(z) = 1/z$ .",
+        "bbox": [
+            112,
+            750,
+            496,
+            767
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(c) True. When you add Laurent series you simply add the coefficients. The singular part of the series for $f$ has infinitely many nonzero coefficients. After a certain point, the singular part of $g$ has all zero coefficients. So after that point, the singular part of $f + g$ has the same coefficients as $f$ . That is, it has infinitely many nonzero coefficients, so the singularity is essential.",
+        "bbox": [
+            109,
+            773,
+            825,
+            840
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(d) True. We know $f(z) = z^{-m}g(z)$ , where $g(0) \\neq 0$ . So, $f(z)^2 = z^{-2m}g(z^2)$ , where $g(0^2) \\neq 0$ . This shows, $f(z^2)$ has a 0 of order $2m$ .",
+        "bbox": [
+            111,
+            845,
+            823,
+            882
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "18.04 Practice problems exam 2, Spring 2018 Solutions",
+        "bbox": [
+            114,
+            47,
+            517,
+            64
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "page_number",
+        "text": "5",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Problem 8.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            92,
+            202,
+            108
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Find the Laurent series for each of the following.",
+        "bbox": [
+            112,
+            109,
+            467,
+            126
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "(a) $1/e^{(1-z)}$ for $1 < |z|$ .",
+        "bbox": [
+            112,
+            132,
+            285,
+            148
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Solution: $f(z) = 1 / \\mathrm{e}^{(1-z)} = \\mathrm{e}^{z-1}$ is analytic on the entire plane. So,",
+        "bbox": [
+            111,
+            155,
+            602,
+            172
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\mathrm{e} ^ {- 1} \\mathrm{e} ^ {z} = \\mathrm{e} ^ {- 1} \\left(1 + z + \\frac {z ^ {2}}{2 !} + \\frac {z ^ {3}}{3 !} + \\dots\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            300,
+            176,
+            633,
+            213
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "is the Taylor series for all z. Hence it is the Laurent series on $|z| > 1$ .",
+        "bbox": [
+            111,
+            218,
+            612,
+            234
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Problem 9.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            268,
+            200,
+            284
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Let $h(z) = \\frac{1}{\\sin(z)} - \\frac{1}{z} + \\frac{2z}{z^2 - \\pi^2}$ in the disk $|z| < 2\\pi$ .",
+        "bbox": [
+            111,
+            280,
+            504,
+            314
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "(a) Show that all the apparent singularities are removable.",
+        "bbox": [
+            112,
+            316,
+            535,
+            334
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "(b) Find the first 4 terms of the Taylor series around $z = 0$ .",
+        "bbox": [
+            112,
+            340,
+            537,
+            357
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Answers.(a) The apparent singularities of $h$ are at $0, \\pm \\pi$ . There might be a slicker way to do this part, but here's one that's not too painful.",
+        "bbox": [
+            111,
+            364,
+            825,
+            397
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "At $z = 0$ : $h(z) = \\frac{z - \\sin(z)}{z\\sin(z)} + \\frac{2z}{z^2 - \\pi^2}$ . The second term is analytic, so doesn't contribute to the singularity at 0. Writing out the first term in terms of Taylor series we have",
+        "bbox": [
+            111,
+            402,
+            825,
+            449
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {z - \\sin (z)}{z \\sin (z)} = \\frac {z ^ {3} / 3 ! - z ^ {5} / 5 ! + \\dots}{z ^ {2} - z ^ {4} / 3 ! + \\dots}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            346,
+            454,
+            591,
+            491
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "The numerator has a zero of order 3 and the denominator one of order 2, so the entire term has a 0 of order 1, i.e. the singularity is removable.",
+        "bbox": [
+            111,
+            496,
+            825,
+            529
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "We can play the same game at $z = \\pi$ . To make things easier we use partial fractions",
+        "bbox": [
+            111,
+            536,
+            718,
+            553
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\nh (z) = \\frac {1}{\\sin (z)} - \\frac {1}{z} + \\frac {1}{z - \\pi} + \\frac {1}{z + \\pi} = \\frac {(z - \\pi) + \\sin (z)}{(z - \\pi) \\sin (z)} - \\frac {1}{z} + \\frac {1}{z + \\pi}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            212,
+            558,
+            722,
+            592
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "The second and third terms are analytic at $z = \\pi$ , so don't contribute to the singularity. The first term can be written as",
+        "bbox": [
+            111,
+            595,
+            826,
+            628
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {(z - \\pi) + \\sin (z)}{(z - \\pi) \\sin (z)} = \\frac {(z - \\pi) + \\left(- (z - \\pi) + (z - \\pi) ^ {3} / 3 ! - (z - \\pi) ^ {5} / 5 ! + \\ldots\\right)}{(z - \\pi) \\left(- (z - \\pi) + (z - \\pi) ^ {3} / 3 ! - (z - \\pi) ^ {5} / 5 ! + \\ldots\\right)} = \\frac {(z - \\pi) ^ {3} / 3 !}{(z - \\pi) ^ {2} (- 1 + (z - \\pi) ^ {2} / 2 + \\ldots)}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            112,
+            632,
+            911,
+            672
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "As before, the numerator has a zero of order 3 and the denominator one of order 2, so the singularity is removable.",
+        "bbox": [
+            111,
+            679,
+            826,
+            710
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "The singularity at $z = -\\pi$ is handled identically to $z = \\pi$ .",
+        "bbox": [
+            111,
+            719,
+            527,
+            734
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "(b) For this part let's work on each term in the original expression of $h$ .",
+        "bbox": [
+            112,
+            742,
+            627,
+            758
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} \\frac {1}{\\sin (z)} & = \\frac {1}{z} \\frac {1}{1 - (z ^ {2} / 3 ! - z ^ {4} / 5 ! + \\ldots)} \\\\ & = \\frac {1}{z} \\left(1 + (z ^ {2} / 3! - z ^ {4} / 5! + \\ldots) + (z ^ {2} / 3! - z ^ {4} / 5! + \\ldots) ^ {2} + \\ldots\\right) \\\\ & = \\frac {1}{z} \\left(1 + z ^ {2} / 3! + z ^ {4} (- 1 / 5! + 1 / (3!) ^ {2}) + \\ldots\\right) \\\\ & = \\frac {1}{z} \\left(1 + \\frac {z ^ {2}}{6} + \\frac {7 z ^ {4}}{3 6 0} + \\ldots\\right) \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            217,
+            763,
+            720,
+            900
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "18.04 Practice problems exam 2, Spring 2018 Solutions",
+        "bbox": [
+            114,
+            47,
+            517,
+            64
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "page_number",
+        "text": "6",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n{\\frac {2 z}{z ^ {2} - \\pi^ {2}}} = - {\\frac {2 z}{\\pi^ {2} (1 - z ^ {2} / \\pi^ {2})}} = - {\\frac {2 z}{\\pi^ {2}}} (1 + z ^ {2} / \\pi^ {2} + z ^ {4} / \\pi^ {4} + \\ldots)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            245,
+            103,
+            694,
+            138
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Combining all the parts we get",
+        "bbox": [
+            112,
+            148,
+            339,
+            167
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r} h (z) = \\frac {1}{z} + \\frac {z}{6} + \\frac {7 z ^ {3}}{3 6 0} + \\dots - \\frac {1}{z} - \\frac {2 z}{\\pi^ {2}} - \\frac {2 z ^ {3}}{\\pi^ {4}} + \\dots \\\\ = 0 + z \\left(\\frac {1}{6} - \\frac {2}{\\pi^ {2}}\\right) + z ^ {3} \\left(\\frac {7}{3 6 0} - \\frac {2}{\\pi^ {4}}\\right) + \\dots \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            287,
+            176,
+            647,
+            247
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Problem 10.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            287,
+            210,
+            304
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Find the residue at $\\infty$ of each of the following.",
+        "bbox": [
+            111,
+            305,
+            450,
+            323
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(a) $f(z) = \\mathrm{e}^{z}$",
+        "bbox": [
+            112,
+            328,
+            215,
+            345
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(b) $f(z) = \\frac{z - 1}{z + 1}.$",
+        "bbox": [
+            112,
+            349,
+            246,
+            380
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Answers.(a) Easy method: $f(z)$ is entire so $\\int_{C} f(z) dz = 0$ for all closed C. Since the residue at infinity is minus the integral over a closed curve containing all the singularities we must have $\\operatorname{Res}(f, \\infty) = 0$ .",
+        "bbox": [
+            111,
+            385,
+            825,
+            449
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Method 2. Let $g(w) = \\frac{1}{w^2}\\mathrm{e}^{1 / w}$ . The Laurent series for $g$ is",
+        "bbox": [
+            111,
+            452,
+            535,
+            477
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng (w) = \\frac {1}{w ^ {2}} \\left(1 + \\frac {1}{w} + \\dots\\right).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            364,
+            487,
+            571,
+            520
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "So $\\operatorname{Res}(f, \\infty) = -\\operatorname{Res}(g, 0) = 0$ .",
+        "bbox": [
+            112,
+            529,
+            352,
+            547
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(b) Since Let $g(w) = \\frac{1}{w^2} f(/1 / w) = \\frac{1}{w^2} \\frac{1 / w - 1}{1 / w + 1}$ . Writing $1 / (w + 1)$ as a geometric series we get",
+        "bbox": [
+            111,
+            549,
+            823,
+            585
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng (w) = \\frac {1}{w ^ {2}} (1 - w) (1 - w + w ^ {2} - w ^ {3} + \\dots) = \\frac {1}{w ^ {2}} (1 - 2 w + 2 w ^ {2} - \\dots) = \\frac {1}{w ^ {2}} - \\frac {2}{w} + 2 - \\dots\n$$",
+        "text_format": "latex",
+        "bbox": [
+            130,
+            595,
+            803,
+            630
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Therefore $\\operatorname{Res}(f,\\infty)=-\\operatorname{Res}(g,0)=2.$",
+        "bbox": [
+            112,
+            638,
+            403,
+            656
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Problem 11.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            691,
+            210,
+            709
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Use the following steps to sketch the stream lines for the flow with complex potential $\\Phi(z) = z + \\log(z - i) + \\log(z + i)$",
+        "bbox": [
+            111,
+            710,
+            823,
+            744
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(i) Identify the components, i.e. sources, sinks, etc of the flow.",
+        "bbox": [
+            111,
+            750,
+            557,
+            768
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(ii) Find the stagnation points.",
+        "bbox": [
+            111,
+            773,
+            336,
+            791
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(iii) Sketch the flow near each of the sources.",
+        "bbox": [
+            111,
+            796,
+            437,
+            814
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(iv) Sketch the flow far from the sources.",
+        "bbox": [
+            111,
+            819,
+            406,
+            837
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(v) Tie the picture together.",
+        "bbox": [
+            112,
+            842,
+            313,
+            859
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Solution: (i) The log terms with positive coefficients represent sources. The term z represents a steady stream. So this is two sources in a steady stream.",
+        "bbox": [
+            111,
+            864,
+            826,
+            900
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "18.04 Practice problems exam 2, Spring 2018 Solutions",
+        "bbox": [
+            114,
+            47,
+            517,
+            64
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "page_number",
+        "text": "7",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(ii) Stagnation points are places where $\\Phi'(z)=0$ . Computing:",
+        "bbox": [
+            111,
+            92,
+            563,
+            109
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\Phi^ {\\prime} (z) = 1 + \\frac {2 z}{z ^ {2} + 1} = \\frac {(z + 1) ^ {2}}{z ^ {2} + 1}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            349,
+            121,
+            586,
+            157
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "So there is a single stagnation point at z = -1.",
+        "bbox": [
+            111,
+            167,
+            450,
+            184
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "(iii-v) Near the sources the flow looks like a source. Far away it looks like uniform flow to the right. By symmetry (or direct calculation) there are streamlines on the x-axis. We get the following picture. (I used Octave to draw draw the underlying vector field.)",
+        "bbox": [
+            111,
+            190,
+            825,
+            242
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "chart",
+        "img_path": "images/48a45e94d9608be7a7e2c6acb4fdd1100dd733944acb992dddc32d229b24d46b.jpg",
+        "content": "",
+        "chart_caption": [],
+        "chart_footnote": [],
+        "bbox": [
+            271,
+            246,
+            656,
+            487
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Problem 12.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            523,
+            210,
+            539
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Compute the following definite integrals",
+        "bbox": [
+            112,
+            541,
+            406,
+            558
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "(a) $\\int_{-\\pi}^{\\pi}\\frac{1}{1 + \\sin^2(\\theta)} d\\theta .$ (Solution: $\\pi \\sqrt{2}$ )",
+        "bbox": [
+            112,
+            561,
+            411,
+            599
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Solution: On the unit circle $z = e^{i\\theta}$ , $\\sin(\\theta) = \\frac{z - 1/z}{2i} = \\frac{z^{2} - 1}{21}$ . So the integral becomes",
+        "bbox": [
+            111,
+            603,
+            756,
+            638
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {| z | = 1} \\frac {1}{1 + ((z ^ {2} - 1) / 2 i z) ^ {2}} \\frac {d z}{i z} = \\int_ {| z | = 1} \\frac {- 4 z}{i (z ^ {4} - 6 z ^ {2} + 1)} d z\n$$",
+        "text_format": "latex",
+        "bbox": [
+            256,
+            648,
+            679,
+            686
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Let $f(z) = \\frac{-4z}{i(z^4 - 6z^2 + 1)}$ . So the integral is",
+        "bbox": [
+            111,
+            696,
+            447,
+            731
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {| z | = 1} f (z) d z = 2 \\pi i \\sum \\text { residues   of } f \\text { inside   the   unit   disk. }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            254,
+            742,
+            681,
+            780
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "The poles of $f$ are at $z^2 = 3 \\pm \\sqrt{8}$ . Of these, only $z^2 = 3 - \\sqrt{8}$ is inside the unit circle. So there are two poles inside the unit circle at $z_1 = \\sqrt{3 - \\sqrt{8}}$ and $z_2 = -\\sqrt{3 - \\sqrt{8}}$ . These are simple poles and we can compute the residue using L'Hospital's rule.",
+        "bbox": [
+            111,
+            792,
+            825,
+            856
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} \\left(f, z _ {1}\\right) = \\lim _ {z \\rightarrow z _ {1}} \\frac {\\left(z - z _ {1}\\right) (- 4 z)}{i \\left(z ^ {4} - 6 z ^ {2} + 1\\right)} = \\frac {- 4 z _ {1}}{i \\left(4 z _ {1} ^ {3} - 1 2 z _ {1}\\right)} = \\frac {- 1}{i \\left(z _ {1} ^ {2} - 3\\right)} = \\frac {1}{i \\sqrt {8}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            205,
+            866,
+            728,
+            907
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "18.04 Practice problems exam 2, Spring 2018 Solutions",
+        "bbox": [
+            114,
+            47,
+            517,
+            64
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "page_number",
+        "text": "8",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "The residue at $z_{2}$ has the same value. So,",
+        "bbox": [
+            111,
+            93,
+            413,
+            109
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {| z | = 1} f (z) d z = 2 \\pi i (\\operatorname{Res} (f, z _ {1}) + \\operatorname{Res} (f, z _ {2})) = \\frac {4 \\pi}{\\sqrt {8}} = \\pi \\sqrt {2}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            243,
+            117,
+            692,
+            157
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "(b) $\\int_{-\\infty}^{\\infty}\\frac{x}{(x^{2} + 4x + 13)^{2}} dx.$ (Solution: $-\\pi /27$ )",
+        "bbox": [
+            111,
+            172,
+            467,
+            208
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Solution: Call the integral in question I. Let $f(z) = z/(z^{2} + 4z + 13)^{2}$ . This decays faster than $1/z^{2}$ so we can use path",
+        "bbox": [
+            111,
+            210,
+            825,
+            247
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/50c2af3c71ce38834cab2459155478f9a7e42810bfb47056622f0a8ab84372ee.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            326,
+            258,
+            602,
+            369
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "We know $\\lim_{R\\to \\infty}\\int_{C_R}f(z)dz = 0$ , so, letting $R$ go to infinity in $\\int_{C_1 + C_R}f(z)dz$ we get",
+        "bbox": [
+            111,
+            382,
+            722,
+            421
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "$I = 2\\pi i \\sum$ residues of $f$ in the upper half-plane.",
+        "bbox": [
+            285,
+            426,
+            650,
+            452
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "The poles of $f$ are at $-2 \\pm 3i$ . Only $z_1 = -2 + 3i$ is in the upper half-plane. All we have to do is compute the residue. Let $g(z) = (z - z_1)^2 f(z) = \\frac{z}{(z - (-2 - 3i))^2}$ . Since $g$ is analytic at $z_1$ we have",
+        "bbox": [
+            111,
+            458,
+            823,
+            496
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (f, z _ {1}) = g ^ {\\prime} (z _ {1}) = \\text { some   algebra } = i / 5 4.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            302,
+            506,
+            633,
+            523
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "So $I == -\\pi / 27$ .",
+        "bbox": [
+            112,
+            534,
+            241,
+            549
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "(c) $p.v.\\int_{-\\infty}^{\\infty}\\frac{x\\sin(x)}{1 + x^{2}} dx.$",
+        "bbox": [
+            112,
+            554,
+            292,
+            590
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Solution: Call the integral in question I. Replace $\\sin(x)$ by $e^{ix}$ and let",
+        "bbox": [
+            111,
+            594,
+            617,
+            611
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\tilde {I} = \\mathrm{p.v.} \\int_ {- \\infty} ^ {\\infty} \\frac {x \\mathrm{e} ^ {i x}}{1 + x ^ {2}} d x, \\quad \\text { so, } I = \\operatorname{Im} (\\tilde {I})\n$$",
+        "text_format": "latex",
+        "bbox": [
+            305,
+            619,
+            630,
+            655
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Let $f(z) = \\frac{ze^{iz}}{1 + z^2}$ and use the contour $C_1 + C_R$ .",
+        "bbox": [
+            111,
+            662,
+            464,
+            696
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/655c66cf9ac451df3ba09e67e70a7cbece7de6cdf7cdea65498a8728deb6fcc4.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            277,
+            707,
+            650,
+            824
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "The only pole of $f$ in the upper half-plane is at $z = i$ . It is easy to compute $\\operatorname{Res}(f, i) = ie^{-1}2i = e^{-1}/2$ . So,",
+        "bbox": [
+            111,
+            839,
+            823,
+            872
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C _ {1} + C _ {R}} f (z) d z = 2 \\pi i \\operatorname{Res} (f, i) = \\pi i \\mathrm{e} ^ {- 1}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            318,
+            871,
+            616,
+            910
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "header",
+        "text": "18.04 Practice problems exam 2, Spring 2018 Solutions",
+        "bbox": [
+            114,
+            47,
+            517,
+            64
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "page_number",
+        "text": "9",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Since $|z/(1+z^{2})| < M/|z|$ for Large z and the coefficient of ix in the exponent of f is positive, we know",
+        "bbox": [
+            111,
+            90,
+            825,
+            125
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\lim _ {R \\to \\infty} f (z) d z = 0.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            401,
+            127,
+            535,
+            148
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Also, $\\lim_{R\\to \\infty}\\int_{-R}^{R}f(z)dz = \\mathrm{p.v.}\\int_{-\\infty}^{\\infty}f(x)dx = \\tilde{I}$ .",
+        "bbox": [
+            111,
+            156,
+            486,
+            180
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "In conclusion we have",
+        "bbox": [
+            111,
+            184,
+            279,
+            199
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\tilde {I} = 2 \\pi i \\operatorname{Res} (f, i) = \\pi i \\mathrm{e} ^ {- 1}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            370,
+            199,
+            568,
+            217
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "So $I = \\operatorname{Im}(\\tilde{I}) = \\boxed{\\pi\\mathrm{e}^{-1}}$",
+        "bbox": [
+            112,
+            224,
+            289,
+            246
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "(d) p.v. $\\int_{-\\infty}^{\\infty}\\frac{\\cos(x)}{x+i}dx.$",
+        "bbox": [
+            112,
+            251,
+            285,
+            287
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Solution: Write $\\cos (x) = \\frac{\\mathrm{e}^{ix} + \\mathrm{e}^{-ix}}{2}$ . So, Let $f_{1}(z) = \\frac{\\mathrm{e}^{iz}}{z + i}$ and $f_{2}(z) = \\frac{\\mathrm{e}^{-iz}}{z + i}$ .",
+        "bbox": [
+            111,
+            290,
+            648,
+            324
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{p.v.} \\int_ {- \\infty} ^ {\\infty} \\frac {c o s (x)}{x + i} d x = \\mathrm{p.v.} \\int_ {- \\infty} ^ {\\infty} \\frac {1}{2} f _ {1} (x) d x + \\mathrm{p.v.} \\int_ {- \\infty} ^ {\\infty} \\frac {1}{2} f _ {2} (x) d x.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            230,
+            334,
+            704,
+            371
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "We compute these integrals using two different contours",
+        "bbox": [
+            111,
+            381,
+            521,
+            398
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/cb4278a7d1198d4017f880e48c4fc2ccf3f2d899626c9e54ed79c81ffb14890a.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            187,
+            406,
+            741,
+            539
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "The reasoning is the same as in part (b). Both $f_{1}$ and $f_{2}$ have a single pole at $z - i$ . So, using the contour $C_1 + C_{R_1}$ we find",
+        "bbox": [
+            111,
+            551,
+            823,
+            588
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "p.v. $\\int_{-\\infty}^{\\infty}\\frac{1}{2} f_1(x)dx = 2\\pi i\\operatorname {Res}\\frac{1}{2} f_1$ in the upper half plane. $= 0$",
+        "bbox": [
+            233,
+            599,
+            700,
+            636
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Likewise, using the contour $C_1 - C_{R_2}$ we find",
+        "bbox": [
+            111,
+            647,
+            447,
+            665
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "p.v. $\\int_{-\\infty}^{\\infty}\\frac{1}{2} f_2(x)dx = 2\\pi i\\operatorname {Res}\\frac{1}{2} f_2$ in the lower half plane. $= -2\\pi i\\operatorname {Res}(f_2 / 2, - i) = -\\pi ie^{-1}$ .",
+        "bbox": [
+            130,
+            678,
+            800,
+            714
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "(The minus sign is because $C_1 - C_{R_2}$ is oriented in the clockwise direction.)",
+        "bbox": [
+            112,
+            724,
+            663,
+            743
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Answer to problem: the integral is $-\\pi ie^{-1}$ .",
+        "bbox": [
+            112,
+            750,
+            424,
+            766
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "(e) $I = p.v.\\int_{-\\infty}^{\\infty}\\frac{x\\mathrm{e}^{2ix}}{x^2 - 1} dx.$",
+        "bbox": [
+            112,
+            768,
+            316,
+            806
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Solution: Since our integrand $f(z) = \\frac{ze^{2iz}}{z^{2} - 1}$ has poles on the real axis we will need to use an indented contour.",
+        "bbox": [
+            111,
+            810,
+            825,
+            858
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "18.04 Practice problems exam 2, Spring 2018 Solutions",
+        "bbox": [
+            114,
+            47,
+            517,
+            64
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "page_number",
+        "text": "10",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/96b7c9a9317ee9dbfcda7ddc74cceb6fb17b13e4e12e3d7960f1a834e193b4e2.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            243,
+            94,
+            684,
+            205
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "As usual, we chose the contour so that the integral over $C_R$ goes to 0 as $R$ goes to infinity. Since $f$ has no poles inside the contour we have",
+        "bbox": [
+            111,
+            219,
+            823,
+            253
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C _ {1} - C _ {2} + C _ {3} - C _ {4} + C _ {5} + C _ {R}} f (z) d z = 0.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            346,
+            263,
+            591,
+            303
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "The poles of $f$ at $\\pm 1$ are simple. So, letting $R \\to \\infty$ and $r_1, r_2 \\to 0$ we get",
+        "bbox": [
+            112,
+            314,
+            648,
+            330
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\nI = \\pi i (\\operatorname{Res} (f, - 1) + \\operatorname{Res} (f, 1)).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            349,
+            345,
+            586,
+            359
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "The residues are straightforward to compute.",
+        "bbox": [
+            112,
+            375,
+            437,
+            392
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (f, - 1) = \\mathrm{e} ^ {- 2 i} / 2, \\quad \\operatorname{Res} (f, 1) = \\mathrm{e} ^ {2 i} / 2.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            303,
+            404,
+            632,
+            422
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{So}, I = \\pi i (\\mathrm{e} ^ {2 i} + \\mathrm{e} ^ {- 2 i}) / 2 = \\boxed {\\pi i \\cos (2)}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            112,
+            434,
+            393,
+            455
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "header",
+        "text": "18.04 Practice problems exam 2, Spring 2018 Solutions",
+        "bbox": [
+            114,
+            47,
+            517,
+            64
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "page_number",
+        "text": "11",
+        "bbox": [
+            803,
+            47,
+            823,
+            61
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Spring 2018",
+        "bbox": [
+            104,
+            175,
+            202,
+            193
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "18.04 Complex Variables with Applications",
+        "bbox": [
+            107,
+            152,
+            483,
+            172
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms.",
+        "bbox": [
+            104,
+            244,
+            808,
+            263
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "header",
+        "text": "MIT OpenCourseWare\nhttps://ocw.mit.edu",
+        "bbox": [
+            104,
+            70,
+            277,
+            104
+        ],
+        "page_idx": 11
+    }
+]

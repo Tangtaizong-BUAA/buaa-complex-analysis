@@ -1,0 +1,4929 @@
+[
+    {
+        "type": "text",
+        "text": "Topic 2 Notes Jeremy Orloff",
+        "text_level": 1,
+        "bbox": [
+            398,
+            89,
+            540,
+            126
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2 Analytic functions",
+        "text_level": 2,
+        "bbox": [
+            112,
+            157,
+            336,
+            176
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2.1 Introduction",
+        "text_level": 2,
+        "bbox": [
+            112,
+            196,
+            269,
+            214
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "The main goal of this topic is to define and give some of the important properties of complex analytic functions. A function $f(z)$ is analytic if it has a complex derivative $f'(z)$ . In general, the rules for computing derivatives will be familiar to you from single variable calculus. However, a much richer set of conclusions can be drawn about a complex analytic function than is generally true about real differentiable functions.",
+        "bbox": [
+            111,
+            229,
+            826,
+            315
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2.2 The derivative: preliminaries",
+        "text_level": 2,
+        "bbox": [
+            112,
+            340,
+            408,
+            359
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "In calculus we defined the derivative as a limit. In complex analysis we will do the same.",
+        "bbox": [
+            112,
+            375,
+            753,
+            391
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf ^ {\\prime} (z) = \\lim _ {\\Delta z \\to 0} \\frac {\\Delta f}{\\Delta z} = \\lim _ {\\Delta z \\to 0} \\frac {f (z + \\Delta z) - f (z)}{\\Delta z}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            303,
+            402,
+            633,
+            436
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Before giving the derivative our full attention we are going to have to spend some time exploring and understanding limits. To motivate this we'll first look at two simple examples – one positive and one negative.",
+        "bbox": [
+            111,
+            445,
+            825,
+            496
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Example 2.1. Find the derivative of $f(z) = z^{2}$ .",
+        "bbox": [
+            112,
+            502,
+            455,
+            518
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Solution: We compute using the definition of the derivative as a limit.",
+        "bbox": [
+            112,
+            525,
+            617,
+            542
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\lim _ {\\Delta z \\rightarrow 0} \\frac {(z + \\Delta z) ^ {2} - z ^ {2}}{\\Delta z} = \\lim _ {\\Delta z \\rightarrow 0} \\frac {z ^ {2} + 2 z \\Delta z + (\\Delta z) ^ {2} - z ^ {2}}{\\Delta z} = \\lim _ {\\Delta z \\rightarrow 0} 2 z + \\Delta z = 2 z.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            191,
+            551,
+            745,
+            589
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "That was a positive example. Here's a negative one which shows that we need a careful understanding of limits.",
+        "bbox": [
+            111,
+            599,
+            823,
+            631
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Example 2.2. Let $f(z) = \\overline{z}$ . Show that the limit for $f'(0)$ does not converge.",
+        "bbox": [
+            112,
+            638,
+            665,
+            656
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Solution: Let's try to compute $f'(0)$ using a limit:",
+        "bbox": [
+            111,
+            662,
+            475,
+            678
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf ^ {\\prime} (0) = \\lim _ {\\Delta z \\rightarrow 0} \\frac {f (\\Delta z) - f (0)}{\\Delta z} = \\lim _ {\\Delta z \\rightarrow 0} \\frac {\\overline {{\\Delta z}}}{\\Delta z} = \\frac {\\Delta x - i \\Delta y}{\\Delta x + i \\Delta y}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            271,
+            691,
+            663,
+            726
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Here we used $\\Delta z = \\Delta x + i\\Delta y$ .",
+        "bbox": [
+            112,
+            738,
+            336,
+            752
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Now, $\\Delta z \\rightarrow 0$ means both $\\Delta x$ and $\\Delta y$ have to go to 0. There are lots of ways to do this. For example, if we let $\\Delta z$ go to 0 along the x-axis then, $\\Delta y = 0$ while $\\Delta x$ goes to 0. In this case, we would have",
+        "bbox": [
+            112,
+            760,
+            823,
+            794
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf ^ {\\prime} (0) = \\lim _ {\\Delta x \\to 0} \\frac {\\Delta x}{\\Delta x} = 1.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            385,
+            805,
+            553,
+            837
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "On the other hand, if we let $\\Delta z$ go to 0 along the positive y-axis then",
+        "bbox": [
+            112,
+            847,
+            609,
+            863
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf ^ {\\prime} (0) = \\lim _ {\\Delta y \\to 0} \\frac {- i \\Delta y}{i \\Delta y} = - 1.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            370,
+            875,
+            566,
+            907
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "1",
+        "bbox": [
+            464,
+            926,
+            473,
+            939
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "The limits don't agree! The problem is that the limit depends on how $\\Delta z$ approaches 0. If we came from other directions we'd get other values. There's nothing to do, but agree that the limit does not exist.",
+        "bbox": [
+            111,
+            92,
+            826,
+            143
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Well, there is something we can do: explore and understand limits. Let's do that now.",
+        "bbox": [
+            111,
+            148,
+            728,
+            167
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2.3 Open disks, open deleted disks, open regions",
+        "text_level": 2,
+        "bbox": [
+            111,
+            191,
+            534,
+            210
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Definition. The open disk of radius r around $z_{0}$ is the set of points z with $|z - z_{0}| < r$ , i.e. all points within distance r of $z_{0}$ .",
+        "bbox": [
+            111,
+            226,
+            823,
+            260
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "The open deleted disk of radius r around $z_{0}$ is the set of points z with $0 < |z - z_{0}| < r$ . That is, we remove the center $z_{0}$ from the open disk. A deleted disk is also called a punctured disk.",
+        "bbox": [
+            111,
+            266,
+            825,
+            300
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/e8b8f6e05182670aab37132370269a273647f065daf88f51dc8b9a6a3548d972.jpg",
+        "image_caption": [
+            "Left: an open disk around $z_{0}$ ; right: a deleted open disk around $z_{0}$"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            349,
+            306,
+            589,
+            383
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Definition. An open region in the complex plane is a set A with the property that every point in A can be be surrounded by an open disk that lies entirely in A. We will often drop the word open and simply call A a region.",
+        "bbox": [
+            111,
+            414,
+            825,
+            465
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "In the figure below, the set A on the left is an open region because for every point in A we can draw a little circle around the point that is completely in A. (The dashed boundary line indicates that the boundary of A is not part of A.) In contrast, the set B is not an open region. Notice the point z shown is on the boundary, so every disk around z contains points outside B.",
+        "bbox": [
+            111,
+            472,
+            826,
+            540
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/d702d680bf746c4a1ccbe3507cf95e49ea3a4e395e8be4b02bc151b2995ae960.jpg",
+        "image_caption": [
+            "Left: an open region A; right: B is not an open region"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            218,
+            551,
+            712,
+            664
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2.4 Limits and continuous functions",
+        "text_level": 2,
+        "bbox": [
+            112,
+            714,
+            433,
+            729
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Definition. If $f(z)$ is defined on a punctured disk around $z_{0}$ then we say",
+        "bbox": [
+            112,
+            747,
+            633,
+            763
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\lim _ {z \\to z _ {0}} f (z) = w _ {0}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            411,
+            777,
+            527,
+            801
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "if $f(z)$ goes to $w_{0}$ no matter what direction z approaches $z_{0}$ .",
+        "bbox": [
+            112,
+            815,
+            549,
+            832
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "The figure below shows several sequences of points that approach $z_{0}$ . If $\\lim_{z\\to z_{0}}f(z)=w_{0}$ then $f(z)$ must go to $w_{0}$ along each of these sequences.",
+        "bbox": [
+            111,
+            837,
+            825,
+            878
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "2",
+        "bbox": [
+            114,
+            47,
+            127,
+            61
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "ANALYTIC FUNCTIONS",
+        "bbox": [
+            140,
+            47,
+            328,
+            61
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "2",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/321e1bc006076b4f2306cfc22669ac5acc09afc5c84872c10485c6c16bf3debb.jpg",
+        "image_caption": [
+            "Sequences going to $z_{0}$ are mapped to sequences going to $w_{0}$ ."
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            233,
+            89,
+            702,
+            252
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Example 2.3. Many functions have obvious limits. For example:",
+        "bbox": [
+            111,
+            281,
+            583,
+            299
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\lim _ {z \\to 2} z ^ {2} = 4\n$$",
+        "text_format": "latex",
+        "bbox": [
+            426,
+            310,
+            511,
+            337
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "and",
+        "bbox": [
+            111,
+            347,
+            147,
+            362
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\lim _ {z \\to 2} (z ^ {2} + 2) / (z ^ {3} + 1) = 6 / 9.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            362,
+            361,
+            573,
+            388
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Here is an example where the limit doesn't exist because different sequences give different limits.",
+        "bbox": [
+            114,
+            393,
+            816,
+            410
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Example 2.4. (No limit) Show that",
+        "bbox": [
+            112,
+            416,
+            372,
+            433
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\lim _ {z \\to 0} \\frac {z}{\\overline {{z}}} = \\lim _ {z \\to 0} \\frac {x + i y}{x - i y}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            395,
+            444,
+            542,
+            478
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "does not exist.",
+        "bbox": [
+            111,
+            489,
+            220,
+            503
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Solution: On the real axis we have",
+        "bbox": [
+            111,
+            511,
+            366,
+            527
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {z}{\\overline {{z}}} = \\frac {x}{x} = 1,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            423,
+            523,
+            514,
+            553
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "so the limit as $z \\to 0$ along the real axis is 1.",
+        "bbox": [
+            111,
+            559,
+            434,
+            574
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "By contrast, on the imaginary axis we have",
+        "bbox": [
+            111,
+            580,
+            426,
+            598
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {z}{\\overline {{z}}} = \\frac {i y}{- i y} = - 1,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            408,
+            609,
+            529,
+            643
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "so the limit as $z \\rightarrow 0$ along the imaginary axis is -1. Since the two limits do not agree the limit as $z \\rightarrow 0$ does not exist!",
+        "bbox": [
+            111,
+            654,
+            825,
+            686
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "2.4.1 Properties of limits",
+        "text_level": 2,
+        "bbox": [
+            111,
+            714,
+            320,
+            729
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "We have the usual properties of limits. Suppose",
+        "bbox": [
+            111,
+            746,
+            460,
+            763
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\lim _ {z \\to z _ {0}} f (z) = w _ {1} \\mathrm{and} \\lim _ {z \\to z _ {0}} g (z) = w _ {2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            334,
+            777,
+            602,
+            801
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "then",
+        "bbox": [
+            112,
+            815,
+            151,
+            829
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "\\- $\\lim_{z\\to z_0}f(z) + g(z) = w_1 + w_2.$",
+        "bbox": [
+            138,
+            848,
+            370,
+            873
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "• $\\lim_{z\\to z_{0}}f(z)g(z)=w_{1}\\cdot w_{2}.$",
+        "bbox": [
+            138,
+            883,
+            341,
+            907
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "2 ANALYTIC FUNCTIONS",
+        "bbox": [
+            112,
+            47,
+            330,
+            61
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "3",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "\\- If $w_{2} \\neq 0$ then $\\lim_{z \\to z_{0}} f(z) / g(z) = w_{1} / w_{2}$",
+        "bbox": [
+            138,
+            92,
+            452,
+            117
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "\\- If $h(z)$ is continuous and defined on a neighborhood of $w_{1}$ then $\\lim_{z\\to z_0}h(f(z)) = h(w_1)$ (Note: we will give the official definition of continuity in the next section.)",
+        "bbox": [
+            138,
+            126,
+            774,
+            167
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "We won't give a proof of these properties. As a challenge, you can try to supply it using the formal definition of limits given in the appendix.",
+        "bbox": [
+            111,
+            184,
+            825,
+            219
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "We can restate the definition of limit in terms of functions of $(x, y)$ . To this end, let's write",
+        "bbox": [
+            111,
+            232,
+            764,
+            248
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = f (x + i y) = u (x, y) + i v (x, y)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            331,
+            263,
+            604,
+            279
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "and abbreviate",
+        "bbox": [
+            111,
+            294,
+            225,
+            309
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\nP = (x, y), \\quad P _ {0} = (x _ {0}, y _ {0}), \\quad w _ {0} = u _ {0} + i v _ {0}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            305,
+            311,
+            633,
+            328
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Then",
+        "bbox": [
+            111,
+            335,
+            158,
+            352
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\lim _ {z \\to z _ {0}} f (z) = w _ {0} \\quad \\mathrm{iff} \\left\\{ \\begin{array}{l l} \\lim _ {P \\to P _ {0}} u (x, y) = u _ {0} \\\\ \\lim _ {P \\to P _ {0}} v (x, y) = v _ {0}. \\end{array} \\right.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            290,
+            349,
+            625,
+            393
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Note. The term ‘iff’ stands for ‘if and only if’ which is another way of saying ‘is equivalent to’.",
+        "bbox": [
+            111,
+            398,
+            794,
+            416
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "2.4.2 Continuous functions",
+        "text_level": 2,
+        "bbox": [
+            112,
+            441,
+            336,
+            458
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A function is continuous if it doesn't have any sudden jumps. This is the gist of the following definition.",
+        "bbox": [
+            111,
+            474,
+            825,
+            508
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Definition. If the function $f(z)$ is defined on an open disk around $z_0$ and $\\lim_{z \\to z_0} f(z) = f(z_0)$ then we say $f$ is continuous at $z_0$ . If $f$ is defined on an open region $A$ then the phrase ' $f$ is continuous on $A'$ means that $f$ is continuous at every point in $A$ .",
+        "bbox": [
+            111,
+            513,
+            825,
+            571
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "As usual, we can rephrase this in terms of functions of $(x, y)$ :",
+        "bbox": [
+            112,
+            577,
+            553,
+            594
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Fact. $f(z) = u(x, y) + iv(x, y)$ is continuous iff $u(x, y)$ and $v(x, y)$ are continuous as functions of two variables.",
+        "bbox": [
+            111,
+            599,
+            825,
+            633
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Example 2.5. (Some continuous functions)",
+        "text_level": 2,
+        "bbox": [
+            111,
+            648,
+            429,
+            664
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(i) A polynomial",
+        "bbox": [
+            112,
+            666,
+            240,
+            681
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\nP (z) = a _ {0} + a _ {1} z + a _ {2} z ^ {2} + \\ldots + a _ {n} z ^ {n}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            334,
+            680,
+            604,
+            699
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "is continuous on the entire plane. Reason: it is clear that each power $(x + iy)^{k}$ is continuous as a function of $(x, y)$ .",
+        "bbox": [
+            111,
+            707,
+            826,
+            741
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(ii) The exponential function is continuous on the entire plane. Reason:",
+        "bbox": [
+            111,
+            747,
+            627,
+            763
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{e} ^ {z} = \\mathrm{e} ^ {x + i y} = \\mathrm{e} ^ {x} \\cos (y) + i \\mathrm{e} ^ {x} \\sin (y).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            339,
+            777,
+            596,
+            795
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "So the both the real and imaginary parts are clearly continuous as a function of $(x, y)$ .",
+        "bbox": [
+            111,
+            809,
+            727,
+            825
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(iii) The principal branch $\\operatorname{Arg}(z)$ is continuous on the plane minus the non-positive real axis. Reason: this is clear and is the reason we defined branch cuts for arg. We have to remove the negative real axis because $\\operatorname{Arg}(z)$ jumps by $2\\pi$ when you cross it. We also have to remove $z = 0$ because $\\operatorname{Arg}(z)$ is not even defined at 0.",
+        "bbox": [
+            109,
+            832,
+            826,
+            900
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "2 ANALYTIC FUNCTIONS",
+        "bbox": [
+            112,
+            47,
+            328,
+            61
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "page_number",
+        "text": "4",
+        "bbox": [
+            810,
+            47,
+            825,
+            60
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(iv) The principal branch of the function $\\log(z)$ is continuous on the plane minus the non-positive real axis. Reason: the principal branch of log has",
+        "bbox": [
+            111,
+            92,
+            825,
+            126
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\log (z) = \\log (r) + i \\operatorname{Arg} (z).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            369,
+            141,
+            566,
+            157
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "So the continuity of $\\log(z)$ follows from the continuity of $\\operatorname{Arg}(z)$ .",
+        "bbox": [
+            111,
+            172,
+            583,
+            189
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "2.4.3 Properties of continuous functions",
+        "text_level": 2,
+        "bbox": [
+            112,
+            214,
+            434,
+            232
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Since continuity is defined in terms of limits, we have the following properties of continuous functions.",
+        "bbox": [
+            111,
+            247,
+            823,
+            279
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Suppose $f(z)$ and $g(z)$ are continuous on a region $A$ . Then",
+        "bbox": [
+            112,
+            287,
+            540,
+            304
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "\\- $f(z) + g(z)$ is continuous on $A$ .",
+        "bbox": [
+            138,
+            321,
+            390,
+            338
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "\\- $f(z)g(z)$ is continuous on $A$ .",
+        "bbox": [
+            138,
+            349,
+            370,
+            366
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "\\- $f(z) / g(z)$ is continuous on $A$ except (possibly) at points where $g(z) = 0$ .",
+        "bbox": [
+            138,
+            378,
+            681,
+            395
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "\\- If $h$ is continuous on $f(A)$ then $h(f(z))$ is continuous on $A$ .",
+        "bbox": [
+            138,
+            407,
+            589,
+            422
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Using these properties we can claim continuity for each of the following functions:",
+        "bbox": [
+            112,
+            441,
+            709,
+            459
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "• $e^{z^{2}}$",
+        "bbox": [
+            138,
+            472,
+            184,
+            489
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "• $\\cos(z)=(\\mathrm{e}^{iz}+\\mathrm{e}^{-iz})/2$",
+        "bbox": [
+            140,
+            503,
+            328,
+            520
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "\\- If $P(z)$ and $Q(z)$ are polynomials then $P(z) / Q(z)$ is continuous except at roots of $Q(z)$ .",
+        "bbox": [
+            138,
+            532,
+            785,
+            549
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "2.5 The point at infinity",
+        "text_level": 2,
+        "bbox": [
+            112,
+            575,
+            330,
+            593
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "By definition the extended complex plane = C ∪ {∞}. That is, we have one point at infinity to be thought of in a limiting sense described as follows.",
+        "bbox": [
+            111,
+            609,
+            823,
+            643
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "A sequence of points $\\{z_{n}\\}$ goes to infinity if $|z_{n}|$ goes to infinity. This “point at infinity” is approached in any direction we go. All of the sequences shown in the figure below are growing, so they all go to the (same) “point at infinity”.",
+        "bbox": [
+            111,
+            648,
+            826,
+            700
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/df7542ca79c8bff978108b3c512af0622e7480ea3de6d47894617b0e959d4fdf.jpg",
+        "image_caption": [
+            "Various sequences all going to infinity."
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            364,
+            714,
+            573,
+            858
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "ANALYTIC FUNCTIONS",
+        "bbox": [
+            138,
+            47,
+            328,
+            61
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "page_number",
+        "text": "5",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "If we draw a large circle around 0 in the plane, then we call the region outside this circle a neighborhood of infinity.",
+        "bbox": [
+            109,
+            92,
+            825,
+            126
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/e117762df873a5b98c1aeded2690090c7d81ccee802f4d6514a9b8592a6cd73f.jpg",
+        "image_caption": [
+            "The shaded region outside the circle of radius R is a neighborhood of infinity."
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            372,
+            136,
+            560,
+            267
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "2.5.1 Limits involving infinity",
+        "text_level": 2,
+        "bbox": [
+            111,
+            316,
+            354,
+            334
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "The key idea is $1/\\infty = 0$ . By this we mean",
+        "bbox": [
+            111,
+            349,
+            428,
+            367
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\lim _ {z \\to \\infty} \\frac {1}{z} = 0\n$$",
+        "text_format": "latex",
+        "bbox": [
+            426,
+            378,
+            513,
+            410
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "We then have the following facts:",
+        "bbox": [
+            111,
+            419,
+            357,
+            436
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "\\- $\\lim_{z\\to z_0}f(z) = \\infty\\Leftrightarrow \\lim_{z\\to z_0}1 / f(z) = 0$",
+        "bbox": [
+            138,
+            453,
+            419,
+            479
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "\\- $\\lim_{z\\to \\infty}f(z) = w_0\\Leftrightarrow \\lim_{z\\to 0}f(1 / z) = w_0$",
+        "bbox": [
+            138,
+            488,
+            428,
+            512
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "\\- $\\lim_{z\\to \\infty}f(z) = \\infty\\Leftrightarrow \\lim_{z\\to 0}\\frac{1}{f(1 / z)} = 0$",
+        "bbox": [
+            138,
+            522,
+            416,
+            555
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Example 2.6. $\\lim_{z\\to \\infty}\\mathrm{e}^z$ is not defined because it has different values if we go to infinity in different directions, e.g. we have $\\mathrm{e}^z = \\mathrm{e}^x\\mathrm{e}^{iy}$ and",
+        "bbox": [
+            111,
+            570,
+            825,
+            609
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\lim _ {x \\to - \\infty} \\mathrm{e} ^ {x} \\mathrm{e} ^ {i y} = 0\n$$",
+        "text_format": "latex",
+        "bbox": [
+            171,
+            622,
+            292,
+            647
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\lim _ {x \\to + \\infty} \\mathrm{e} ^ {x} \\mathrm{e} ^ {i y} = \\infty\n$$",
+        "text_format": "latex",
+        "bbox": [
+            173,
+            648,
+            297,
+            672
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "$\\lim_{y\\to+\\infty}e^{x}e^{iy}$ is not defined, since x is constant, so $e^{x}e^{iy}$ loops in a circle indefinitely.",
+        "bbox": [
+            171,
+            676,
+            767,
+            700
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Example 2.7. Show $\\lim_{z\\to \\infty}z^n = \\infty$ (for $n$ a positive integer).",
+        "bbox": [
+            112,
+            729,
+            537,
+            753
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Solution: We need to show that $|z^{n}|$ gets large as $|z|$ gets large. Write $z = Re^{i\\theta}$ , then",
+        "bbox": [
+            111,
+            758,
+            723,
+            776
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n| z ^ {n} | = | R ^ {n} e ^ {i n \\theta} | = R ^ {n} = | z | ^ {n}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            364,
+            789,
+            573,
+            806
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "2.5.2 Stereographic projection from the Riemann sphere",
+        "text_level": 2,
+        "bbox": [
+            111,
+            833,
+            560,
+            851
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "This is a lovely section and we suggest you read it. However it will be a while before we use it in 18.04.",
+        "bbox": [
+            111,
+            866,
+            825,
+            898
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "ANALYTIC FUNCTIONS",
+        "bbox": [
+            140,
+            47,
+            328,
+            61
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "page_number",
+        "text": "6",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "One way to visualize the point at $\\infty$ is by using a (unit) Riemann sphere and the associated stereographic projection. The figure below shows a sphere whose equator is the unit circle in the complex plane.",
+        "bbox": [
+            109,
+            92,
+            825,
+            143
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/dc1ccc22e5d4534b27bce504dc163f0499f61abd880a55ec70020a8aed3e0236.jpg",
+        "image_caption": [
+            "Stereographic projection from the sphere to the plane."
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            217,
+            147,
+            709,
+            280
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Stereographic projection from the sphere to the plane is accomplished by drawing the secant line from the north pole N through a point on the sphere and seeing where it intersects the plane. This gives a 1-1 correspondence between a point on the sphere P and a point in the complex plane z. It is easy to see show that the formula for stereographic projection is",
+        "bbox": [
+            111,
+            318,
+            826,
+            388
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\nP = (a, b, c) \\mapsto z = \\frac {a}{1 - c} + i \\frac {b}{1 - c}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            336,
+            398,
+            601,
+            430
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "The point $N = (0, 0, 1)$ is special, the secant lines from N through P become tangent lines to the sphere at N which never intersect the plane. We consider N the point at infinity.",
+        "bbox": [
+            111,
+            439,
+            825,
+            474
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "In the figure above, the region outside the large circle through the point z is a neighborhood of infinity. It corresponds to the small circular cap around N on the sphere. That is, the small cap around N is a neighborhood of the point at infinity on the sphere!",
+        "bbox": [
+            111,
+            479,
+            826,
+            532
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "The figure below shows another common version of stereographic projection. In this figure the sphere sits with its south pole at the origin. We still project using secant lines from the north pole.",
+        "bbox": [
+            111,
+            536,
+            825,
+            571
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "In some texts appears",
+        "bbox": [
+            336,
+            580,
+            596,
+            608
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/200176c3187a2ff1897cfebe9ef571a340d35e32c5f05c02dc630c66926e9e9c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            344,
+            608,
+            586,
+            696
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "2.6 Derivatives",
+        "text_level": 2,
+        "bbox": [
+            112,
+            728,
+            258,
+            744
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "The definition of the complex derivative of a complex function is similar to that of a real derivative of a real function: For a function $f(z)$ the derivative $f$ at $z_0$ is defined as",
+        "bbox": [
+            111,
+            761,
+            823,
+            796
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\boxed {f ^ {\\prime} (z _ {0}) = \\lim _ {z \\to z _ {0}} \\frac {f (z) - f (z _ {0})}{z - z _ {0}}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            362,
+            809,
+            575,
+            849
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Provided, of course, that the limit exists. If the limit exists we say $f$ is analytic at $z_0$ or $f$ is differentiable at $z_0$ .",
+        "bbox": [
+            111,
+            863,
+            825,
+            897
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "page_number",
+        "text": "2",
+        "bbox": [
+            114,
+            47,
+            127,
+            61
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "ANALYTIC FUNCTIONS",
+        "bbox": [
+            140,
+            47,
+            328,
+            61
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "page_number",
+        "text": "7",
+        "bbox": [
+            810,
+            47,
+            823,
+            61
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Remember: The limit has to exist and be the same no matter how you approach $z_{0}$ !",
+        "bbox": [
+            111,
+            93,
+            718,
+            109
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "If f is analytic at all the points in an open region A then we say f is analytic on A.",
+        "bbox": [
+            111,
+            116,
+            707,
+            132
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "As usual with derivatives there are several alternative notations. For example, if $w = f(z)$ we can write",
+        "bbox": [
+            111,
+            138,
+            825,
+            170
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf ^ {\\prime} (z _ {0}) = \\frac {d w}{d z} \\bigg | _ {z _ {0}} = \\lim _ {z \\rightarrow z _ {0}} \\frac {f (z) - f (z _ {0})}{z - z _ {0}} = \\lim _ {\\Delta z \\rightarrow 0} \\frac {\\Delta w}{\\Delta z}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            284,
+            167,
+            651,
+            204
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Example 2.8. Find the derivative of $f(z) = z^2$ .",
+        "bbox": [
+            111,
+            218,
+            455,
+            234
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Solution: We did this above in Example 2.1. Take a look at that now. Of course, $f'(z) = 2z$ .",
+        "bbox": [
+            111,
+            241,
+            776,
+            258
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Example 2.9. Show $f(z) = \\overline{z}$ is not differentiable at any point z.",
+        "bbox": [
+            111,
+            263,
+            580,
+            280
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Solution: We did this above in Example 2.2. Take a look at that now.",
+        "bbox": [
+            111,
+            287,
+            611,
+            303
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Challenge. Use polar coordinates to show the limit in the previous example can be any value with modulus 1 depending on the angle at which z approaches $z_{0}$ .",
+        "bbox": [
+            111,
+            310,
+            825,
+            345
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "2.6.1 Derivative rules",
+        "text_level": 2,
+        "bbox": [
+            111,
+            369,
+            294,
+            386
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "It wouldn't be much fun to compute every derivative using limits. Fortunately, we have the same differentiation formulas as for real-valued functions. That is, assuming $f$ and $g$ are differentiable we have:",
+        "bbox": [
+            109,
+            402,
+            825,
+            453
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "\\- Sum rule: $\\frac{d}{dz} (f(z) + g(z)) = f' + g'$",
+        "bbox": [
+            138,
+            464,
+            434,
+            494
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "\\- Product rule: $\\frac{d}{dz} (f(z)g(z)) = f'g + fg'$",
+        "bbox": [
+            138,
+            502,
+            457,
+            535
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "\\- Quotient rule: $\\frac{d}{dz} (f(z) / g(z)) = \\frac{f'g - fg'}{g^2}$",
+        "bbox": [
+            138,
+            542,
+            475,
+            578
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "\\- Chain rule: $\\frac{d}{dz} g(f(z)) = g'(f(z))f'(z)$",
+        "bbox": [
+            138,
+            585,
+            447,
+            619
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "\\- Inverse rule: $\\frac{df^{-1}(z)}{dz} = \\frac{1}{f'(f^{-1}(z))}$",
+        "bbox": [
+            138,
+            626,
+            426,
+            662
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "To give you the flavor of these arguments we'll prove the product rule.",
+        "bbox": [
+            112,
+            676,
+            620,
+            693
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\frac {d}{d z} (f (z) g (z)) = \\lim _ {z \\to z _ {0}} \\frac {f (z) g (z) - f (z _ {0}) g (z _ {0})}{z - z _ {0}} \\\\ \\qquad = \\lim _ {z \\to z _ {0}} \\frac {(f (z) - f (z _ {0})) g (z) + f (z _ {0}) (g (z) - g (z _ {0}))}{z - z _ {0}} \\\\ \\qquad = \\lim _ {z \\to z _ {0}} \\frac {f (z) - f (z _ {0})}{z - z _ {0}} g (z) + f (z _ {0}) \\frac {(g (z) - g (z _ {0}))}{z - z _ {0}} \\\\ \\qquad = f ^ {\\prime} (z _ {0}) g (z _ {0}) + f (z _ {0}) g ^ {\\prime} (z _ {0}) \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            238,
+            702,
+            694,
+            835
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Here is an important fact that you would have guessed. We will prove it in the next section.",
+        "bbox": [
+            111,
+            847,
+            767,
+            864
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Theorem. If $f(z)$ is defined and differentiable on an open disk and $f'(z) = 0$ on the disk then $f(z)$ is constant.",
+        "bbox": [
+            111,
+            869,
+            825,
+            904
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "ANALYTIC FUNCTIONS",
+        "bbox": [
+            138,
+            47,
+            328,
+            61
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "page_number",
+        "text": "8",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "2.7 Cauchy-Riemann equations",
+        "text_level": 2,
+        "bbox": [
+            111,
+            92,
+            393,
+            109
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "The Cauchy-Riemann equations are our first consequence of the fact that the limit defining $f(z)$ must be the same no matter which direction you approach z from. The Cauchy-Riemann equations will be one of the most important tools in our toolbox.",
+        "bbox": [
+            111,
+            125,
+            826,
+            176
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "2.7.1 Partial derivatives as limits",
+        "text_level": 2,
+        "bbox": [
+            112,
+            202,
+            380,
+            218
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Before getting to the Cauchy-Riemann equations we remind you about partial derivatives. If $u(x, y)$ is a function of two variables then the partial derivatives of u are defined as",
+        "bbox": [
+            111,
+            234,
+            825,
+            268
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {\\partial u}{\\partial x} (x, y) = \\lim _ {\\Delta x \\to 0} \\frac {u (x + \\Delta x , y) - u (x , y)}{\\Delta x},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            321,
+            279,
+            614,
+            311
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "i.e. the derivative of u holding y constant.",
+        "bbox": [
+            111,
+            321,
+            416,
+            338
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {\\partial u}{\\partial y} (x, y) = \\lim _ {\\Delta y \\to 0} \\frac {u (x , y + \\Delta y) - u (x , y)}{\\Delta y},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            323,
+            349,
+            614,
+            383
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "i.e. the derivative of u holding x constant.",
+        "bbox": [
+            111,
+            393,
+            418,
+            410
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "2.7.2 The Cauchy-Riemann equations",
+        "text_level": 2,
+        "bbox": [
+            112,
+            436,
+            418,
+            453
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "The Cauchy-Riemann equations use the partial derivatives of $u$ and $v$ to allow us to do two things: first, to check if $f$ has a complex derivative and second, to compute that derivative. We start by stating the equations as a theorem.",
+        "bbox": [
+            111,
+            468,
+            825,
+            520
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Theorem 2.10. (Cauchy-Riemann equations) If $f(z) = u(x, y) + iv(x, y)$ is analytic (complex differentiable) then",
+        "bbox": [
+            111,
+            525,
+            825,
+            559
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf ^ {\\prime} (z) = \\frac {\\partial u}{\\partial x} + i \\frac {\\partial v}{\\partial x} = \\frac {\\partial v}{\\partial y} - i \\frac {\\partial u}{\\partial y}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            352,
+            556,
+            584,
+            589
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "In particular,",
+        "bbox": [
+            112,
+            594,
+            210,
+            611
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n{\\frac {\\partial u}{\\partial x}} = {\\frac {\\partial v}{\\partial y}} \\text { and } {\\frac {\\partial u}{\\partial y}} = - {\\frac {\\partial v}{\\partial x}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            370,
+            607,
+            566,
+            641
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "This last set of partial differential equations is what is usually meant by the Cauchy-Riemann equations.",
+        "bbox": [
+            111,
+            646,
+            825,
+            679
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Here is the short form of the Cauchy-Riemann equations:",
+        "bbox": [
+            112,
+            686,
+            527,
+            703
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{c} {u _ {x} = v _ {y}} \\\\ {u _ {y} = - v _ {x}} \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            431,
+            718,
+            506,
+            757
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Proof. Let's suppose that $f(z)$ is differentiable in some region $A$ and",
+        "bbox": [
+            112,
+            773,
+            609,
+            791
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = f (x + i y) = u (x, y) + i v (x, y).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            330,
+            804,
+            606,
+            821
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "We'll compute $f'(z)$ by approaching $z$ first from the horizontal direction and then from the vertical direction. We'll use the formula",
+        "bbox": [
+            111,
+            834,
+            825,
+            868
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf ^ {\\prime} (z) = \\lim _ {\\Delta z \\to 0} \\frac {f (z + \\Delta z) - f (z)}{\\Delta z},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            346,
+            875,
+            589,
+            909
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "header",
+        "text": "2 ANALYTIC FUNCTIONS",
+        "bbox": [
+            112,
+            47,
+            328,
+            61
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "page_number",
+        "text": "9",
+        "bbox": [
+            810,
+            47,
+            823,
+            61
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "where $\\Delta z = \\Delta x + i\\Delta y$",
+        "bbox": [
+            112,
+            93,
+            284,
+            108
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Horizontal direction: $\\Delta y = 0$ , $\\Delta z = \\Delta x$",
+        "bbox": [
+            112,
+            116,
+            403,
+            131
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} f ^ {\\prime} (z) = \\lim _ {\\Delta z \\to 0} \\frac {f (z + \\Delta z) - f (z)}{\\Delta z} \\\\ \\quad = \\lim _ {\\Delta x \\to 0} \\frac {f (x + \\Delta x + i y) - f (x + i y)}{\\Delta x} \\\\ \\quad = \\lim _ {\\Delta x \\to 0} \\frac {(u (x + \\Delta x , y) + i v (x + \\Delta x , y)) - (u (x , y) + i v (x , y))}{\\Delta x} \\\\ \\quad = \\lim _ {\\Delta x \\to 0} \\frac {u (x + \\Delta x , y) - u (x , y)}{\\Delta x} + i \\frac {v (x + \\Delta x , y) - v (x , y)}{\\Delta x} \\\\ \\quad = \\frac {\\partial u}{\\partial x} (x, y) + i \\frac {\\partial v}{\\partial x} (x, y) \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            228,
+            141,
+            705,
+            309
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Vertical direction: $\\Delta x = 0$ , $\\Delta z = i\\Delta y$ (We'll do this one a little faster.)",
+        "bbox": [
+            112,
+            325,
+            624,
+            340
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} f ^ {\\prime} (z) = \\lim _ {\\Delta z \\to 0} \\frac {f (z + \\Delta z) - f (z)}{\\Delta z} \\\\ \\quad = \\lim _ {\\Delta y \\to 0} \\frac {(u (x , y + \\Delta y) + i v (x , y + \\Delta y)) - (u (x , y) + i v (x , y))}{i \\Delta y} \\\\ \\quad = \\lim _ {\\Delta y \\to 0} \\frac {u (x , y + \\Delta y) - u (x , y)}{i \\Delta y} + i \\frac {v (x , y + \\Delta y) - v (x , y)}{i \\Delta y} \\\\ \\quad = \\frac {1}{i} \\frac {\\partial u}{\\partial y} (x, y) + \\frac {\\partial v}{\\partial y} (x, y) \\\\ \\quad = \\frac {\\partial v}{\\partial y} (x, y) - i \\frac {\\partial u}{\\partial y} (x, y) \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            230,
+            351,
+            702,
+            523
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "We have found two different representations of $f'(z)$ in terms of the partials of $u$ and $v$ . If put them together we have the Cauchy-Riemann equations:",
+        "bbox": [
+            111,
+            536,
+            823,
+            570
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf ^ {\\prime} (z) = \\frac {\\partial u}{\\partial x} + i \\frac {\\partial v}{\\partial x} = \\frac {\\partial v}{\\partial y} - i \\frac {\\partial u}{\\partial y} \\quad \\Rightarrow \\quad \\frac {\\partial u}{\\partial x} = \\frac {\\partial v}{\\partial y}, \\quad \\text { and } \\quad - \\frac {\\partial u}{\\partial y} = \\frac {\\partial v}{\\partial x}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            181,
+            579,
+            753,
+            613
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "It turns out that the converse is true and will be very useful to us.",
+        "bbox": [
+            111,
+            622,
+            583,
+            638
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Theorem. Consider the function $f(z) = u(x, y) + iv(x, y)$ defined on a region A. If u and v satisfy the Cauchy-Riemann equations and have continuous partials then $f(z)$ is differentiable on A.",
+        "bbox": [
+            111,
+            645,
+            823,
+            679
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "The proof of this is a tricky exercise in analysis. It is somewhat beyond the scope of this class, so we will skip it. If you're interested, with a little effort you should be able to grasp it.",
+        "bbox": [
+            111,
+            685,
+            825,
+            720
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "2.7.3 Using the Cauchy-Riemann equations",
+        "text_level": 2,
+        "bbox": [
+            111,
+            744,
+            460,
+            762
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "The Cauchy-Riemann equations provide us with a direct way of checking that a function is differentiable and computing its derivative.",
+        "bbox": [
+            111,
+            777,
+            823,
+            811
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Example 2.11. Use the Cauchy-Riemann equations to show that $e^{z}$ is differentiable and its derivative is $e^{z}$ .",
+        "bbox": [
+            111,
+            818,
+            825,
+            849
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Solution: We write $e^{z} = e^{x+iy} = e^{x} \\cos(y) + ie^{x} \\sin(y)$ . So",
+        "bbox": [
+            111,
+            858,
+            534,
+            875
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\nu (x, y) = \\mathrm{e} ^ {x} \\cos (y) \\text { and } v (x, y) = \\mathrm{e} ^ {x} \\sin (y).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            310,
+            888,
+            624,
+            904
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "ANALYTIC FUNCTIONS",
+        "bbox": [
+            140,
+            47,
+            328,
+            61
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "page_number",
+        "text": "10",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Computing partial derivatives we have",
+        "bbox": [
+            111,
+            93,
+            395,
+            109
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l l} u _ {x} = \\mathrm{e} ^ {x} \\cos (y), & u _ {y} = - \\mathrm{e} ^ {x} \\sin (y) \\\\ v _ {x} = \\mathrm{e} ^ {x} \\sin (y), & v _ {y} = \\mathrm{e} ^ {x} \\cos (y) \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            344,
+            121,
+            591,
+            162
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "We see that $u_{x} = v_{y}$ and $u_{y} = -v_{x}$ , so the Cauchy-Riemann equations are satisfied. Thus, $e^{z}$ is differentiable and",
+        "bbox": [
+            111,
+            174,
+            825,
+            205
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {d}{d z} \\mathrm{e} ^ {z} = u _ {x} + i v _ {x} = \\mathrm{e} ^ {x} \\cos (y) + i \\mathrm{e} ^ {x} \\sin (y) = \\mathrm{e} ^ {z}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            297,
+            203,
+            638,
+            234
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Example 2.12. Use the Cauchy-Riemann equations to show that $f(z) = \\overline{z}$ is not differentiable.",
+        "bbox": [
+            111,
+            244,
+            794,
+            261
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Solution: $f(x + iy) = x - iy$ , so $u(x, y) = x$ , $v(x, y) = -y$ . Taking partial derivatives",
+        "bbox": [
+            111,
+            267,
+            727,
+            284
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\nu _ {x} = 1, \\quad u _ {y} = 0, \\quad v _ {x} = 0, \\quad v _ {y} = - 1\n$$",
+        "text_format": "latex",
+        "bbox": [
+            325,
+            297,
+            611,
+            315
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Since $u_x \\neq v_y$ the Cauchy-Riemann equations are not satisfied and therefore $f$ is not differentiable.",
+        "bbox": [
+            111,
+            325,
+            823,
+            344
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Theorem. If $f(z)$ is differentiable on a disk and $f'(z) = 0$ on the disk then $f(z)$ is constant.",
+        "bbox": [
+            112,
+            349,
+            776,
+            367
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Proof. Since $f$ is differentiable and $f'(z) \\equiv 0$ , the Cauchy-Riemann equations show that",
+        "bbox": [
+            111,
+            372,
+            753,
+            388
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\nu _ {x} (x, y) = u _ {y} (x, y) = v _ {x} (x, y) = v _ {y} (x, y) = 0\n$$",
+        "text_format": "latex",
+        "bbox": [
+            305,
+            402,
+            632,
+            420
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "We know from multivariable calculus that a function of $(x, y)$ with both partials identically zero is constant. Thus u and v are constant, and therefore so is f.",
+        "bbox": [
+            111,
+            431,
+            825,
+            465
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "2.7.4 $f'(z)$ as a $2 \\times 2$ matrix",
+        "text_level": 2,
+        "bbox": [
+            112,
+            492,
+            344,
+            508
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Recall that we could represent a complex number $a + ib$ as a $2 \\times 2$ matrix",
+        "bbox": [
+            111,
+            523,
+            643,
+            541
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\na + i b \\quad \\leftrightarrow \\quad \\left[ \\begin{array}{c c} a & - b \\\\ b & a \\end{array} \\right].\\tag{1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            375,
+            551,
+            560,
+            589
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Now if we write $f(z)$ in terms of $(x, y)$ we have",
+        "bbox": [
+            109,
+            598,
+            460,
+            614
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = f (x + i y) = u (x, y) + i v (x, y) \\quad \\leftrightarrow \\quad f (x, y) = (u (x, y), v (x, y)).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            204,
+            628,
+            730,
+            645
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "We have",
+        "bbox": [
+            111,
+            657,
+            181,
+            672
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf ^ {\\prime} (z) = u _ {x} + i v _ {x},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            403,
+            674,
+            534,
+            691
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "so we can represent $f'(z)$ as",
+        "bbox": [
+            111,
+            699,
+            321,
+            715
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left[ \\begin{array}{c c} u _ {x} & - v _ {x} \\\\ v _ {x} & u _ {x} \\end{array} \\right].\n$$",
+        "text_format": "latex",
+        "bbox": [
+            423,
+            713,
+            514,
+            751
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Using the Cauchy-Riemann equations we can replace $-v_{x}$ by $u_{y}$ and $u_{x}$ by $v_{y}$ which gives us the representation",
+        "bbox": [
+            111,
+            755,
+            825,
+            789
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf ^ {\\prime} (z) \\quad \\leftrightarrow \\quad \\left[ \\begin{array}{c c} u _ {x} & u _ {y} \\\\ v _ {x} & v _ {y} \\end{array} \\right],\n$$",
+        "text_format": "latex",
+        "bbox": [
+            377,
+            786,
+            560,
+            825
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "i.e, $f'(z)$ is just the Jacobian of $f(x, y)$ .",
+        "bbox": [
+            111,
+            830,
+            400,
+            847
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "For me, it is easier to remember the Jacobian than the Cauchy-Riemann equations. Since $f'(z)$ is a complex number I can use the matrix representation in Equation 1 to remember the Cauchy-Riemann equations!",
+        "bbox": [
+            109,
+            853,
+            826,
+            904
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "header",
+        "text": "ANALYTIC FUNCTIONS",
+        "bbox": [
+            138,
+            47,
+            328,
+            61
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "page_number",
+        "text": "11",
+        "bbox": [
+            803,
+            47,
+            823,
+            61
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "2.8 Cauchy-Riemann all the way down",
+        "text_level": 2,
+        "bbox": [
+            111,
+            90,
+            454,
+            109
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "We've defined an analytic function as one having a complex derivative. The following theorem shows that if $f$ is analytic then so is $f'$ . Thus, there are derivatives all the way down!",
+        "bbox": [
+            109,
+            125,
+            825,
+            159
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Theorem 2.13. Assume the second order partials of u and v exist and are continuous. If $f(z) = u + iv$ is analytic, then so is $f'(z)$ .",
+        "bbox": [
+            111,
+            164,
+            825,
+            199
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Proof. To show this we have to prove that $f'(z)$ satisfies the Cauchy-Riemann equations. If $f = u + iv$ we know",
+        "bbox": [
+            111,
+            205,
+            826,
+            237
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\nu _ {x} = v _ {y}, \\quad u _ {y} = - v _ {x}, \\quad f ^ {\\prime} = u _ {x} + i v _ {x}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            325,
+            239,
+            611,
+            258
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Let's write",
+        "bbox": [
+            111,
+            263,
+            197,
+            279
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf ^ {\\prime} = U + i V,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            415,
+            279,
+            522,
+            297
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "so, by Cauchy-Riemann,",
+        "bbox": [
+            111,
+            304,
+            294,
+            321
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\nU = u _ {x} = v _ {y}, \\quad V = v _ {x} = - u _ {y}.\\tag{2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            352,
+            321,
+            584,
+            339
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "We want to show that $U_{x} = V_{y}$ and $U_{y} = -V_{x}$ . We do them one at a time.",
+        "bbox": [
+            111,
+            344,
+            640,
+            362
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "To prove $U_{x} = V_{y}$ , we use Equation 2 to see that",
+        "bbox": [
+            112,
+            367,
+            465,
+            385
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\nU _ {x} = v _ {y x} \\quad \\text { and } \\quad V _ {y} = v _ {x y}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            367,
+            395,
+            570,
+            414
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Since $v_{xy} = v_{yx}$ , we have $U_x = V_y$ .",
+        "bbox": [
+            111,
+            424,
+            367,
+            441
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Similarly, to show $U_{y} = -V_{x}$ , we compute",
+        "bbox": [
+            111,
+            446,
+            421,
+            464
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\nU _ {y} = u _ {x y} \\quad \\text { and } \\quad V _ {x} = - u _ {y x}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            361,
+            473,
+            575,
+            493
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "So, $U_{y} = -V_{x}$ . QED.",
+        "bbox": [
+            111,
+            500,
+            282,
+            518
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Technical point. We've assumed as many partials as we need. So far we can't guarantee that all the partials exist. Soon we will have a theorem which says that an analytic function has derivatives of all order. We'll just assume that for now. In any case, in most examples this will be obvious.",
+        "bbox": [
+            109,
+            523,
+            826,
+            575
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "2.9 Gallery of functions",
+        "text_level": 2,
+        "bbox": [
+            112,
+            599,
+            331,
+            619
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "In this section we'll look at many of the functions you know and love as functions of $z$ . For each one we'll have to do three things.",
+        "bbox": [
+            109,
+            633,
+            825,
+            669
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "1. Define how to compute it.",
+        "bbox": [
+            133,
+            683,
+            349,
+            699
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "2. Specify a branch (if necessary) giving its range.",
+        "bbox": [
+            133,
+            709,
+            504,
+            728
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "3. Specify a domain (with branch cut if necessary) where it is analytic.",
+        "bbox": [
+            133,
+            737,
+            648,
+            753
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "4. Compute its derivative.",
+        "bbox": [
+            133,
+            763,
+            331,
+            781
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Most often, we can compute the derivatives of a function using the algebraic rules like the quotient rule. If necessary we can use the Cauchy-Riemann equations or, as a last resort, even the definition of the derivative as a limit.",
+        "bbox": [
+            109,
+            796,
+            826,
+            847
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Before we start on the gallery we define the term “entire function”.",
+        "bbox": [
+            111,
+            853,
+            594,
+            869
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Definition. A function that is analytic at every point in the complex plane is called an entire function. We will see that $e^{z}$ , $z^{n}$ , $\\sin(z)$ are all entire functions.",
+        "bbox": [
+            111,
+            871,
+            823,
+            904
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "header",
+        "text": "2 ANALYTIC FUNCTIONS",
+        "bbox": [
+            112,
+            47,
+            328,
+            61
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "page_number",
+        "text": "12",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "2.9.1 Gallery of functions, derivatives and properties",
+        "text_level": 2,
+        "bbox": [
+            111,
+            92,
+            532,
+            109
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "The following is a concise list of a number of functions and their complex derivatives. None of the derivatives will surprise you. We also give important properties for some of the functions. The proofs for each follow below.",
+        "bbox": [
+            109,
+            125,
+            826,
+            176
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "1. $f(z) = \\mathrm{e}^{z} = \\mathrm{e}^{x} \\cos(y) + i \\mathrm{e}^{x} \\sin(y).$ Domain = all of C (f is entire). $f'(z) = \\mathrm{e}^{z}.$",
+        "bbox": [
+            133,
+            191,
+            410,
+            257
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "2. $f(z) \\equiv c$ (constant)\nDomain = all of C (f is entire). $f'(z) = 0.$",
+        "bbox": [
+            133,
+            266,
+            393,
+            330
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "3. $f(z) = z^{n}$ (n an integer $\\geq 0$ )\nDomain = all of C (f is entire). $f'(z) = nz^{n-1}.$",
+        "bbox": [
+            133,
+            340,
+            392,
+            404
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "4. $P(z)$ (polynomial)",
+        "bbox": [
+            133,
+            415,
+            297,
+            431
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "A polynomial has the form $P(z) = a_{n}z^{n} + a_{n-1}z^{n-1} + \\ldots + a_{0}$ .",
+        "bbox": [
+            155,
+            436,
+            611,
+            455
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "text": "$$\nP ^ {\\prime} (z) = n a _ {n} z ^ {n - 1} + (n - 1) a _ {n - 1} z ^ {n - 1} + \\ldots + 2 a _ {2} z + a _ {1}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            156,
+            483,
+            547,
+            501
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "5. $f(z) = 1 / z$ Domain $= \\mathbf{C} - \\{0\\}$ (the punctured plane). $f'(z) = -1 / z^2$ .",
+        "bbox": [
+            133,
+            511,
+            464,
+            575
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "6. $f(z) = P(z)/Q(z)$ (rational function).",
+        "bbox": [
+            133,
+            585,
+            434,
+            603
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "When P and Q are polynomials $P(z)/Q(z)$ is called a rational function.",
+        "bbox": [
+            155,
+            609,
+            676,
+            626
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "If we assume that P and Q have no common roots, then:",
+        "bbox": [
+            155,
+            648,
+            566,
+            665
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "Domain = C - {roots of Q}",
+        "bbox": [
+            155,
+            671,
+            364,
+            688
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf ^ {\\prime} (z) = \\frac {P ^ {\\prime} Q - P Q ^ {\\prime}}{Q ^ {2}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            156,
+            690,
+            316,
+            726
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "7. $\\sin (z),\\cos (z)$",
+        "bbox": [
+            133,
+            734,
+            259,
+            750
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "Definition. $\\cos (z) = \\frac{\\mathrm{e}^{iz} + \\mathrm{e}^{-iz}}{2},\\quad \\sin (z) = \\frac{\\mathrm{e}^{iz} - \\mathrm{e}^{-iz}}{2i}$",
+        "bbox": [
+            156,
+            753,
+            547,
+            787
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "(By Euler's formula we know this is consistent with $\\cos(x)$ and $\\sin(x)$ when $z = x$ is real.)",
+        "bbox": [
+            156,
+            789,
+            807,
+            806
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "Domain: these functions are entire.",
+        "bbox": [
+            156,
+            811,
+            416,
+            828
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {d \\cos (z)}{d z} = - \\sin (z), \\quad \\frac {d \\sin (z)}{d z} = \\cos (z).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            338,
+            837,
+            643,
+            869
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "Other key properties of sin and cos:",
+        "bbox": [
+            156,
+            886,
+            419,
+            902
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "header",
+        "text": "2 ANALYTIC FUNCTIONS",
+        "bbox": [
+            112,
+            47,
+            330,
+            61
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "page_number",
+        "text": "13",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "text": "$$\n- \\cos^ {2} (z) + \\sin^ {2} (z) = 1\n$$",
+        "text_format": "latex",
+        "bbox": [
+            179,
+            90,
+            354,
+            109
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "text": "$$\n- \\mathrm{e} ^ {z} = \\cos (z) + i \\sin (z)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            179,
+            114,
+            356,
+            130
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "\\- Periodic in $x$ with period $2\\pi$ , e.g. $\\sin (x + 2\\pi + iy) = \\sin (x + iy)$ .",
+        "bbox": [
+            179,
+            136,
+            666,
+            152
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "\\- They are not bounded!",
+        "bbox": [
+            181,
+            157,
+            364,
+            174
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "\\- In the form $f(z) = u(x, y) + iv(x, y)$ we have",
+        "bbox": [
+            179,
+            179,
+            524,
+            195
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\cos (z) = \\cos (x) \\cosh (y) - i \\sin (x) \\sinh (y) \\\\ \\sin (z) = \\sin (x) \\cosh (y) + i \\cos (x) \\sinh (y) \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            359,
+            209,
+            661,
+            247
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "(cosh and sinh are defined below.)",
+        "bbox": [
+            194,
+            280,
+            447,
+            296
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "\\- The zeros of $\\sin (z)$ are $z = n\\pi$ for $n$ any integer.",
+        "bbox": [
+            181,
+            301,
+            545,
+            318
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "The zeros of $\\cos(z)$ are $z = \\pi/2 + n\\pi$ for n any integer.",
+        "bbox": [
+            194,
+            319,
+            596,
+            335
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "(That is, they have only real zeros that you learned about in your trig. class.)",
+        "bbox": [
+            194,
+            335,
+            748,
+            353
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "8. Other trig functions $\\cot(z)$ , $\\sec(z)$ etc.",
+        "bbox": [
+            133,
+            364,
+            434,
+            378
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Definition. The same as for the real versions of these function, e.g. $\\cot(z) = \\cos(z)/\\sin(z)$ , $\\sec(z) = 1/\\cos(z)$ .",
+        "bbox": [
+            155,
+            386,
+            823,
+            419
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Domain: The entire plane minus the zeros of the denominator.",
+        "bbox": [
+            156,
+            426,
+            607,
+            441
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Derivative: Compute using the quotient rule, e.g.",
+        "bbox": [
+            156,
+            449,
+            514,
+            465
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "text": "$$\n{\\frac {d \\tan (z)}{d z}} = {\\frac {d}{d z}} \\left({\\frac {\\sin (z)}{\\cos (z)}}\\right) = {\\frac {\\cos (z) \\cos (z) - \\sin (z) (- \\sin (z))}{\\cos^ {2} (z)}} = {\\frac {1}{\\cos^ {2} (z)}} = \\sec^ {2} z\n$$",
+        "text_format": "latex",
+        "bbox": [
+            200,
+            476,
+            782,
+            512
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "(No surprises there!)",
+        "bbox": [
+            156,
+            522,
+            313,
+            537
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "9. $\\sinh(z)$ , $\\cosh(z)$ (hyperbolic sine and cosine)",
+        "bbox": [
+            133,
+            549,
+            483,
+            566
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Definition.",
+        "bbox": [
+            156,
+            573,
+            243,
+            587
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\cosh (z) = \\frac {\\mathrm{e} ^ {z} + \\mathrm{e} ^ {- z}}{2}, \\quad \\sinh (z) = \\frac {\\mathrm{e} ^ {z} - \\mathrm{e} ^ {- z}}{2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            336,
+            582,
+            643,
+            614
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Domain: these functions are entire.",
+        "bbox": [
+            156,
+            619,
+            415,
+            633
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {d \\cosh (z)}{d z} = \\sinh (z), \\quad \\frac {d \\sinh (z)}{d z} = \\cosh (z)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            331,
+            642,
+            651,
+            675
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Other key properties of cosh and sinh:",
+        "bbox": [
+            156,
+            684,
+            436,
+            700
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "text": "$$\n- \\cosh^ {2} (z) - \\sinh^ {2} (z) = 1\n$$",
+        "text_format": "latex",
+        "bbox": [
+            179,
+            710,
+            372,
+            728
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "\\- For real $x$ , $\\cosh(x)$ is real and positive, $\\sinh(x)$ is real.",
+        "bbox": [
+            179,
+            734,
+            586,
+            750
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "text": "$$\n- \\cosh (i z) = \\cos (z), \\sinh (z) = - i \\sin (i z).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            181,
+            756,
+            490,
+            772
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "10. $\\log(z)$ (See Topic 1.)",
+        "bbox": [
+            127,
+            782,
+            313,
+            799
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Definition. $\\log(z)=\\log(|z|)+i\\arg(z)$ .",
+        "bbox": [
+            156,
+            806,
+            447,
+            821
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Branch: Any branch of $\\arg(z)$ .",
+        "bbox": [
+            156,
+            829,
+            380,
+            844
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Domain: C minus a branch cut where the chosen branch of $\\arg(z)$ is discontinuous.",
+        "bbox": [
+            156,
+            851,
+            756,
+            867
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "text": "$$\n{\\frac {d}{d z}} \\log (z) = {\\frac {1}{z}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            434,
+            877,
+            547,
+            909
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "header",
+        "text": "2 ANALYTIC FUNCTIONS",
+        "bbox": [
+            112,
+            47,
+            330,
+            61
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "page_number",
+        "text": "14",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "11. $z^{a}$ (any complex a) (See Topic 1.)",
+        "bbox": [
+            125,
+            92,
+            406,
+            109
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Definition. $z^{a} = \\mathrm{e}^{a \\log(z)}$ .",
+        "bbox": [
+            155,
+            113,
+            341,
+            128
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Branch: Any branch of $\\log(z)$ .",
+        "bbox": [
+            156,
+            135,
+            380,
+            152
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Domain: Generally the domain is C minus a branch cut of log. If a is an integer $\\geq 0$ then $z^{a}$ is entire. If a is a negative integer then $z^{a}$ is defined and analytic on $C - \\{0\\}$ .",
+        "bbox": [
+            155,
+            157,
+            825,
+            191
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {d z ^ {a}}{d z} = a z ^ {a - 1}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            437,
+            194,
+            544,
+            227
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "12. $\\sin^{-1}(z)$",
+        "bbox": [
+            127,
+            234,
+            223,
+            253
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Definition. $\\sin^{-1}(z) = -i \\log(i z + \\sqrt{1 - z^{2}})$ .",
+        "bbox": [
+            155,
+            258,
+            485,
+            277
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "The definition is chosen so that $\\sin(\\sin^{-1}(z)) = z$ . The derivation of the formula is as follows. Let $w = \\sin^{-1}(z)$ , so $z = \\sin(w)$ . Then,",
+        "bbox": [
+            153,
+            282,
+            825,
+            316
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz = \\frac {\\mathrm{e} ^ {i w} - \\mathrm{e} ^ {- i w}}{2 i} \\Rightarrow \\mathrm{e} ^ {2 i w} - 2 i z \\mathrm{e} ^ {i w} - 1 = 0\n$$",
+        "text_format": "latex",
+        "bbox": [
+            336,
+            319,
+            645,
+            353
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Solving the quadratic in $e^{iw}$ gives",
+        "bbox": [
+            156,
+            357,
+            403,
+            375
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{e} ^ {i w} = \\frac {2 i z + \\sqrt {- 4 z ^ {2} + 4}}{2} = i z + \\sqrt {1 - z ^ {2}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            336,
+            380,
+            643,
+            417
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Taking the log gives",
+        "bbox": [
+            156,
+            419,
+            310,
+            436
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "text": "$$\ni w = \\log (i z + \\sqrt {1 - z ^ {2}}) \\Leftrightarrow w = - i \\log (i z + \\sqrt {1 - z ^ {2}}).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            274,
+            443,
+            707,
+            464
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "From the definition we can compute the derivative:",
+        "bbox": [
+            155,
+            470,
+            529,
+            487
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "text": "$$\n{\\frac {d}{d z}} \\sin^ {- 1} (z) = {\\frac {1}{\\sqrt {1 - z ^ {2}}}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            398,
+            491,
+            583,
+            529
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Choosing a branch is tricky because both the square root and the log require choices. We will look at this more carefully in the future.",
+        "bbox": [
+            155,
+            537,
+            825,
+            571
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "For now, the following discussion and figure are for your amusement.",
+        "bbox": [
+            156,
+            577,
+            658,
+            594
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Sine (likewise cosine) is not a 1-1 function, so if we want $\\sin^{-1}(z)$ to be single-valued then we have to choose a region where $\\sin(z)$ is 1-1. (This will be a branch of $\\sin^{-1}(z)$ , i.e. a range for the image,) The figure below shows a domain where $\\sin(z)$ is 1-1. The domain consists of the vertical strip $z = x + iy$ with $-\\pi/2 < x < \\pi/2$ together with the two rays on boundary where $y \\geq 0$ (shown as red lines). The figure indicates how the regions making up the domain in the $z$ -plane are mapped to the quadrants in the $w$ -plane.",
+        "bbox": [
+            153,
+            597,
+            826,
+            702
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/159488b281f8a4d4b329a4c13fccb0ed2d112c7d85e9947f08a42884566d3875.jpg",
+        "image_caption": [
+            "A domain where $z \\mapsto w = \\sin(z)$ is one-to-one"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            243,
+            713,
+            741,
+            878
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "header",
+        "text": "2 ANALYTIC FUNCTIONS",
+        "bbox": [
+            114,
+            46,
+            328,
+            63
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "page_number",
+        "text": "15",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "2.9.2 A few proofs",
+        "text_level": 2,
+        "bbox": [
+            111,
+            92,
+            269,
+            109
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "Here we prove at least some of the facts stated in the list just above.",
+        "bbox": [
+            111,
+            125,
+            599,
+            142
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "1. $f(z) = e^{z}$ . This was done in Example 2.11 using the Cauchy-Riemann equations.",
+        "bbox": [
+            133,
+            160,
+            743,
+            176
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "2. $f(z) \\equiv c$ (constant). This case is trivial.",
+        "bbox": [
+            133,
+            188,
+            447,
+            204
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "3. $f(z) = z^{n}$ (n an integer $\\geq 0$ ): show $f'(z) = nz^{n-1}$",
+        "bbox": [
+            133,
+            215,
+            517,
+            232
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "It's probably easiest to use the definition of derivative directly. Before doing that we note the factorization",
+        "bbox": [
+            155,
+            238,
+            825,
+            271
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz ^ {n} - z _ {0} ^ {n} = (z - z _ {0}) (z ^ {n - 1} + z ^ {n - 2} z _ {0} + z ^ {n - 3} z _ {0} ^ {2} + \\ldots + z ^ {2} z _ {0} ^ {n - 3} + z z _ {0} ^ {n - 2} + z _ {0} ^ {n - 1})\n$$",
+        "text_format": "latex",
+        "bbox": [
+            220,
+            281,
+            759,
+            303
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "Now",
+        "bbox": [
+            156,
+            313,
+            199,
+            327
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} & f ^ {\\prime} (z _ {0}) = \\lim _ {z \\to z _ {0}} \\frac {f (z) - f (z _ {0})}{z - z _ {0}} = \\lim _ {z \\to z _ {0}} \\frac {z ^ {n} - z _ {0} ^ {n}}{z - z _ {0}} \\\\ & \\quad = \\lim _ {z \\to z _ {0}} (z ^ {n - 1} + z ^ {n - 2} z _ {0} + z ^ {n - 3} z _ {0} ^ {2} + \\ldots + z ^ {2} z _ {0} ^ {n - 3} + z z _ {0} ^ {n - 2} + z _ {0} ^ {n - 1}) \\\\ & \\quad = n z _ {0} ^ {n - 1}. \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            236,
+            335,
+            743,
+            425
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "Since we showed directly that the derivative exists for all z, the function must be entire.",
+        "bbox": [
+            155,
+            435,
+            787,
+            452
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "4. $P(z)$ (polynomial). Since a polynomial is a sum of monomials, the formula for the derivative follows from the derivative rule for sums and the case $f(z) = z^{n}$ . Likewise the fact the $P(z)$ is entire.",
+        "bbox": [
+            133,
+            463,
+            825,
+            513
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "5. $f(z) = 1 / z$ . This follows from the quotient rule.",
+        "bbox": [
+            133,
+            523,
+            509,
+            541
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "6. $f(z) = P(z)/Q(z)$ . This also follows from the quotient rule.",
+        "bbox": [
+            133,
+            551,
+            593,
+            569
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "7. $\\sin (z),\\cos (z)$ . All the facts about $\\sin (z)$ and $\\cos (z)$ follow from their definition in terms of exponentials.",
+        "bbox": [
+            133,
+            579,
+            825,
+            614
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "8. Other trig functions $\\cot(z)$ , $\\sec(z)$ etc. Since these are all defined in terms of $\\cos$ and $\\sin$ , all the facts about these functions follow from the derivative rules.",
+        "bbox": [
+            133,
+            625,
+            825,
+            657
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "9. $\\sinh(z)$ , $\\cosh(z)$ . All the facts about $\\sinh(z)$ and $\\cosh(z)$ follow from their definition in terms of exponentials.",
+        "bbox": [
+            133,
+            669,
+            825,
+            703
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "10. $\\log(z)$ . The derivative of $\\log(z)$ can be found by differentiating the relation $e^{\\log(z)} = z$ using the chain rule. Let $w = \\log(z)$ , so $e^{w} = z$ and",
+        "bbox": [
+            125,
+            713,
+            825,
+            748
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {d}{d z} \\mathrm{e} ^ {w} = \\frac {d z}{d z} = 1 \\quad \\Rightarrow \\quad \\frac {d \\mathrm{e} ^ {w}}{d w} \\frac {d w}{d z} = 1 \\quad \\Rightarrow \\quad \\mathrm{e} ^ {w} \\frac {d w}{d z} = 1 \\quad \\Rightarrow \\quad \\frac {d w}{d z} = \\frac {1}{\\mathrm{e} ^ {w}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            212,
+            756,
+            767,
+            789
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "Using $w = \\log (z)$ we get",
+        "bbox": [
+            156,
+            796,
+            343,
+            813
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "text": "$$\n{\\frac {d \\log (z)}{d z}} = {\\frac {1}{z}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            437,
+            810,
+            545,
+            844
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "11. $z^{a}$ (any complex a). The derivative for this follows from the formula",
+        "bbox": [
+            125,
+            852,
+            653,
+            868
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz ^ {a} = \\mathrm{e} ^ {a \\log (z)} \\quad \\Rightarrow \\quad \\frac {d z ^ {a}}{d z} = \\mathrm{e} ^ {a \\log (z)} \\cdot \\frac {a}{z} = \\frac {a z ^ {a}}{z} = a z ^ {a - 1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            287,
+            877,
+            692,
+            909
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "header",
+        "text": "2 ANALYTIC FUNCTIONS",
+        "bbox": [
+            112,
+            47,
+            330,
+            61
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "page_number",
+        "text": "16",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "2.10 Branch cuts and function composition",
+        "text_level": 2,
+        "bbox": [
+            111,
+            90,
+            490,
+            109
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "We often compose functions, i.e. $f(g(z))$ . In general in this case we have the chain rule to compute the derivative. However we need to specify the domain for z where the function is analytic. And when branches and branch cuts are involved we need to take care.",
+        "bbox": [
+            109,
+            125,
+            825,
+            176
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "Example 2.14. Let $f(z) = \\mathrm{e}^{z^2}$ . Since $\\mathrm{e}^z$ and $z^2$ are both entire functions, so is $f(z) = \\mathrm{e}^{z^2}$ . The chain rule gives us",
+        "bbox": [
+            109,
+            180,
+            825,
+            215
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf ^ {\\prime} (z) = \\mathrm{e} ^ {z ^ {2}} (2 z).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            406,
+            214,
+            529,
+            234
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "Example 2.15. Let $f(z) = \\mathrm{e}^z$ and $g(z) = 1 / z$ . $f(z)$ is entire and $g(z)$ is analytic everywhere but 0. So $f(g(z))$ is analytic except at 0 and",
+        "bbox": [
+            109,
+            265,
+            823,
+            300
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {d f (g (z))}{d z} = f ^ {\\prime} (g (z)) g ^ {\\prime} (z) = \\mathrm{e} ^ {1 / z} \\cdot \\frac {- 1}{z ^ {2}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            325,
+            311,
+            612,
+            344
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "Example 2.16. Let $h(z) = 1/(e^{z} - 1)$ . Clearly h is entire except where the denominator is 0. The denominator is 0 when $e^{z} - 1 = 0$ . That is, when $z = 2\\pi ni$ for any integer n. Thus, $h(z)$ is analytic on the set",
+        "bbox": [
+            109,
+            375,
+            825,
+            424
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathbf {C} - \\{2 \\pi n i, \\text {   where   } n \\text {   is   any   integer } \\}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            338,
+            425,
+            596,
+            441
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "The quotient rule gives $h'(z) = -\\mathrm{e}^{z}/(\\mathrm{e}^{z} - 1)^{2}$ . A little more formally: $h(z) = f(g(z))$ . where $f(w) = 1/w$ and $w = g(z) = \\mathrm{e}^{z} - 1$ . We know that $g(z)$ is entire and $f(w)$ is analytic everywhere except w = 0. Therefore, $f(g(z))$ is analytic everywhere except where $g(z) = 0$ .",
+        "bbox": [
+            111,
+            449,
+            825,
+            502
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "Example 2.17. It can happen that the derivative has a larger domain where it is analytic than the original function. The main example is $f(z) = \\log (z)$ . This is analytic on $C$ minus a branch cut. However",
+        "bbox": [
+            111,
+            508,
+            825,
+            556
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "text": "$$\n{\\frac {d}{d z}} \\log (z) = {\\frac {1}{z}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            413,
+            554,
+            524,
+            585
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "is analytic on $\\mathbf{C} - \\{0\\}$ . The converse can't happen.",
+        "bbox": [
+            111,
+            589,
+            480,
+            607
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "Example 2.18. Define a region where $\\sqrt{1-z}$ is analytic.",
+        "bbox": [
+            111,
+            614,
+            529,
+            632
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "Solution: Choosing the principal branch of argument, we have $\\sqrt{w}$ is analytic on",
+        "bbox": [
+            111,
+            637,
+            697,
+            655
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathbf {C} - \\{x \\leq 0, y = 0 \\}, (\\text { see   figure   below }).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            318,
+            669,
+            617,
+            686
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "So $\\sqrt{1 - z}$ is analytic except where $w = 1 - z$ is on the branch cut, i.e. where $w = 1 - z$ is real and $\\leq 0$ . It's easy to see that",
+        "bbox": [
+            111,
+            700,
+            825,
+            736
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "text": "$$\nw = 1 - z \\text {   is   real   and   } \\leq 0 \\Leftrightarrow z \\text {   is   real   and   } \\geq 1.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            297,
+            750,
+            638,
+            766
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "So $\\sqrt{1 - z}$ is analytic on the region (see figure below)",
+        "bbox": [
+            111,
+            779,
+            504,
+            797
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathbf {C} - \\{x \\geq 1, y = 0 \\}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            393,
+            811,
+            540,
+            829
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "Note. A different branch choice for $\\sqrt{w}$ would lead to a different region where $\\sqrt{1-z}$ is analytic.",
+        "bbox": [
+            111,
+            848,
+            820,
+            868
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "header",
+        "text": "2 ANALYTIC FUNCTIONS",
+        "bbox": [
+            114,
+            47,
+            328,
+            61
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "page_number",
+        "text": "17",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "The figure below shows the domains with branch cuts for this example.",
+        "bbox": [
+            111,
+            92,
+            625,
+            109
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "image",
+        "img_path": "images/e0554f04cb93eeb80501094dc708657f884beeaa7455157aa4f87397b4c18b8e.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            194,
+            114,
+            447,
+            311
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "image",
+        "img_path": "images/d48021975d8b8074aac0a97660fd9b5efb8f3e193ec4002598491a398d33450f.jpg",
+        "image_caption": [
+            "Example 2.19. Define a region where $f(z) = \\sqrt{1 + \\mathrm{e}^z}$ is analytic."
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            483,
+            114,
+            738,
+            311
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "Solution: Again, let's take $\\sqrt{w}$ to be analytic on the region",
+        "bbox": [
+            111,
+            349,
+            542,
+            368
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathbf {C} - \\{x \\leq 0, y = 0 \\}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            393,
+            380,
+            542,
+            397
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "So, $f(z)$ is analytic except where $1 + e^{z}$ is real and $\\leq 0$ . That is, except where $e^{z}$ is real and $\\leq -1$ . Now, $e^{z} = e^{x}e^{iy}$ is real only when y is a multiple of $\\pi$ . It is negative only when y is an odd multiple of $\\pi$ . It has magnitude greater than 1 only when x > 0. Therefore $f(z)$ is analytic on the region",
+        "bbox": [
+            111,
+            411,
+            825,
+            464
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathbf {C} - \\{x \\geq 0, y = \\text { odd   multiple   of } \\pi \\}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            333,
+            476,
+            602,
+            494
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "The figure below shows the domains with branch cuts for this example.",
+        "bbox": [
+            111,
+            513,
+            625,
+            531
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "image",
+        "img_path": "images/aa1622fa41660c8af1e46429750cbb6bccc39ac3ae69eb825b81f2f3a12e769e.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            194,
+            536,
+            447,
+            733
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "image",
+        "img_path": "images/1a4493a0cd4d6b70400296daff2f0ad2e97f60f0a4878e3a33eb3f538ca87543.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            490,
+            535,
+            738,
+            732
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "2.11 Appendix: Limits",
+        "text_level": 2,
+        "bbox": [
+            111,
+            771,
+            323,
+            790
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "The intuitive idea behind limits is relatively simple. Still, in the 19th century mathematicians were troubled by the lack of rigor, so they set about putting limits and analysis on a firm footing with careful definitions and proofs. In this appendix we give you the formal definition and connect it to the intuitive idea. In 18.04 we will not need this level of formality. Still, it's nice to know the foundations are solid, and some students may find this interesting.",
+        "bbox": [
+            109,
+            805,
+            826,
+            892
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "header",
+        "text": "ANALYTIC FUNCTIONS",
+        "bbox": [
+            140,
+            46,
+            328,
+            63
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "page_number",
+        "text": "18",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "2.11.1 Limits of sequences",
+        "text_level": 2,
+        "bbox": [
+            111,
+            92,
+            331,
+            109
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "Intuitively, we say a sequence of complex numbers $z_{1}, z_{2}, \\ldots$ converges to a if for large n, $z_{n}$ is really close to a. To be a little more precise, if we put a small circle of radius $\\epsilon$ around a then eventually the sequence should stay inside the circle. Let's refer to this as the sequence being captured by the circle. This has to be true for any circle no matter how small, though it may take longer for the sequence to be ‘captured’ by a smaller circle.",
+        "bbox": [
+            109,
+            125,
+            825,
+            210
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "This is illustrated in the figure below. The sequence is strung along the curve shown heading towards $a$ . The bigger circle of radius $\\epsilon_2$ captures the sequence by the time $n = 47$ , the smaller circle doesn't capture it till $n = 59$ . Note that $z_{25}$ is inside the larger circle, but since later points are outside the circle we don't say the sequence is captured at $n = 25$",
+        "bbox": [
+            109,
+            215,
+            826,
+            285
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "image",
+        "img_path": "images/ddfbd7fed25ccd4e38035e9e2933d11ce8b32cd2dfe0405ff5519ec33d86728b.jpg",
+        "image_caption": [
+            "A sequence of points converging to a"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            326,
+            292,
+            611,
+            494
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "Definition. The sequence $z_{1}, z_{2}, z_{3}, \\ldots$ converges to the value a if for every $\\epsilon > 0$ there is a number $N_{\\epsilon}$ such that $|z_{n} - a| < \\epsilon$ for all $n > N_{\\epsilon}$ . We write this as",
+        "bbox": [
+            112,
+            525,
+            823,
+            559
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\lim _ {n \\to \\infty} z _ {n} = a.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            421,
+            571,
+            514,
+            594
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "Again, the definition just says that eventually the sequence is within $\\epsilon$ of a, no matter how small you choose $\\epsilon$ .",
+        "bbox": [
+            111,
+            602,
+            823,
+            636
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "Example 2.20. Show that the sequence $z_{n} = (1/n + i)^{2}$ has limit -1.",
+        "bbox": [
+            111,
+            642,
+            604,
+            659
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "Solution: This is clear because $1 / n \\to 0$ . For practice, let's phrase it in terms of epsilons: given $\\epsilon > 0$ we have to choose $N_{\\epsilon}$ such that",
+        "bbox": [
+            111,
+            666,
+            823,
+            699
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "equation",
+        "text": "$$\n| z _ {n} - (- 1) | <   \\epsilon \\mathrm{forall} n > N _ {\\epsilon}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            357,
+            710,
+            580,
+            729
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "One strategy is to look at $|z_{n}+1|$ and see what $N_{\\epsilon}$ should be. We have",
+        "bbox": [
+            112,
+            739,
+            627,
+            757
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| z _ {n} - (- 1) \\right| = \\left| \\left(\\frac {1}{n} + i\\right) ^ {2} + 1 \\right| = \\left| \\frac {1}{n ^ {2}} + \\frac {2 i}{n} \\right| <   \\frac {1}{n ^ {2}} + \\frac {2}{n}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            276,
+            767,
+            661,
+            808
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "So all we have to do is pick $N_{\\epsilon}$ large enough that",
+        "bbox": [
+            112,
+            816,
+            468,
+            833
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {1}{N _ {\\epsilon} ^ {2}} + \\frac {2}{N _ {\\epsilon}} <   \\epsilon\n$$",
+        "text_format": "latex",
+        "bbox": [
+            415,
+            842,
+            524,
+            878
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "Since this can clearly be done we have proved that $z_{n} \\to i$ .",
+        "bbox": [
+            112,
+            887,
+            532,
+            905
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "header",
+        "text": "ANALYTIC FUNCTIONS",
+        "bbox": [
+            138,
+            47,
+            328,
+            61
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "page_number",
+        "text": "19",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "This was clearly more work than we want to do for every limit. Fortunately, most of the time we can apply general rules to determine a limit without resorting to epsilons!",
+        "bbox": [
+            111,
+            92,
+            825,
+            127
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "Remarks.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            133,
+            192,
+            148
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "1. In 18.04 we will be able to spot the limit of most concrete examples of sequences. The formal definition is needed when dealing abstractly with sequences.",
+        "bbox": [
+            133,
+            167,
+            825,
+            202
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "2. To mathematicians $\\epsilon$ is one of the go-to symbols for a small number. The prominent and rather eccentric mathematician Paul Erdos used to refer to children as epsilons, as in ‘How are the epsilons doing?’",
+        "bbox": [
+            133,
+            212,
+            826,
+            263
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "3. The term ‘captured by the circle’ is not in common usage, but it does capture what is happening.",
+        "bbox": [
+            133,
+            275,
+            825,
+            309
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "2.11.2 $\\lim_{z\\to z_{0}}f(z)$",
+        "text_level": 2,
+        "bbox": [
+            111,
+            334,
+            250,
+            359
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "Sometimes we need limits of the form $\\lim_{z\\to z_{0}}f(z)=a$ . Again, the intuitive meaning is clear: as z gets close to $z_{0}$ we should see $f(z)$ get close to a. Here is the technical definition",
+        "bbox": [
+            111,
+            375,
+            825,
+            414
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "Definition. Suppose $f(z)$ is defined on a punctured disk $0 < |z - z_{0}| < r$ around $z_{0}$ . We say $\\lim_{z \\to z_{0}} f(z) = a$ if for every $\\epsilon > 0$ there is a $\\delta$ such that",
+        "bbox": [
+            111,
+            419,
+            823,
+            460
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "equation",
+        "text": "$$\n| f (z) - a | <   \\epsilon \\text { whenever } 0 <   | z - z _ {0} | <   \\delta\n$$",
+        "text_format": "latex",
+        "bbox": [
+            310,
+            474,
+            627,
+            491
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "This says exactly that as z gets closer (within $\\delta$ ) to $z_{0}$ we have $f(z)$ is close (within $\\epsilon$ ) to a. Since $\\epsilon$ can be made as small as we want, $f(z)$ must go to a.",
+        "bbox": [
+            111,
+            503,
+            825,
+            539
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "Remarks.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            545,
+            192,
+            561
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "1. Using the punctured disk (also called a deleted neighborhood) means that $f(z)$ does not have to be defined at $z_0$ and, if it is then $f(z_0)$ does not necessarily equal $a$ . If $f(z_0) = a$ then we say the $f$ is continuous at $z_0$ .",
+        "bbox": [
+            135,
+            579,
+            825,
+            632
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "2. Ask any mathematician to complete the phrase “For every $\\epsilon$ ” and the odds are that they will respond “there is a $\\delta\\ldots$ ”",
+        "bbox": [
+            133,
+            642,
+            825,
+            676
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "2.11.3 Connection between limits of sequences and limits of functions",
+        "text_level": 2,
+        "bbox": [
+            111,
+            702,
+            656,
+            719
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "Here's an equivalent way to define limits of functions: the limit $\\lim_{z\\to z_0}f(z) = a$ if, for every sequence of points $\\{z_n\\}$ with limit $z_0$ the sequence $\\{f(z_n)\\}$ has limit $a$ .",
+        "bbox": [
+            111,
+            734,
+            823,
+            777
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "header",
+        "text": "ANALYTIC FUNCTIONS",
+        "bbox": [
+            140,
+            47,
+            328,
+            61
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "page_number",
+        "text": "20",
+        "bbox": [
+            802,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "Spring 2018",
+        "bbox": [
+            104,
+            175,
+            202,
+            193
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "18.04 Complex Variables with Applications",
+        "bbox": [
+            107,
+            152,
+            483,
+            172
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms.",
+        "bbox": [
+            104,
+            244,
+            808,
+            263
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "header",
+        "text": "MIT OpenCourseWare\nhttps://ocw.mit.edu",
+        "bbox": [
+            104,
+            70,
+            277,
+            104
+        ],
+        "page_idx": 20
+    }
+]

@@ -1,0 +1,2109 @@
+[
+    {
+        "type": "text",
+        "text": "18.04 Practice problems exam 1, Spring 2018 Solutions",
+        "text_level": 1,
+        "bbox": [
+            192,
+            89,
+            745,
+            109
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 1. Complex arithmetic",
+        "bbox": [
+            112,
+            131,
+            351,
+            146
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(a) Find the real and imaginary part of $\\frac{z + 2}{z - 1}$ .",
+        "bbox": [
+            111,
+            146,
+            447,
+            176
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(b) Solve $z^{4} - i = 0$ .",
+        "bbox": [
+            112,
+            180,
+            263,
+            196
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(c) Find all possible values of $\\sqrt{\\sqrt{i}}$ .",
+        "bbox": [
+            112,
+            202,
+            380,
+            229
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(d) Express $\\cos(4x)$ in terms of $\\cos(x)$ and $\\sin(x)$ .",
+        "bbox": [
+            112,
+            234,
+            472,
+            250
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(e) When does equality hold in the triangle inequality $|z_1 + z_2| \\leq |z_1| + |z_2|$ ?",
+        "bbox": [
+            112,
+            257,
+            674,
+            273
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(f) Draw a picture illustrating the polar coordinates of $z$ and $1 / z$ .",
+        "bbox": [
+            112,
+            280,
+            591,
+            297
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Answers. (a) $\\frac{x+2+iy}{x-1+iy}\\cdot\\frac{x-1-iy}{x-1-iy}=\\frac{(x+2)(x-1)+y^{2}}{(x-1)^{2}+y^{2}}+i\\frac{-3y}{(x-1)^{2}+y^{2}}$",
+        "bbox": [
+            111,
+            301,
+            676,
+            338
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(b) $i = \\mathrm{e}^{i(\\pi /2 + 2n\\pi)}$ . So $z = i^{1/4} = \\mathrm{e}^{i(\\pi /8 + n\\pi /2)} = \\pm 1\\mathrm{e}^{i\\pi /8}, \\pm i\\mathrm{e}^{i\\pi /8}$ .",
+        "bbox": [
+            112,
+            340,
+            578,
+            359
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(c) Same answer as part (b).",
+        "bbox": [
+            112,
+            367,
+            318,
+            383
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(d) Euler:",
+        "bbox": [
+            112,
+            390,
+            189,
+            406
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{c} \\cos (4 x) + i \\sin (4 x) = \\mathrm{e} ^ {i 4 x} = (\\cos (x) + i \\sin (x)) ^ {4} \\\\ = \\cos^ {4} (x) - 6 \\cos^ {2} (x) \\sin^ {2} (x) + \\sin^ {4} (x) + i (4 \\cos^ {3} (x) \\sin (x) - 4 \\cos (x) \\sin^ {3} (x)). \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            114,
+            419,
+            818,
+            460
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Therefore, $\\cos(4x)=\\cos^{4}(x)-6\\cos^{2}(x)\\sin^{2}(x)+\\sin^{4}(x)$ .",
+        "bbox": [
+            111,
+            474,
+            537,
+            494
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(e) When $z_{1}$ and $z_{2}$ have the same argument, i.e. are on the same ray from the origin.",
+        "bbox": [
+            111,
+            500,
+            725,
+            517
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(f)",
+        "bbox": [
+            112,
+            523,
+            135,
+            539
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/66fd8ac264782c1cf93375a48299242357309c25a6fdcda449d14286fc22fbe3.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            316,
+            545,
+            604,
+            739
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 2. Functions",
+        "bbox": [
+            112,
+            784,
+            279,
+            799
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(a) Show that $\\sinh(z) = -i \\sin(iz)$ .",
+        "bbox": [
+            112,
+            801,
+            362,
+            816
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Solution: $-i\\sin (iz) = -i\\frac{\\mathrm{e}^{i\\cdot iz} - \\mathrm{e}^{-i\\cdot iz}}{2i} = -\\frac{\\mathrm{e}^{-z} - \\mathrm{e}^z}{2} = \\sinh (z).$ QED",
+        "bbox": [
+            111,
+            820,
+            612,
+            854
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(b) Give the real and imaginary part of $\\cos(z)$ in terms of x and y using regular and hyperbolic sin and cos.",
+        "bbox": [
+            109,
+            857,
+            825,
+            888
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "1",
+        "bbox": [
+            462,
+            926,
+            475,
+            939
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Solution: We calculate this using exponentials.",
+        "bbox": [
+            111,
+            93,
+            452,
+            109
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} \\cos (z) & = \\frac {\\mathrm{e} ^ {i z} + \\mathrm{e} ^ {- i z}}{2} = \\frac {\\mathrm{e} ^ {- y + i x} + \\mathrm{e} ^ {y - i x}}{2} \\\\ & = \\frac {\\mathrm{e} ^ {- y} \\mathrm{e} ^ {i x} + \\mathrm{e} ^ {y} \\mathrm{e} ^ {- i x}}{2} \\\\ & = \\frac {\\mathrm{e} ^ {- y} (\\cos (x) + i \\sin (x)) + \\mathrm{e} ^ {y} (\\cos (x) - i \\sin (x))}{2} \\\\ & = \\frac {\\mathrm{e} ^ {- y} + \\mathrm{e} ^ {y}}{2} \\cos (x) + i \\frac {\\mathrm{e} ^ {- y} - \\mathrm{e} ^ {y}}{2} \\sin (x) \\\\ & = \\cos (x) \\cosh (y) - i \\sin (x) \\sinh (y) \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            271,
+            117,
+            663,
+            268
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Alternatively using the cosine addition formula:",
+        "bbox": [
+            111,
+            286,
+            460,
+            303
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\cos (z) = \\cos (x + i y) = \\cos (x) \\cos (i y) - \\sin (x) \\sin (i y) = \\cos (x) \\cosh (y) - i \\sin (x) \\sinh (y).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            147,
+            314,
+            787,
+            330
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(c) Is it true that $|a^{b}| = |a|^{|b|}$ ?",
+        "bbox": [
+            112,
+            347,
+            334,
+            364
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Solution: No: here's a counterexample: $|\\mathrm{e}^i| = 1$ , but $|e|^{|i|} = \\mathrm{e}^1 = \\mathrm{e}$ .",
+        "bbox": [
+            112,
+            369,
+            601,
+            387
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Problem 3. Mappings",
+        "text_level": 2,
+        "bbox": [
+            112,
+            422,
+            279,
+            439
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(a) Show that the function $f(z) = \\frac{z - i}{z + i}$ maps the upper half plane to the unit disk.",
+        "bbox": [
+            112,
+            440,
+            689,
+            458
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(i) Show it maps the real axis to the unit circle.",
+        "bbox": [
+            112,
+            459,
+            452,
+            474
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(ii) Show it maps $i$ to 0.",
+        "bbox": [
+            112,
+            474,
+            284,
+            489
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(iii) Conclude that the upper half plane is mapped to the unit disk.",
+        "bbox": [
+            112,
+            492,
+            591,
+            508
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Solution: (i) If z is real then $z - i = \\overline{z + i}$ , so numerator and denominator have the same norm, i.e. the fraction has norm 1. QED",
+        "bbox": [
+            111,
+            513,
+            823,
+            547
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(ii) Clearly $f(i) = 0$ .",
+        "bbox": [
+            112,
+            554,
+            264,
+            571
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(iii) The boundary of the half plane is mapped to the boundary of the disk and a point in the interior of the half plane is mapped to the interior of the disk. This is enough to conclude that the image of the half plane is inside the disk.",
+        "bbox": [
+            111,
+            578,
+            825,
+            628
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Since it's easy to invert $u = f(z)$ : $z = i\\frac{1 + u}{1 - u}$ . It is easy to see that the map is in fact one-to-one and onto the disk.",
+        "bbox": [
+            111,
+            633,
+            823,
+            675
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(b) Show that the function $f(z) = \\frac{z + 2}{z - 1}$ maps the unit circle to the line x = -1/2.",
+        "bbox": [
+            112,
+            678,
+            705,
+            709
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Solution: We will learn good ways to manipulate expressions like this later in the course. Here we can do a direct calculation. Let $z = e^{i\\theta} = \\cos(\\theta) + i \\sin(\\theta)$ be a point on the unit circle. Then",
+        "bbox": [
+            111,
+            712,
+            823,
+            744
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} & f (z) = \\frac {\\cos (\\theta) + 2 + i \\sin (\\theta)}{\\cos (\\theta) - 1 + i \\sin (\\theta)} \\cdot \\frac {\\cos (\\theta) - 1 - i \\sin (\\theta)}{\\cos (\\theta) - 1 - i \\sin (\\theta)} \\\\ & \\qquad = \\frac {(\\cos (\\theta) + 2) (\\cos (\\theta) - 1) + \\sin^ {2} (\\theta) + i ()}{(\\cos (\\theta) - 1) ^ {2} + \\sin^ {2} (\\theta)} \\\\ & \\qquad = \\frac {- 1 + \\cos (\\theta) + i (\\cdots)}{2 - 2 \\cos (\\theta)} \\\\ & \\qquad = - \\frac {1}{2} + i \\frac {(\\cdots)}{2 - 2 \\cos (\\theta)} \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            282,
+            753,
+            653,
+            901
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "18.04 Practice problems exam 1, Spring 2018 Solutions",
+        "bbox": [
+            114,
+            47,
+            517,
+            64
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "2",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Here we left the imaginary part uncomputed because the question is to show that the real part is -1/2. Which we did!",
+        "bbox": [
+            111,
+            92,
+            825,
+            126
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Problem 4. Analytic functions",
+        "text_level": 2,
+        "bbox": [
+            112,
+            162,
+            341,
+            179
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(a) Show that $f(z) = \\mathrm{e}^z$ is analytic using the Cauchy Riemann equations.",
+        "bbox": [
+            111,
+            180,
+            640,
+            196
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Solution: $\\mathrm{e}^{z} = \\mathrm{e}^{x} \\cos(y) + i \\mathrm{e}^{x} \\sin(y)$ . Call the real and imaginary parts u and v respectively. Putting the partials in a matrix we have",
+        "bbox": [
+            111,
+            203,
+            823,
+            237
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left( \\begin{array}{c c} u _ {x} & u _ {y} \\\\ v _ {x} & v _ {y} \\end{array} \\right) = \\left( \\begin{array}{c c} \\mathrm{e} ^ {x} \\cos (y) & - \\mathrm{e} ^ {x} \\sin (y) \\\\ \\mathrm{e} ^ {x} \\sin (y) & \\mathrm{e} ^ {x} \\cos (y) \\end{array} \\right).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            323,
+            250,
+            612,
+            287
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "We see that $u_{x} = v_{y}$ and $u_{y} = -v_{x}$ . Thus we have verified the Cauchy Riemann equations. So, $f(z)$ is analytic.",
+        "bbox": [
+            111,
+            297,
+            823,
+            330
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(b) Show that $f(z) = \\overline{z}$ is not analytic.",
+        "bbox": [
+            112,
+            338,
+            393,
+            354
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Solution: $f(z) = x - iy = u + iv$ , where u = x and v = -y. Taking partials",
+        "bbox": [
+            111,
+            361,
+            656,
+            378
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left( \\begin{array}{c c} u _ {x} & u _ {y} \\\\ v _ {x} & v _ {y} \\end{array} \\right) = \\left( \\begin{array}{c c} 1 & 0 \\\\ 0 & - 1 \\end{array} \\right).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            377,
+            388,
+            560,
+            426
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "We see that $u_{x} \\neq v_{y}$ . So the Cauchy Riemann equations are not satisfied and so, $f(z)$ is not analytic.",
+        "bbox": [
+            112,
+            438,
+            818,
+            455
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(c) Give a region in the $z$ -plane for which $w = z^3$ is a one-to-one map onto the entire $w$ -plane.",
+        "bbox": [
+            112,
+            460,
+            794,
+            479
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Solution: Since $z^{3}$ triples arguments, we divide the plane into thirds and pick one third. We’ve chosen the shaded region in the figure below.",
+        "bbox": [
+            111,
+            484,
+            825,
+            518
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/ce1070c0c3dc11ca9e81cd0f68e5751cd2e5f038339eaad610632bd424d5f10b.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            297,
+            529,
+            633,
+            760
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "The region includes the positive x-axis but not the dashed line.",
+        "bbox": [
+            223,
+            768,
+            704,
+            785
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(d) Choose a branch of $z^{1/3}$ and a region of the z-plane where this branch is analytic. Do this so that the image under $z^{1/3}$ is contained in your region from part (c).",
+        "bbox": [
+            111,
+            791,
+            823,
+            825
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Solution: We choose the branch of arg with $0 < \\arg(z) < 2\\pi$ . So, the plane has a branch cut along the nonnegative real axis. Under $w = z^{1/3}$ the image points all have $0 < \\arg(w) < 2\\pi/3$ , as required by the problem.",
+        "bbox": [
+            111,
+            832,
+            826,
+            883
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "18.04 Practice problems exam 1, Spring 2018 Solutions",
+        "bbox": [
+            114,
+            47,
+            517,
+            64
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "3",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/b04d7f22dc177cb81d3bf8747ad1da0e36ebbc65901b5a885f32854a5e9eb873.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            364,
+            95,
+            558,
+            218
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Problem 5. Line integrals",
+        "text_level": 2,
+        "bbox": [
+            112,
+            258,
+            308,
+            275
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(a) Compute $\\int_{C} x dz$ , where $C$ is the unit square.",
+        "bbox": [
+            112,
+            277,
+            470,
+            309
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Solution: First note that as a function $x$ means $\\operatorname{Re}(z)$ . We do the integral for each of the four sides separately.",
+        "bbox": [
+            111,
+            311,
+            825,
+            347
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/e39217af65d6ea45c0725bdbc77b2c44079200188bc7bc42b2832166f473a8f7.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            379,
+            357,
+            550,
+            468
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "$\\gamma_{1}\\colon \\gamma_{1}(t) = t$ , with $0\\leq t\\leq 1$ . So, $\\int_{\\gamma_1}xdz = \\int_0^1 tdt = 1 / 2.$",
+        "bbox": [
+            111,
+            479,
+            545,
+            518
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "$\\gamma_{2}\\colon \\gamma_{2}(t) = 1 + it,$ with $0\\leq t\\leq 1$ . So, $\\int_{\\gamma_2}xdz = \\int_0^1 1idt = i.$",
+        "bbox": [
+            111,
+            523,
+            571,
+            564
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "$\\gamma_{3}\\colon \\gamma_{3}(t) = 1 - t + i$ , with $0 \\leq t \\leq 1$ . So, $\\int_{\\gamma_3} x dz = \\int_0^1 (1 - t)(-dt) = -1/2$ .",
+        "bbox": [
+            111,
+            569,
+            674,
+            609
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "$\\gamma_4\\colon \\gamma_3(t) = (1 - t)i$ , with $0\\leq t\\leq 1$ . So, $\\int_{\\gamma_4}xdz = \\int_0^1 0(-dt) = 0$ .",
+        "bbox": [
+            112,
+            614,
+            601,
+            652
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Adding the together: the integral over the square is i.",
+        "bbox": [
+            111,
+            656,
+            504,
+            672
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(b) Compute $\\int_{C} \\frac{1}{|z|} dz$ , where $C$ is the unit circle.",
+        "bbox": [
+            111,
+            676,
+            477,
+            713
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Solution: Parametrize the circle, as usual, by $\\gamma(\\theta) = e^{i\\theta}$ . Since $|\\gamma(\\theta)| = 1$ the integral is",
+        "bbox": [
+            111,
+            715,
+            743,
+            734
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C} \\frac {1}{| z |} d z = \\int_ {0} ^ {2 \\pi} i \\mathrm{e} ^ {i \\theta} d \\theta = 0.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            357,
+            739,
+            580,
+            779
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(c) Compute $\\int_{C}z\\cos (z^{2})dz$ , where $C$ is the unit circle.",
+        "bbox": [
+            112,
+            790,
+            514,
+            825
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Solution: Since $z\\cos (z^2)$ is entire, it is analytic on and inside the closed curve $C$ . Therefore by Cauchy's theorem, the integral is 0.",
+        "bbox": [
+            109,
+            830,
+            823,
+            864
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(d) Draw the region $\\mathbf{C} - \\{x + i\\sin (x)$ for $x\\geq 0\\}$ . Is this region simply connected? Could you define a branch of log on this region?",
+        "bbox": [
+            109,
+            869,
+            825,
+            904
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "18.04 Practice problems exam 1, Spring 2018 Solutions",
+        "bbox": [
+            114,
+            47,
+            517,
+            64
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "page_number",
+        "text": "4",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Solution: Yes, the region is simply connected. Yes, you can define a branch of log on this region: To define a branch of log you have to have a region where the argument is well defined and continuous. You can do this as long as the cut blocks any path that circles the origin. The figure below illustrates values of $\\arg(z)$ at a few points in the region.",
+        "bbox": [
+            111,
+            92,
+            826,
+            161
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/4b8833db134be58ce46b2ec8fa2ae0b31b60f8e7c2c53dec5d7e4e2ff4e21492.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            274,
+            171,
+            647,
+            296
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(e) Compute $\\int_{C} \\frac{z^{2}}{z^{4}-1}$ over the circle of radius 3 with center 0.",
+        "bbox": [
+            111,
+            309,
+            553,
+            334
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Solution: The fourth roots of 1 are $\\pm1$ , $\\pm i$ . Thus,",
+        "bbox": [
+            111,
+            337,
+            467,
+            353
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {z ^ {2}}{z ^ {4} - 1} = \\frac {z ^ {2}}{(z - 1) (z + 1) (z - i) (z + i)}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            300,
+            364,
+            635,
+            401
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Since the curve contains all four roots we need to write it as four loops each containing just one of the roots. Then we use Cauchy's formula to compute the integral over each loop.",
+        "bbox": [
+            111,
+            410,
+            825,
+            444
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Loop around 1: Let $g(z) = \\frac{z^2}{(z + 1)(z - i)(z + i)}$ . The integral of $f$ over this loop equals $2\\pi ig(1) = \\pi i / 2$ .",
+        "bbox": [
+            111,
+            449,
+            823,
+            497
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Loop around -1: The integral of $f$ over this loop is $-\\pi i / 2$ .",
+        "bbox": [
+            111,
+            503,
+            535,
+            520
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Loop around i: The integral of $f$ over this loop is $\\pi / 2$ .",
+        "bbox": [
+            111,
+            526,
+            508,
+            544
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Loop around -i: The integral of f over this loop is $-\\pi/2$ .",
+        "bbox": [
+            111,
+            549,
+            527,
+            566
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Summing all 4 contributions we get 0.",
+        "bbox": [
+            112,
+            571,
+            390,
+            589
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(f) Does $\\int_{C} \\frac{\\mathrm{e}^{z}}{z^2} dz = 0$ ? Here $C$ is a simple closed curve.",
+        "bbox": [
+            111,
+            594,
+            532,
+            628
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Solution: Not always. We know $f(z) = \\mathrm{e}^z$ is entire. So, if $C$ goes around 0 then, by Cauchy's formula for derivatives",
+        "bbox": [
+            111,
+            631,
+            823,
+            664
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int {\\frac {f (z)}{z ^ {2}}} d z = 2 \\pi i f ^ {\\prime} (0) = 2 \\pi i.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            354,
+            660,
+            581,
+            694
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "If C does not go around 0 then the integral is 0.",
+        "bbox": [
+            111,
+            700,
+            457,
+            717
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(g) Compute $\\int_{-\\infty}^{\\infty}\\frac{1}{x^4 + 16} dx.$",
+        "bbox": [
+            112,
+            720,
+            339,
+            757
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Solution: Let $f(z) = 1 / (z^4 + 16)$ and let $I$ be the integral we want to compute. The trick is to integrate $f$ over the closed contour $C_1 + C_R$ shown, and then show that the contribution of $C_R$ to this integral vanishes as $R$ goes to $\\infty$ .",
+        "bbox": [
+            111,
+            761,
+            823,
+            814
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "18.04 Practice problems exam 1, Spring 2018 Solutions",
+        "bbox": [
+            114,
+            47,
+            517,
+            64
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "page_number",
+        "text": "5",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/ca13f5592ea2febe2a358a3e227b18c313c19be2b39961d60f003919b2c5d6a3.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            261,
+            95,
+            666,
+            244
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "The 4 singularities of $f(z)$ are $2\\mathrm{e}^{i(\\pi /4 + n\\pi /2)} = \\pm \\sqrt{2}\\pm i\\sqrt{2}$ . The ones inside the contour are $2\\mathrm{e}^{i\\pi /4} = \\sqrt{2} +i\\sqrt{2}, 2\\mathrm{e}^{3i\\pi /4} = -\\sqrt{2} +i\\sqrt{2}$ . As usual we break $C_1 + C_R$ into two loops, one surrounding each singularity and use Cauchy's formula to compute the integral over each loop separately. Factoring, we have",
+        "bbox": [
+            112,
+            258,
+            825,
+            330
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {1}{z ^ {4} + 1 6} = \\frac {1}{(z - (\\sqrt {2} + i \\sqrt {2})) (z - (\\sqrt {2} - i \\sqrt {2})) (z - (- \\sqrt {2} + i \\sqrt {2})) (z - (- \\sqrt {2} - i \\sqrt {2}))}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            120,
+            338,
+            810,
+            378
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Loop around $\\sqrt{2} + i\\sqrt{2}$ : Let $f_{1}(z) = \\frac{1}{(z - (\\sqrt{2} - i\\sqrt{2})) (z - (-\\sqrt{2} + i\\sqrt{2})) (z - (-\\sqrt{2} - i\\sqrt{2}))}$ . By Cauchy's integral",
+        "bbox": [
+            112,
+            388,
+            823,
+            417
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "formula the integral is $2\\pi if_{1}(\\sqrt{2} + i\\sqrt{2}) = \\frac{\\sqrt{2}\\pi(1 - i)}{32}$ .",
+        "bbox": [
+            111,
+            419,
+            524,
+            452
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Loop around $-1 + i$ : the integral is $\\frac{\\sqrt{2}\\pi(1 + i)}{32}$ .",
+        "bbox": [
+            111,
+            457,
+            462,
+            494
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Summing, the integral around $C_1 + C_R$ is $\\sqrt{2}\\pi / 16$ .",
+        "bbox": [
+            111,
+            500,
+            486,
+            518
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Now we'll look at $C_1$ and $C_r$ separately:",
+        "bbox": [
+            112,
+            525,
+            405,
+            542
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Parametrize $C_1$ by $\\gamma(x) = x$ , with $-R \\leq x \\leq R$ . So",
+        "bbox": [
+            111,
+            547,
+            485,
+            565
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C _ {1}} f (z) d z = \\int_ {- R} ^ {R} \\frac {1}{x ^ {4} + 1 6} d x.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            351,
+            575,
+            584,
+            614
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "This goes to the $I$ as $R \\to \\infty$ .",
+        "bbox": [
+            112,
+            625,
+            330,
+            641
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "We parametrize $C_R$ by $\\gamma(\\theta) = Re^{i\\theta}$ , with $0 \\leq \\theta \\leq \\pi$ . So",
+        "bbox": [
+            112,
+            646,
+            517,
+            664
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C _ {R}} f (z) d z = \\int_ {0} ^ {\\pi} \\frac {1}{R ^ {4} \\mathrm{e} ^ {4 i \\theta} + 1 6} i R \\mathrm{e} ^ {i \\theta} d \\theta /\n$$",
+        "text_format": "latex",
+        "bbox": [
+            313,
+            674,
+            624,
+            713
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "By the triangle inequality, if R > 1",
+        "bbox": [
+            112,
+            722,
+            367,
+            739
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| \\int_ {C _ {R}} f (z) d z \\right| \\leq \\int_ {0} ^ {\\pi} \\frac {R}{R ^ {4} - 1 6} d \\theta = \\frac {\\pi R}{R ^ {4} - 1 6}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            303,
+            750,
+            632,
+            790
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Clearly this goes to 0 as R goes to infinity.",
+        "bbox": [
+            111,
+            799,
+            421,
+            815
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Thus, the integral over the contour $C_1 + C_R$ goes to $I$ as $R$ gets large. But this integral always has the same value $\\sqrt{2}\\pi / 16$ . We have shown that $I = \\sqrt{2}\\pi / 16$ .",
+        "bbox": [
+            111,
+            821,
+            823,
+            859
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "As a sanity check, we note that our answer is real and positive as it needs to be.",
+        "bbox": [
+            112,
+            864,
+            683,
+            882
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "18.04 Practice problems exam 1, Spring 2018 Solutions",
+        "bbox": [
+            114,
+            47,
+            517,
+            64
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "page_number",
+        "text": "6",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Problem 6.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            92,
+            202,
+            108
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Suppose $f(z)$ is entire and $|f(z)| > 1$ for all $z$ . Show that $f$ is a constant.",
+        "bbox": [
+            111,
+            109,
+            647,
+            126
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Answer. Since $|f(z)| > 1$ we know $f$ is never 0. Therefore $1 / f(z)$ is entire and $|1 / f(z)| < 1$ . Being entire and bounded it is constant by Liouville's theorem.",
+        "bbox": [
+            111,
+            132,
+            823,
+            167
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Problem 7.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            203,
+            202,
+            219
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Suppose $f(z)$ is analytic and $|f|$ is constant on the disk $|z - z_{0}| \\leq r$ . Show that f is constant on the disk.",
+        "bbox": [
+            111,
+            220,
+            825,
+            253
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Answer. This follows from the maximum modulus principle. Since $|f|$ is constant on the disk, its maximum modulus does not occur only on the boundary. Therefore it must be constant.",
+        "bbox": [
+            111,
+            260,
+            825,
+            295
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Extra problems from pset 4",
+        "text_level": 2,
+        "bbox": [
+            112,
+            330,
+            328,
+            348
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Problem 8. (a) Let $f(z) = \\mathrm{e}^{\\cos(z)} z^{2}$ . Let A be the disk $|z - 5| \\leq 2$ . Show that $f(z)$ attains both its maximum and minimum modulus in A on the circle $|z - 5| = 2$ .",
+        "bbox": [
+            111,
+            354,
+            825,
+            388
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Hint: Consider $1/f(z)$ .",
+        "bbox": [
+            112,
+            393,
+            287,
+            411
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Solution: Since $f(z)$ is analytic on and inside the disk, the maximum modulus principle tells us it attains its maximum modulus on the boundary.",
+        "bbox": [
+            109,
+            417,
+            825,
+            452
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Since $e^{w}$ is never 0 and $z^{2}$ is not zero anywhere in A we know that $1/f(z)$ is analytic on and inside the disk. Therefore it attains its maximum modulus on the boundary. But the point where $1/|f(z)|$ is maximized is the point where $|f(z)|$ is minimized.",
+        "bbox": [
+            111,
+            455,
+            823,
+            508
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(b) Suppose $f(z)$ is entire. Show that if $f^{(4)}(z)$ is bounded in the whole plane then $f(z)$ is a polynomial of degree at most 4.",
+        "bbox": [
+            111,
+            513,
+            823,
+            549
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Solution: By the maximum modulus principle $f^{(4)}(z)$ is a constant. Integrating a constant 4 times leads to a polynomial of degree a most 4.",
+        "bbox": [
+            109,
+            554,
+            825,
+            589
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(c) The function $f(z) = 1 / z^2$ goes to 0 as $z \\to \\infty$ , but it is not constant. Does this contradict Liouville's theorem?",
+        "bbox": [
+            111,
+            595,
+            825,
+            628
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Solution: No, Liouville's theorem requires the function be entire. $f(z)$ has a singularity at the origin, so it is not entire.",
+        "bbox": [
+            111,
+            633,
+            825,
+            669
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Problem 9.",
+        "text_level": 2,
+        "bbox": [
+            111,
+            705,
+            200,
+            722
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Show $\\int_0^\\infty \\mathrm{e}^{\\cos \\theta}\\cos (\\sin (\\theta))  d\\theta = \\pi$ . Hint, consider $\\mathrm{e}^z / z$ over the unit circle.",
+        "bbox": [
+            111,
+            724,
+            658,
+            753
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Solution: (Follow the hint.) Parametrize the unit circle as $\\gamma(\\theta)=\\mathrm{e}^{i\\theta}$ , with $0\\leq\\theta\\leq2\\pi$ . So,",
+        "bbox": [
+            111,
+            758,
+            766,
+            776
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} & {\\int_ {\\gamma} \\frac {\\mathrm{e} ^ {z}}{z} d z = \\int_ {0} ^ {2 \\pi} \\frac {\\mathrm{e} ^ {c o s \\theta + i \\sin \\theta}}{\\mathrm{e} ^ {i \\theta}} i \\mathrm{e} ^ {i \\theta} d \\theta = i \\int_ {0} ^ {2 \\pi} \\mathrm{e} ^ {c o s \\theta + i \\sin} d \\theta} \\\\ & {\\qquad = i \\int_ {0} ^ {2 \\pi} \\mathrm{e} ^ {\\cos \\theta} (\\cos (\\sin \\theta) + i \\sin (\\sin \\theta)) d \\theta = \\int_ {0} ^ {2 \\pi} \\mathrm{e} ^ {\\cos \\theta} (i \\cos (\\sin \\theta) - \\sin (\\sin \\theta)) d \\theta .} \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            132,
+            787,
+            803,
+            869
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "This is close to what we want. Let's use Cauchy's integral formula to evaluate it and then extract the",
+        "bbox": [
+            111,
+            878,
+            825,
+            895
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "18.04 Practice problems exam 1, Spring 2018 Solutions",
+        "bbox": [
+            114,
+            47,
+            517,
+            64
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "page_number",
+        "text": "7",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "value we need. By Cauchy the integral is $2\\pi ie^{0} = 2\\pi i$ . So,",
+        "bbox": [
+            111,
+            92,
+            537,
+            109
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {0} ^ {2 \\pi} \\mathrm{e} ^ {\\cos \\theta} (i \\cos (\\sin \\theta) - \\sin (\\sin \\theta)) d \\theta = 2 \\pi i.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            303,
+            119,
+            633,
+            159
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Taking the imaginary part we have",
+        "bbox": [
+            112,
+            167,
+            367,
+            186
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {0} ^ {2 \\pi} \\mathrm{e} ^ {\\cos \\theta} \\cos (\\sin \\theta) d \\theta = 2 \\pi .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            357,
+            196,
+            580,
+            234
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "This integral is $2\\pi$ , while our integral is supposed to be $\\pi$ . But, by symmetry ours is half the above. (It might be easier to see this if you use the limits $[- \\pi, \\pi]$ instead of $[0, 2\\pi]$ .)",
+        "bbox": [
+            111,
+            244,
+            823,
+            279
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "So, we have shown that the integral is $\\pi$ .",
+        "bbox": [
+            112,
+            284,
+            406,
+            301
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Problem 10.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            338,
+            210,
+            354
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "(a) Suppose $f(z)$ is analytic on a simply connected region $A$ and $\\gamma$ is a simple closed curve in $A$ . Fix $z_0$ in $A$ , but not on $\\gamma$ . Use the Cauchy integral formulas to show that",
+        "bbox": [
+            111,
+            354,
+            823,
+            390
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\gamma} \\frac {f ^ {\\prime} (z)}{z - z _ {0}} d z = \\int_ {\\gamma} \\frac {f (z)}{(z - z _ {0}) ^ {2}} d z.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            348,
+            398,
+            588,
+            439
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Since $A$ is simply connected we know $f$ and $f'$ are analytic on and inside $\\gamma$ . Therefore we can use Cauchy's formulas.",
+        "bbox": [
+            111,
+            463,
+            823,
+            497
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\gamma} \\frac {f ^ {\\prime} (z)}{z - z _ {0}} d z = 2 \\pi i f ^ {\\prime} (z _ {0})\n$$",
+        "text_format": "latex",
+        "bbox": [
+            209,
+            507,
+            403,
+            544
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "(by Cauchy's integral formula.)",
+        "bbox": [
+            521,
+            516,
+            751,
+            535
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\gamma} \\frac {f (z)}{(z - z _ {0}) ^ {2}} d z. = 2 \\pi i f ^ {\\prime} (z _ {0})\n$$",
+        "text_format": "latex",
+        "bbox": [
+            186,
+            547,
+            403,
+            584
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "(by Cauchy's formula for derivatives.)",
+        "bbox": [
+            473,
+            555,
+            751,
+            573
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "These are the same, so we are done.",
+        "bbox": [
+            112,
+            594,
+            375,
+            609
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "(b) Challenge: Redo part (a), but drop the assumption that A is simply connected.",
+        "bbox": [
+            111,
+            617,
+            704,
+            633
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Let $g(z) = \\frac{f(z)}{z - z_0}$ . $g$ is analytic on a neighborhood of $\\gamma$ . Note: $g'(z) = \\frac{f'(z)}{z - z_0} - \\frac{f(z)}{(z - z_0)^2}$ . So,",
+        "bbox": [
+            112,
+            637,
+            782,
+            674
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\gamma} \\frac {f ^ {\\prime} (z)}{z - z _ {0}} d z - \\int_ {\\gamma} \\frac {f (z)}{(z - z _ {0}) ^ {2}} d z = \\int_ {\\gamma} g ^ {\\prime} (z) d z = 0.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            284,
+            684,
+            653,
+            723
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "It equals 0 because the integral of a derivative around a closed curve is 0. So, the two integrals on the left side are equal.",
+        "bbox": [
+            111,
+            732,
+            825,
+            767
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Problem 11.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            803,
+            210,
+            818
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "(a) Compute $\\int_{C} \\frac{\\cos(z)}{z} dz$ , where $C$ is the unit circle.",
+        "bbox": [
+            112,
+            814,
+            500,
+            849
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Solution: $2\\pi i \\cos(0) = 2\\pi i$ .",
+        "bbox": [
+            111,
+            853,
+            315,
+            869
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "(b) Compute $\\int_{C}\\frac{\\sin(z)}{z}dz$ , where C is the unit circle.",
+        "bbox": [
+            111,
+            873,
+            500,
+            909
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "18.04 Practice problems exam 1, Spring 2018 Solutions",
+        "bbox": [
+            114,
+            47,
+            517,
+            64
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "page_number",
+        "text": "8",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Solution: $2\\pi i \\sin(0) = 0$ .",
+        "bbox": [
+            111,
+            92,
+            295,
+            109
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "(c) Compute $\\int_{C} \\frac{z^2}{z - 1} dz$ , where $C$ is the circle $|z| = 2$ .",
+        "bbox": [
+            111,
+            112,
+            516,
+            148
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Solution: $2\\pi iz^{2}|_{z = 1} = 2\\pi i$",
+        "bbox": [
+            112,
+            152,
+            312,
+            171
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "(d) Compute $\\int_{C} \\frac{\\mathrm{e}^{z}}{z^2} dz$ , where $C$ is the circle $|z| = 1$ .",
+        "bbox": [
+            112,
+            175,
+            496,
+            210
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Solution: $2\\pi i \\frac{de^z}{dz} \\Big|_{z=0} = 2\\pi i$ .",
+        "bbox": [
+            111,
+            214,
+            323,
+            241
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "(e) Compute $\\int_{C} \\frac{z^2 - 1}{z^2 + 1} dz$ , where $C$ is the circle $|z| = 2$ .",
+        "bbox": [
+            111,
+            244,
+            522,
+            280
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Solution: Singularities are at $\\pm i$ .",
+        "bbox": [
+            111,
+            282,
+            349,
+            299
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{Integral} = 2 \\pi i \\frac {- 2}{2 i} + 2 \\pi i \\frac {- 2}{- 2 i} = 0.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            341,
+            310,
+            594,
+            344
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "(f) Compute $\\int_{C} \\frac{1}{z^2 + z + 1} dz$ where $C$ is the circle $|z| = 2$ .",
+        "bbox": [
+            111,
+            359,
+            550,
+            395
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Solution: There are two roots. Splitting the contour as we've done several times leads to a total integral of 0.",
+        "bbox": [
+            109,
+            398,
+            825,
+            433
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Problem 12.",
+        "text_level": 2,
+        "bbox": [
+            111,
+            468,
+            210,
+            484
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Suppose $f(z)$ is entire and $\\lim_{z\\to \\infty}\\frac{f(z)}{z} = 0$ . Show that $f(z)$ is constant.",
+        "bbox": [
+            111,
+            479,
+            617,
+            513
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "You may use Morera's theorem: if $g(z)$ is analytic on $A - \\{z_0\\}$ and continuous on $A$ , then $f$ is analytic on $A$ .",
+        "bbox": [
+            111,
+            515,
+            825,
+            549
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Solution: Let $g(z) = \\frac{f(z) - f(0)}{z}$ . Since $g(z)$ is analytic on $\\mathbf{C} - \\{0\\}$ and continuous on $\\mathbf{C}$ it is analytic on all of $\\mathbf{C}$ , by Morera's theorem",
+        "bbox": [
+            109,
+            553,
+            825,
+            599
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "We claim $g(z) \\equiv 0$ .",
+        "bbox": [
+            112,
+            604,
+            256,
+            621
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Suppose not, then we can pick a point $z_{0}$ with $g(z_{0}) \\neq 0$ . Since $g(z)$ goes to 0 as $|z|$ gets large we can pick R large enough that $|g(z)| < |g(z_{0})|$ for all $|z| = R$ . But this violates the maximum modulus theorem, which says that the maximum modulus of $g(z)$ on the disk $|z| \\leq R$ occurs on the circle $|z| = R$ . This disaster means our assumption that $g(z) \\neq 0$ was wrong. We conclude $g(z) \\equiv 0$ as claimed.",
+        "bbox": [
+            109,
+            627,
+            826,
+            713
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "This means that $f(z) = f(z_{0})$ for all z, i.e. $f(z)$ is constant.",
+        "bbox": [
+            111,
+            719,
+            547,
+            737
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "header",
+        "text": "18.04 Practice problems exam 1, Spring 2018 Solutions",
+        "bbox": [
+            114,
+            47,
+            517,
+            64
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "page_number",
+        "text": "9",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Spring 2018",
+        "bbox": [
+            104,
+            175,
+            202,
+            193
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "18.04 Complex Variables with Applications",
+        "bbox": [
+            107,
+            152,
+            483,
+            172
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms.",
+        "bbox": [
+            104,
+            244,
+            808,
+            263
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "MIT OpenCourseWare\nhttps://ocw.mit.edu",
+        "bbox": [
+            104,
+            70,
+            277,
+            104
+        ],
+        "page_idx": 9
+    }
+]

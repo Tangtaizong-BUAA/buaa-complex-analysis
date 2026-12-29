@@ -1,0 +1,540 @@
+[
+    {
+        "type": "text",
+        "text": "18.04 Practice problems for final exam, Spring 2018 Solutions",
+        "text_level": 1,
+        "bbox": [
+            158,
+            89,
+            779,
+            111
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "On the final exam you will be given a copy of the Laplace table posted with these problems.",
+        "bbox": [
+            112,
+            125,
+            769,
+            143
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 1.",
+        "text_level": 2,
+        "bbox": [
+            111,
+            160,
+            202,
+            176
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Which of the following are meromorphic in the whole plane.",
+        "bbox": [
+            111,
+            178,
+            557,
+            195
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(a) $z^5$",
+        "bbox": [
+            112,
+            199,
+            161,
+            217
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(b) $z^{5/2}$",
+        "bbox": [
+            112,
+            222,
+            174,
+            239
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(c) $\\mathrm{e}^{1 / z}$",
+        "bbox": [
+            112,
+            244,
+            173,
+            263
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(d) $1/\\sin(z)$ .",
+        "bbox": [
+            112,
+            268,
+            210,
+            287
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "answers: Meromorphic means analytic except for poles of finite order.",
+        "bbox": [
+            111,
+            292,
+            622,
+            311
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(a) Yes, this is entire.",
+        "bbox": [
+            112,
+            316,
+            272,
+            333
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(b) No, this requires a branch cut in the plane to define a region where it's analytic.",
+        "bbox": [
+            111,
+            339,
+            710,
+            357
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(c) No, the singularity at z = 0 is an essential singularity, not a finite pole.",
+        "bbox": [
+            111,
+            362,
+            647,
+            380
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(d) Yes, $\\sin(z)$ has simple zeros at $n\\pi$ for all integers n. So $1/\\sin(z)$ has simple poles at these points.",
+        "bbox": [
+            112,
+            383,
+            818,
+            402
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 2.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            436,
+            202,
+            453
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(a) Let $f(z) = \\frac{(z - 2)^2 z^3}{(z + 5)^3 (z + 1)^3 (z - 1)^4}$ . Compute $\\int_{|z| = 3}\\frac{f'(z)}{f(z)} dz$",
+        "bbox": [
+            111,
+            448,
+            591,
+            488
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(b) Find the number of roots of $g(z) = 6z^{4} + z^{3} - 2z^{2} + z - 1 = 0$ in the unit disk.",
+        "bbox": [
+            111,
+            492,
+            707,
+            510
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(c) Suppose $f(z)$ is analytic on and inside the unit circle. Suppose also that $|f(z)| < 1$ for $|z| = 1$ . Show that $f(z)$ has exactly one fixed point $f(z_{0}) = z_{0}$ inside the unit circle.",
+        "bbox": [
+            111,
+            516,
+            821,
+            551
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(d) True or false: Suppose $f(z)$ is analytic on and inside a simple closed curve $\\gamma$ . If f has n zeros inside $\\gamma$ then $f'(z)$ has n - 1 zeros inside $\\gamma$ .",
+        "bbox": [
+            111,
+            556,
+            825,
+            590
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "answers: (a) By the argument principle the $\\int_{\\gamma}\\frac{f'}{f}dz=2\\pi i(Z_{f,\\gamma}-P_{f,\\gamma})$ . In this case, the zeros of f inside $\\gamma$ are 2, 0 of order 2 and 3 respectively. The poles inside $\\gamma$ are -1 and 1 of order 3 and 4 respectively. So, the integral equals",
+        "bbox": [
+            109,
+            594,
+            826,
+            664
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n2 \\pi i (2 + 3 - 3 - 4) = - 4 \\pi i.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            364,
+            671,
+            571,
+            688
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(b) On the unit circle $|z^3 - 2z^2 + z - 1| < 5$ and $|6z^4| = 6$ . Therefore by Rouche's theorem the number of zeros of $g(z)$ inside the unit circle is equal to the number of zeros of $6z^4$ , i.e. 4.",
+        "bbox": [
+            111,
+            703,
+            825,
+            739
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(c) Let $g(z) = f(z) - z$ . We want to show $g$ has exactly one root inside the unit circle. We know $|f(z)| < |-z| = 1$ on the unit circle. So by Rouche's theorem $g(z)$ and $-z$ have the same number of zeros in the unit disk. That is, they both have exactly one such zero. QED.",
+        "bbox": [
+            111,
+            744,
+            825,
+            796
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(d) False. Consider $f(z) = e^{z} - 1$ . This has 3 zeros inside the circle $|z| = 3\\pi (0, \\pm2\\pi)$ . But $f'(z) = e^{z}$ has no zeros.",
+        "bbox": [
+            111,
+            801,
+            825,
+            835
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 3.",
+        "bbox": [
+            112,
+            869,
+            202,
+            886
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\text { Let } A = \\{z | 0 \\leq \\operatorname{Re} (z) \\leq \\pi / 2, \\operatorname{Im} (z) \\geq 0.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            111,
+            887,
+            413,
+            904
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "1",
+        "bbox": [
+            462,
+            926,
+            473,
+            939
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Let $B =$ the first quadrant/",
+        "text_level": 2,
+        "bbox": [
+            112,
+            92,
+            310,
+            109
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Show that $f(z) = \\sin (z)$ maps $A$ conformally onto $B$",
+        "bbox": [
+            111,
+            116,
+            495,
+            132
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "answers: (a) You should supply a picture of the regions A and B and develop a picture tracking the argument we give. We see where f maps the boundary of A. The boundary of A has 3 pieces:",
+        "bbox": [
+            111,
+            138,
+            825,
+            172
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Piece 1: z = iy, with $y \\geq 0$ . On this piece",
+        "bbox": [
+            111,
+            179,
+            419,
+            195
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\sin (z) = \\frac {\\mathrm{e} ^ {- y} - \\mathrm{e} ^ {y}}{2 i} = \\frac {(\\mathrm{e} ^ {y} - \\mathrm{e} ^ {- y})}{2} i\n$$",
+        "text_format": "latex",
+        "bbox": [
+            348,
+            205,
+            589,
+            239
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "So, the image of piece 1 is the positive imaginary axis.",
+        "bbox": [
+            111,
+            250,
+            509,
+            266
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Piece 2: z = x, with $0 \\leq x \\leq \\pi/2$ . On this piece $\\sin(z) = \\sin(x)$ , so the image runs from 0 to 1 along the real axis.",
+        "bbox": [
+            111,
+            272,
+            823,
+            306
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Piece 3: $z = \\pi / 2 + iy$ , with $y \\geq 0$ . On this piece",
+        "bbox": [
+            111,
+            313,
+            468,
+            329
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\sin (z) = \\frac {\\mathrm{e} ^ {- y + \\pi i / 2} - \\mathrm{e} ^ {y - \\pi i / 2}}{2 i} = \\frac {(i \\mathrm{e} ^ {- y} + i \\mathrm{e} ^ {- y})}{2 i} = \\frac {\\mathrm{e} ^ {- y} + \\mathrm{e} ^ {y}}{2} = \\cosh (y).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            225,
+            340,
+            710,
+            375
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "So, the image of piece 3 is the real axis greater than 1.",
+        "bbox": [
+            111,
+            385,
+            504,
+            401
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "We have shown that $f(z)$ maps the boundary of A to the boundary of B.",
+        "bbox": [
+            112,
+            407,
+            633,
+            424
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "To see that $A$ is mapped to $B$ it's enough to verify that one point inside $A$ is mapped to a point inside $B$ . There are lots of ways to do this. Here's one. We know",
+        "bbox": [
+            112,
+            431,
+            823,
+            464
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\sin (x + i y) = \\frac {\\mathrm{e} ^ {- y + i x} - \\mathrm{e} ^ {y - i x}}{2 i}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            359,
+            476,
+            575,
+            508
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Pick $x = \\pi / 4$ and $y$ so large that $e^{-y}$ is very tiny. Then",
+        "bbox": [
+            111,
+            518,
+            509,
+            536
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\sin (x + i y) \\approx - \\mathrm{e} ^ {y} \\mathrm{e} ^ {- i x} 2 i = - \\mathrm{e} ^ {y} \\frac {\\sqrt {2} / 2 - i \\sqrt {2} / 2}{2 i} = \\mathrm{e} ^ {y} \\frac {\\sqrt {2} + i \\sqrt {2}}{4}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            236,
+            547,
+            699,
+            587
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "This last value is clearly in the first quadrant, i.e inside B.",
+        "bbox": [
+            112,
+            597,
+            529,
+            613
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "18.04 Practice problems for final exam, Spring 2018 Solutions",
+        "bbox": [
+            114,
+            47,
+            565,
+            64
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "2",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Spring 2018",
+        "bbox": [
+            104,
+            175,
+            202,
+            193
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "18.04 Complex Variables with Applications",
+        "bbox": [
+            107,
+            152,
+            483,
+            172
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms.",
+        "bbox": [
+            104,
+            244,
+            808,
+            263
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "MIT OpenCourseWare\nhttps://ocw.mit.edu",
+        "bbox": [
+            104,
+            70,
+            277,
+            104
+        ],
+        "page_idx": 2
+    }
+]

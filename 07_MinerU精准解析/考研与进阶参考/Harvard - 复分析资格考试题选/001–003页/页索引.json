@@ -1,0 +1,644 @@
+[
+    {
+        "type": "text",
+        "text": "Sample Questions from Past Qualifying Exams",
+        "text_level": 2,
+        "bbox": [
+            264,
+            128,
+            732,
+            146
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "This list may give the impression that the exams consist of a series of questions fired at the student one after another. In fact most exams have more the character of a conversation with considerable give and take. Hence this list cannot be expected to indicate accurately the difficulties involved.",
+        "bbox": [
+            111,
+            151,
+            883,
+            223
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "The list indicates the professor associated to each question where available. Some have been in the MGSA files for a while, and this information has been lost (if it was ever there).",
+        "bbox": [
+            109,
+            229,
+            885,
+            282
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "The listing by section is approximate, since some questions may fit under more than one heading.",
+        "bbox": [
+            111,
+            287,
+            883,
+            324
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Also available from the MGSA is an extended syllabus and sample Qual questions with answers that Danny Calegari wrote. The questions on Complex Analysis are included here, but his write-up includes solutions as well.",
+        "bbox": [
+            109,
+            328,
+            883,
+            383
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Complex Analysis",
+        "text_level": 2,
+        "bbox": [
+            151,
+            388,
+            336,
+            406
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "\\- Given a function continuous in a disk and analytic everywhere but at the center, prove that the function is analytic in the entire disk.",
+        "bbox": [
+            129,
+            416,
+            883,
+            452
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "\\- Give a proof of Picard's theorem using, for example, the fact that the $j$ invariant of a modular curve uniformizes the $2,3,\\infty$ hyperbolic triangle as the upper half-plane.",
+        "bbox": [
+            130,
+            458,
+            883,
+            494
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "\\- Show that the mapping group of the torus is $SL(2,\\mathbb{Z})$ .",
+        "bbox": [
+            130,
+            500,
+            627,
+            516
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "\\- Let $\\Omega = \\mathbb{C} \\backslash \\{x \\in \\mathbb{R} \\mid x < \\frac{1}{4}\\}$ . Is there a conformal isomorphism $f: \\Delta \\to \\Omega$ , where $\\Delta$ is the open unit disk? [McMullen]",
+        "bbox": [
+            130,
+            521,
+            883,
+            558
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "\\- Is there one with $f(0) = 0$ ? [McMullen]",
+        "bbox": [
+            130,
+            563,
+            514,
+            580
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "\\- How can we arrange for a unique $f$ with $f(0) = 0$ ? [McMullen]",
+        "bbox": [
+            130,
+            585,
+            720,
+            604
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "\\- What can you say about the coefficients $a_i$ of the power series expansion $f = \\sum a_j z^j$ ? [McMullen]",
+        "bbox": [
+            130,
+            609,
+            883,
+            645
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "\\- For $f$ with $f'(0) \\in \\mathbb{R}$ , $f'(0) \\geq 0$ , what ring do the $a_i$ lie in? [McMullen]",
+        "bbox": [
+            130,
+            650,
+            797,
+            669
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "\\- So to show that the $a_{i}$ lie in this ring, can we write down another function in terms of $f$ and $-$ 's which maps $\\Delta$ to $\\Omega$ ? [McMullen]",
+        "bbox": [
+            130,
+            674,
+            883,
+            709
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "\\- Calculate $a_i$ . Now what ring do the $a_i$ lie in? [McMullen]",
+        "bbox": [
+            130,
+            714,
+            673,
+            733
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "\\- How would you write down the power series for $\\tan z$ ? [McMullen]",
+        "bbox": [
+            130,
+            738,
+            743,
+            756
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "\\- What is its radius of convergence? [McMullen]",
+        "bbox": [
+            168,
+            761,
+            609,
+            779
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "\\- Can you prove what the zeroes of $\\cos z$ are? [McMullen]",
+        "bbox": [
+            130,
+            784,
+            656,
+            801
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "\\- Why does the radius of convergence correspond this way? [McMullen]",
+        "bbox": [
+            168,
+            806,
+            810,
+            825
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "\\- What is the area of a spherical triangle? Can you prove it? [McMullen]",
+        "bbox": [
+            130,
+            830,
+            785,
+            849
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "\\- Same for hyperbolic triangle. [McMullen]",
+        "bbox": [
+            130,
+            853,
+            526,
+            872
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "\\- Define a complex torus. [McMullen]",
+        "bbox": [
+            130,
+            877,
+            480,
+            893
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "\\- What is the automorphism group of a complex torus? [McMullen] - Show that if all the zeroes of a polynomial lie in a half-plane, then all zeroes of the derivative lie in the same half plane.",
+        "bbox": [
+            130,
+            898,
+            738,
+            919
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            129,
+            127,
+            883,
+            164
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- What is the area of a spherical triangle?",
+        "bbox": [
+            129,
+            167,
+            504,
+            186
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- What is the automorphism group of a complex torus?",
+        "bbox": [
+            129,
+            191,
+            620,
+            209
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- If $f_{n}$ is a family of holomorphic functions such that $f_{n} \\to F$ uniformly on compact subsets of some domain $\\Omega$ , what can you say about $f_{n}'$ ?",
+        "bbox": [
+            129,
+            213,
+            883,
+            250
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- Give an example of a sequence $f_{n} \\to f$ where every $f_{n}$ is holomorphic and injective, and $f$ is not. Is this the most general such example?",
+        "bbox": [
+            129,
+            253,
+            883,
+            291
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- Why is there no conformal automorphism from the punctured disk to an annulus?",
+        "bbox": [
+            129,
+            295,
+            864,
+            314
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- Show that for a doubly periodic function $f$ the number of zeroes of $f$ and the number of poles of $f$ (counting with multiplicities) is equal.",
+        "bbox": [
+            129,
+            318,
+            883,
+            354
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- Suppose $f_{i}$ are harmonic functions on the unit disk $D$ . Show that no linear combination of the $f_{i}$ can be negative on $\\partial D$ and positive at some point in the interior of $D$ .",
+        "bbox": [
+            129,
+            359,
+            885,
+            412
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "• Find the poles and residues of $1/\\sin(z)$ .",
+        "bbox": [
+            130,
+            417,
+            501,
+            436
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- Give the formula for a conformal map from the unit disk to the inside of a polygon with angles $2\\pi - \\beta_{i}\\pi$ .",
+        "bbox": [
+            129,
+            440,
+            883,
+            478
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- Show that a continuous real-valued function $u$ on some region $\\Omega$ which has the mean-value property is harmonic.",
+        "bbox": [
+            129,
+            481,
+            883,
+            518
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- Suppose $f$ is an analytic map from the punctured disk to $\\mathbb{C}$ . Can you write a power series expansion for $f$ ? What general form does it have? [McMullen]",
+        "bbox": [
+            129,
+            522,
+            883,
+            559
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- What can you say about the growth of the $a_{n}$ 's?",
+        "bbox": [
+            129,
+            563,
+            578,
+            582
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- Relate this to radii of convergence.",
+        "bbox": [
+            129,
+            585,
+            457,
+            604
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- If $f$ is bounded, what additional things can you say?",
+        "bbox": [
+            129,
+            608,
+            614,
+            627
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- How would you compute the integral",
+        "bbox": [
+            129,
+            631,
+            477,
+            650
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {0} ^ {\\infty} \\frac {x ^ {\\frac {1}{2}}}{1 + x ^ {2}} d x?\n$$",
+        "text_format": "latex",
+        "bbox": [
+            343,
+            665,
+            501,
+            709
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "[McMullen]",
+        "bbox": [
+            575,
+            676,
+            689,
+            699
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- Is the top half of a disk conformally isomorphic to the whole disk? What is the isomorphism? [McMullen]",
+        "bbox": [
+            129,
+            726,
+            883,
+            763
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "• What is the argument principle? [Sarason]",
+        "bbox": [
+            129,
+            768,
+            532,
+            787
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "• Why is it called the argument principle? [Sarason]",
+        "bbox": [
+            129,
+            790,
+            599,
+            809
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- Generalize the argument principle to a statement about an arbitrary continuous function $f$ from a domain to $\\mathbb{C}$ . You can assume $f$ has isolated zeroes. [Sarason]",
+        "bbox": [
+            127,
+            813,
+            883,
+            851
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- You don't want to calculate any integrals do you? [Sarason]",
+        "bbox": [
+            127,
+            854,
+            681,
+            873
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- How do you prove the uniqueness part of the Riemann Mapping Theorem? [Sarason]",
+        "bbox": [
+            129,
+            876,
+            883,
+            896
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- What are the conformal automorphisms of the disk? [Sarason]",
+        "bbox": [
+            129,
+            898,
+            702,
+            919
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\- What are the conformal automorphisms of the upper half plane? [Sarason]",
+        "bbox": [
+            129,
+            127,
+            805,
+            146
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "• What is the modular group? [Sarason]",
+        "bbox": [
+            129,
+            150,
+            498,
+            169
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "\\- Let $f$ be holomorphic in $\\Delta^{*}$ , the punctured unit disk, and suppose that",
+        "bbox": [
+            127,
+            172,
+            781,
+            191
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n| f (z) | \\leq \\frac {1}{\\sqrt {| z |}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            454,
+            205,
+            580,
+            248
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Show that the singularity at 0 is removable. [McMullen]",
+        "bbox": [
+            150,
+            263,
+            656,
+            282
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "• What is the Riemann zeta function? [Poonen]",
+        "bbox": [
+            129,
+            285,
+            563,
+            304
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "• State the Riemann hypothesis. [Poonen]",
+        "bbox": [
+            129,
+            308,
+            514,
+            327
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "\\- What is analytic continuation? Why is it unique?",
+        "bbox": [
+            127,
+            330,
+            584,
+            349
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "\\- Does every complex analytic function have a power series?",
+        "bbox": [
+            129,
+            354,
+            660,
+            372
+        ],
+        "page_idx": 2
+    }
+]

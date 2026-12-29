@@ -1,0 +1,367 @@
+\documentclass[UTF8,12pt,fontset=fandol]{ctexart}
+\usepackage[a4paper,margin=19mm,top=17mm,bottom=20mm]{geometry}
+\usepackage{amsmath,amssymb,xcolor,fancyhdr}
+\usepackage[hidelinks,unicode]{hyperref}
+\hypersetup{pdftitle={复变函数与积分变换 · 历年期末练习册}}
+\definecolor{sea}{HTML}{135C66}
+\definecolor{pale}{HTML}{B8CED0}
+\pagestyle{fancy}\fancyhf{}\renewcommand\headrulewidth{0pt}
+\fancyfoot[L]{\small\color{sea}北京航空航天大学\quad / \quad 复变函数与积分变换}
+\fancyfoot[R]{\sffamily\bfseries\color{sea}\thepage}
+\setlength\parindent{0pt}\linespread{1.24}
+\newcommand\blank{\mbox{\rule[-3pt]{31mm}{.45pt}}}
+\newcommand\head[2]{{\color{sea}\sffamily\bfseries\large #1\hfill\normalsize #2\par}\vspace{1mm}{\color{sea}\hrule height .85pt}\vspace{5mm}}
+\newcommand\op[3]{\begin{minipage}[t]{#1\linewidth}\hangindent=1.65em\textcolor{sea}{\sffamily\bfseries #2}\enspace #3\strut\end{minipage}}
+\newcommand\itemq[3]{\par\noindent\begin{minipage}[t][#1mm][t]{\linewidth}\begin{minipage}[t]{.088\linewidth}\color{sea}\sffamily\bfseries #2\end{minipage}\begin{minipage}[t]{.91\linewidth}\strut #3\end{minipage}\vfill{\color{pale}\hrule}\end{minipage}\par\nointerlineskip}
+\begin{document}
+{\color{sea}\sffamily\bfseries BEIHANG \quad / \quad 2016–2026 \hfill 期末练习册}\par\vspace{13mm}
+{\Huge\bfseries 复变函数与积分变换}\par\vspace{4mm}
+{\large 历年试卷\quad\textcolor{sea}{手写版}}\hfill 姓名\quad\blank\par\vspace{14mm}
+\head{试卷目录}{练习日期\qquad\qquad 得分\qquad 起始页}
+\hyperlink{v0}{\textcolor{sea}{\sffamily\bfseries 01}\quad 2016–2017\quad 第一学期\hfill\rule[-2pt]{24mm}{.4pt}\qquad\rule[-2pt]{14mm}{.4pt}\qquad\makebox[6mm][r]{03}}\par\vspace{7mm}
+\hyperlink{v1}{\textcolor{sea}{\sffamily\bfseries 02}\quad 2016–2017\quad 第一学期 B 卷\hfill\rule[-2pt]{24mm}{.4pt}\qquad\rule[-2pt]{14mm}{.4pt}\qquad\makebox[6mm][r]{11}}\par\vspace{7mm}
+\hyperlink{v2}{\textcolor{sea}{\sffamily\bfseries 03}\quad 2017–2018\quad 第二学期 A 卷\hfill\rule[-2pt]{24mm}{.4pt}\qquad\rule[-2pt]{14mm}{.4pt}\qquad\makebox[6mm][r]{19}}\par\vspace{7mm}
+\hyperlink{v3}{\textcolor{sea}{\sffamily\bfseries 04}\quad 2020–2021\quad 第一学期 A 卷\hfill\rule[-2pt]{24mm}{.4pt}\qquad\rule[-2pt]{14mm}{.4pt}\qquad\makebox[6mm][r]{27}}\par\vspace{7mm}
+\hyperlink{v4}{\textcolor{sea}{\sffamily\bfseries 05}\quad 2022–2023\quad 积分变换卷 · 12 月 18 日\hfill\rule[-2pt]{24mm}{.4pt}\qquad\rule[-2pt]{14mm}{.4pt}\qquad\makebox[6mm][r]{35}}\par\vspace{7mm}
+\hyperlink{v5}{\textcolor{sea}{\sffamily\bfseries 06}\quad 2022–2023\quad 复变函数卷 · 12 月 23 日\hfill\rule[-2pt]{24mm}{.4pt}\qquad\rule[-2pt]{14mm}{.4pt}\qquad\makebox[6mm][r]{43}}\par\vspace{7mm}
+\hyperlink{v6}{\textcolor{sea}{\sffamily\bfseries 07}\quad 2023–2024\quad 第一学期 A 卷\hfill\rule[-2pt]{24mm}{.4pt}\qquad\rule[-2pt]{14mm}{.4pt}\qquad\makebox[6mm][r]{51}}\par\vspace{7mm}
+\hyperlink{v7}{\textcolor{sea}{\sffamily\bfseries 08}\quad 2024–2025\quad 第一学期 A 卷\hfill\rule[-2pt]{24mm}{.4pt}\qquad\rule[-2pt]{14mm}{.4pt}\qquad\makebox[6mm][r]{59}}\par\vspace{7mm}
+\vfill
+\head{使用说明}{8 份试卷 \quad / \quad 每卷 8 页}
+按原卷题序练习。点击目录可跳转，双面打印时每卷从正面开始。第 01、02 卷同题异序，首次练习可任选一卷。第 05、06 卷为两门课程的不同试题。原卷疑点和版本差异见下页。
+\newpage
+\head{题源与校对说明}{2016–2017 至 2025–2026}
+本册以留存的北航期末卷为范围，共覆盖六个学年。2018–2019、2019–2020、2021–2022、2025–2026 未找到对应原卷。未标年份的测验、章节练习和答案不计入本册。\par\bigskip
+\textbf{01 / 02 \quad 2016–2017}\par
+F015 与 F099 对读，F100 为 B 卷。两卷选择题中关于 $1/z^2$ 的泰勒展开有两个等价选项，按原卷保留。第三大题原卷未指定曲线方向，作答时请注明约定。\par\bigskip
+\textbf{03 \quad 2017–2018}\par
+从 F023 答案扫描件提取印刷题面，去除手写解答。选择第 5 题的被积函数被水印遮挡，按可见笔画暂读为 $x$，请留意星号。学期据文件名标注。\par\bigskip
+\textbf{04 \quad 2020–2021}\par
+按 F016 勘误修订 F101 填空第 1 题（圆周改为直线）和第 3 题（$+ix$ 改为 $-ix$）。选择第 9 题保留原卷 $f(t)=\sin 2\omega$ 的记号，按频域函数理解。\par\bigskip
+\textbf{05 / 06 \quad 2022–2023}\par
+F017 文件名与封面学期不一致，按封面日期区分。选择第 2 题原选项依次标为 A、B、B、D，第三项改标 C。填空第 5 题补明 $f=u+iv$。F048 为《复变函数》单科试卷，卷首所附泰勒公式见本册第 43 页。\par\bigskip
+\textbf{07 / 08 \quad 2023–2025}\par
+F019 选择第 6 题合并跨页选项，填空第 1、4 题按原件保留共轭线。F021 第四大题第 2 问的两个展开区域中心不同，沿用原题。全册统一标点、术语和作答空格，未对参考答案评分或订正。
+\newpage
+\pdfbookmark[0]{2016–2017 第一学期}{b0}\hypertarget{v0}{}
+\head{01\quad 2016–2017\quad {\normalsize 第一学期}}{一　选择题　/　每题 3 分}
+\itemq{75.7}{01}{$3i^{11} + 6i^3 - 9i^{-1}$ 等于（\qquad）\par\vspace{2mm}\op{0.497}{A}{$-1$}\op{0.497}{B}{$0$}\par\vspace{1.2mm}\op{0.497}{C}{$1$}\op{0.497}{D}{$i$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{02}{满足不等式 $z\overline{z} + 2iz - 2i\bar z < 0$ 的所有点 $z$ 构成的集合是（\qquad）\par\vspace{2mm}\op{0.497}{A}{有界单连通区域}\op{0.497}{B}{有界多连通区域}\par\vspace{1.2mm}\op{0.497}{C}{无界单连通区域}\op{0.497}{D}{无界多连通区域}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{03}{函数 $x^{3} + 3xy^{2} - 3x + i(y^{3} + 3x^{2}y - 3y)$ 在复平面内 （\qquad）\par\vspace{2mm}\op{0.497}{A}{处处解析}\op{0.497}{B}{处处可导}\par\vspace{1.2mm}\op{0.497}{C}{在坐标轴上可导}\op{0.497}{D}{在坐标轴上解析}\par\vspace{1.2mm}}\vspace{4mm}
+\newpage
+\head{01\quad 2016–2017\quad {\normalsize 第一学期}}{一　选择题　/　每题 3 分}
+\itemq{75.7}{04}{设 C 为椭圆 $\displaystyle \frac{x^{2}}{4} + \frac{y^{2}}{3} = 1$ 正向，则积分 $\displaystyle \int_{C} \left[ \frac{1}{z-1} + \frac{1}{(z-1)^{2}} \right] \, d z = (\quad)$\par\vspace{2mm}\op{0.497}{A}{$2\pi i$}\op{0.497}{B}{$4\pi i$}\par\vspace{1.2mm}\op{0.497}{C}{$0$}\op{0.497}{D}{$-2\pi i$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{05}{设曲线 C 为右半正向单位圆周，则 $\displaystyle \int_{C} \frac{1}{z} dz = (\quad)$\par\vspace{2mm}\op{0.497}{A}{$-\pi i$}\op{0.497}{B}{$0$}\par\vspace{1.2mm}\op{0.497}{C}{$2\pi i$}\op{0.497}{D}{$\pi i$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{06}{下列级数中，发散的级数是（\qquad）\par\vspace{2mm}\op{0.497}{A}{$\displaystyle \sum_{n=0}^{\infty}\left(\frac{1+2i}{1-i}\right)^{n}$}\op{0.497}{B}{$\displaystyle \sum_{n=1}^{\infty}\frac{1}{n^{2}3^{n}}$}\par\vspace{1.2mm}\op{0.497}{C}{$\displaystyle \sum_{n=1}^{\infty}\frac{i^{n}}{n}$}\op{0.497}{D}{$\displaystyle \sum_{n=0}^{\infty}\frac{1}{(2+3i)^{n}}$}\par\vspace{1.2mm}}\vspace{4mm}
+\newpage
+\head{01\quad 2016–2017\quad {\normalsize 第一学期}}{一　选择题　/　每题 3 分}
+\itemq{75.7}{07}{函数 $\displaystyle \frac{1}{z^2}$ 在 $z = 1$ 处的泰勒展开式为（$|z-1|<1$）（\qquad）\par\vspace{2mm}\op{0.497}{A}{$\displaystyle -\sum_{n=1}^{\infty} n(z-1)^{n-1} $}\op{0.497}{B}{$\displaystyle \sum_{n=1}^{\infty} n(z-1)^{n-1} $}\par\vspace{1.2mm}\op{0.497}{C}{$\displaystyle -\sum_{n=1}^{\infty} (-1)^n n(z-1)^{n-1} $}\op{0.497}{D}{$\displaystyle \sum_{n=1}^{\infty} (-1)^{n-1} n(z-1)^{n-1} $}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{08}{$z=0$ 是函数 $\displaystyle \frac{\sin z}{z}$ 的（\qquad）\par\vspace{2mm}\op{0.497}{A}{可去奇点}\op{0.497}{B}{一级极点}\par\vspace{1.2mm}\op{0.497}{C}{二级极点}\op{0.497}{D}{本性奇点}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{09}{设 $f(t) = \cos 3t$，则 $tf(t)$ 的傅里叶变换为（\qquad）\par\vspace{2mm}\op{0.497}{A}{$i\pi [\delta^{\prime}(\omega +3) + \delta^{\prime}(\omega -3)]$}\op{0.497}{B}{$i\pi [\delta '(\omega +3) - \delta '(\omega -3)]$}\par\vspace{1.2mm}\op{0.497}{C}{$\pi[\delta'(\omega - 3) + \delta'(\omega + 3)]$}\op{0.497}{D}{$\pi[\delta'(\omega + 3) - \delta'(\omega - 3)]$}\par\vspace{1.2mm}}\vspace{4mm}
+\newpage
+\head{01\quad 2016–2017\quad {\normalsize 第一学期}}{二　填空题　/　每题 3 分}
+\itemq{43.8}{01}{对于映射 $\displaystyle \omega = z + \frac{1}{z}$，圆周 $|z| = 2$ 的像曲线为 \blank （写出方程）}\vspace{4mm}
+\itemq{43.8}{02}{复数 $(-2)^{i}=$ \blank}\vspace{4mm}
+\itemq{43.8}{03}{设函数 $f(z)=\cos(2z)+i\sin z$ 在 $z=1$ 处的导数 \blank}\vspace{4mm}
+\itemq{43.8}{04}{若解析函数 $f(z)=u+iv$ 的实部 $u=e^{x}\cos y$，那么 $f(z)=$ \blank}\vspace{4mm}
+\itemq{43.8}{05}{设 $\displaystyle f(z)=\int_{|\zeta|=3}\frac{3\zeta^{2}+5\zeta+1}{\zeta-z}\mathrm{d}\zeta,\quad|z|\neq3$，则 $f'(-1)=$ \blank}\vspace{4mm}
+\newpage
+\head{01\quad 2016–2017\quad {\normalsize 第一学期}}{二　填空题　/　每题 3 分}
+\itemq{55.8}{06}{设曲线 C 为从 $1 + i$ 到 0 的直线段，则积分 $\displaystyle \int_{C} \bar{z} dz =$ \blank。}\vspace{4mm}
+\itemq{55.8}{07}{函数 $\displaystyle \sin\frac{1}{z-2}$ 在 $z=2$ 处的留数为 \blank}\vspace{4mm}
+\itemq{55.8}{08}{函数 $F(\omega) = e^{2i\omega}$ 的傅里叶逆变换为 \blank}\vspace{4mm}
+\itemq{55.8}{09}{函数 $\displaystyle F(s)=\frac{s}{s+1}e^{-s}$ 的拉普拉斯逆变换为 \blank}\vspace{4mm}
+\newpage
+\head{01\quad 2016–2017\quad {\normalsize 第一学期}}{解答题}
+\itemq{115.5}{三}{（12 分）计算积分 $\displaystyle \int_{c} \frac{\cos z}{z(4 - z)^2} dz$，其中 $c$ 为不经过0,4的简单闭曲线}\vspace{4mm}
+\itemq{115.5}{四}{（8 分）将 $\displaystyle f(z)=\frac{1}{(z-3)(z+i)}$ 在适当的圆环域内展成以3为心的幂级数。}\vspace{4mm}
+\newpage
+\head{01\quad 2016–2017\quad {\normalsize 第一学期}}{解答题}
+\itemq{235.0}{五}{（10 分）求函数 $f(t) = \begin{cases} -e^{-\beta t}, & t < 0 \\ 0, & t \geq 0 \end{cases} (\beta < 0)$ 的傅里叶变换和傅里叶积分，并计算 $\displaystyle \int_{0}^{+\infty} \frac{\beta \cos \omega t + \omega \sin \omega t}{\beta^2 + \omega^2} \mathrm{d}\omega.$}\vspace{4mm}
+\newpage
+\head{01\quad 2016–2017\quad {\normalsize 第一学期}}{解答题}
+\itemq{115.5}{六}{（10 分）利用Laplace变换求微分方程 $y ^ {\prime \prime \prime} + 3 y ^ {\prime \prime} + 3 y ^ {\prime} + y = 6 e ^ {- t}$ 满足初始条件 $y(0)=y'(0)=y''(0)=0$ 的解}\vspace{4mm}
+\itemq{115.5}{七}{（6 分）设 $f(z)$ 在 $|z|\leq r$ 内解析且 $|f(z)|\leq M$，证明： $\displaystyle \left|f^{(n)}(z)\right|\leq\frac{n!M}{(r-|z|)^{n}} \quad(|z|<r)$}\vspace{4mm}
+\newpage
+\pdfbookmark[0]{2016–2017 第一学期 B 卷}{b1}\hypertarget{v1}{}
+\head{02\quad 2016–2017\quad {\normalsize 第一学期 B 卷}}{一　选择题　/　每题 3 分}
+\itemq{75.7}{01}{$3i^{11} + 6i^3 - 9i^{-1}$ 等于（\qquad）\par\vspace{2mm}\op{0.497}{A}{$-1$}\op{0.497}{B}{$0$}\par\vspace{1.2mm}\op{0.497}{C}{$1$}\op{0.497}{D}{$i$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{02}{函数 $x^{3} + 3xy^{2} - 3x + i(y^{3} + 3x^{2}y - 3y)$ 在复平面内 （\qquad）\par\vspace{2mm}\op{0.497}{A}{处处解析}\op{0.497}{B}{处处可导}\par\vspace{1.2mm}\op{0.497}{C}{在坐标轴上可导}\op{0.497}{D}{在坐标轴上解析}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{03}{满足不等式 $z\overline{z} + 2iz - 2i\bar z < 0$ 的所有点 $z$ 构成的集合是（\qquad）\par\vspace{2mm}\op{0.497}{A}{有界单连通区域}\op{0.497}{B}{有界多连通区域}\par\vspace{1.2mm}\op{0.497}{C}{无界单连通区域}\op{0.497}{D}{无界多连通区域}\par\vspace{1.2mm}}\vspace{4mm}
+\newpage
+\head{02\quad 2016–2017\quad {\normalsize 第一学期 B 卷}}{一　选择题　/　每题 3 分}
+\itemq{75.7}{04}{设曲线 C 为右半正向单位圆周，则 $\displaystyle \int_{C} \frac{1}{z} dz = (\quad)$\par\vspace{2mm}\op{0.497}{A}{$-\pi i$}\op{0.497}{B}{$0$}\par\vspace{1.2mm}\op{0.497}{C}{$2\pi i$}\op{0.497}{D}{$\pi i$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{05}{设 C 为椭圆 $\displaystyle \frac{x^{2}}{4} + \frac{y^{2}}{3} = 1$ 正向，则积分 $\displaystyle \int_{C} \left[ \frac{1}{z-1} + \frac{1}{(z-1)^{2}} \right] \, d z = (\quad)$\par\vspace{2mm}\op{0.497}{A}{$2\pi i$}\op{0.497}{B}{$4\pi i$}\par\vspace{1.2mm}\op{0.497}{C}{$0$}\op{0.497}{D}{$-2\pi i$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{06}{函数 $\displaystyle \frac{1}{z^2}$ 在 $z = 1$ 处的泰勒展开式为（$|z-1|<1$）（\qquad）\par\vspace{2mm}\op{0.497}{A}{$\displaystyle -\sum_{n=1}^{\infty} n(z-1)^{n-1} $}\op{0.497}{B}{$\displaystyle \sum_{n=1}^{\infty} n(z-1)^{n-1} $}\par\vspace{1.2mm}\op{0.497}{C}{$\displaystyle -\sum_{n=1}^{\infty} (-1)^n n(z-1)^{n-1} $}\op{0.497}{D}{$\displaystyle \sum_{n=1}^{\infty} (-1)^{n-1} n(z-1)^{n-1} $}\par\vspace{1.2mm}}\vspace{4mm}
+\newpage
+\head{02\quad 2016–2017\quad {\normalsize 第一学期 B 卷}}{一　选择题　/　每题 3 分}
+\itemq{75.7}{07}{下列级数中，发散的级数是（\qquad）\par\vspace{2mm}\op{0.497}{A}{$\displaystyle \sum_{n=0}^{\infty}\left(\frac{1+2i}{1-i}\right)^{n}$}\op{0.497}{B}{$\displaystyle \sum_{n=1}^{\infty}\frac{1}{n^{2}3^{n}}$}\par\vspace{1.2mm}\op{0.497}{C}{$\displaystyle \sum_{n=1}^{\infty}\frac{i^{n}}{n}$}\op{0.497}{D}{$\displaystyle \sum_{n=0}^{\infty}\frac{1}{(2+3i)^{n}}$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{08}{$z=0$ 是函数 $\displaystyle \frac{\sin z}{z}$ 的（\qquad）\par\vspace{2mm}\op{0.497}{A}{可去奇点}\op{0.497}{B}{一级极点}\par\vspace{1.2mm}\op{0.497}{C}{二级极点}\op{0.497}{D}{本性奇点}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{09}{设 $f(t) = \cos 3t$，则 $tf(t)$ 的傅里叶变换为（\qquad）\par\vspace{2mm}\op{0.497}{A}{$i\pi [\delta^{\prime}(\omega +3) + \delta^{\prime}(\omega -3)]$}\op{0.497}{B}{$i\pi [\delta '(\omega +3) - \delta '(\omega -3)]$}\par\vspace{1.2mm}\op{0.497}{C}{$\pi[\delta'(\omega - 3) + \delta'(\omega + 3)]$}\op{0.497}{D}{$\pi[\delta'(\omega + 3) - \delta'(\omega - 3)]$}\par\vspace{1.2mm}}\vspace{4mm}
+\newpage
+\head{02\quad 2016–2017\quad {\normalsize 第一学期 B 卷}}{二　填空题　/　每题 3 分}
+\itemq{43.8}{01}{对于映射 $\displaystyle \omega = z + \frac{1}{z}$，圆周 $|z| = 2$ 的像曲线为 \blank （写出方程）}\vspace{4mm}
+\itemq{43.8}{02}{设函数 $f(z)=\cos(2z)+i\sin z$ 在 $z=1$ 处的导数 \blank}\vspace{4mm}
+\itemq{43.8}{03}{复数 $(-2)^{i}=$ \blank}\vspace{4mm}
+\itemq{43.8}{04}{若解析函数 $f(z)=u+iv$ 的实部 $u=e^{x}\cos y$，那么 $f(z)=$ \blank}\vspace{4mm}
+\itemq{43.8}{05}{设曲线 C 为从 $1 + i$ 到 0 的直线段，则积分 $\displaystyle \int_{C} \bar{z} dz =$ \blank。}\vspace{4mm}
+\newpage
+\head{02\quad 2016–2017\quad {\normalsize 第一学期 B 卷}}{二　填空题　/　每题 3 分}
+\itemq{55.8}{06}{设 $\displaystyle f(z)=\int_{|\zeta|=3}\frac{3\zeta^{2}+5\zeta+1}{\zeta-z}\mathrm{d}\zeta,\quad|z|\neq3$，则 $f'(-1)=$ \blank}\vspace{4mm}
+\itemq{55.8}{07}{函数 $\displaystyle \sin\frac{1}{z-2}$ 在 $z=2$ 处的留数为 \blank}\vspace{4mm}
+\itemq{55.8}{08}{函数 $\displaystyle F(s)=\frac{s}{s+1}e^{-s}$ 的拉普拉斯逆变换为 \blank}\vspace{4mm}
+\itemq{55.8}{09}{函数 $F(\omega) = e^{2i\omega}$ 的傅里叶逆变换为 \blank}\vspace{4mm}
+\newpage
+\head{02\quad 2016–2017\quad {\normalsize 第一学期 B 卷}}{解答题}
+\itemq{115.5}{三}{（12 分）计算积分 $\displaystyle \int_{c} \frac{\cos z}{z(4 - z)^2} dz$，其中 $c$ 为不经过0,4的简单闭曲线}\vspace{4mm}
+\itemq{115.5}{四}{（8 分）将 $\displaystyle f(z)=\frac{1}{(z-3)(z+i)}$ 在适当的圆环域内展成以3为心的幂级数。}\vspace{4mm}
+\newpage
+\head{02\quad 2016–2017\quad {\normalsize 第一学期 B 卷}}{解答题}
+\itemq{235.0}{五}{（10 分）求函数 $f(t) = \begin{cases} -e^{-\beta t}, & t < 0 \\ 0, & t \geq 0 \end{cases} (\beta < 0)$ 的傅里叶变换和傅里叶积分，并计算 $\displaystyle \int_{0}^{+\infty} \frac{\beta \cos \omega t + \omega \sin \omega t}{\beta^2 + \omega^2} \mathrm{d}\omega.$}\vspace{4mm}
+\newpage
+\head{02\quad 2016–2017\quad {\normalsize 第一学期 B 卷}}{解答题}
+\itemq{115.5}{六}{（10 分）利用Laplace变换求微分方程 $y ^ {\prime \prime \prime} + 3 y ^ {\prime \prime} + 3 y ^ {\prime} + y = 6 e ^ {- t}$ 满足初始条件 $y(0)=y'(0)=y''(0)=0$ 的解}\vspace{4mm}
+\itemq{115.5}{七}{（6 分）设 $f(z)$ 在 $|z|\leq r$ 内解析且 $|f(z)|\leq M$，证明： $\displaystyle \left|f^{(n)}(z)\right|\leq\frac{n!M}{(r-|z|)^{n}} \quad(|z|<r)$}\vspace{4mm}
+\newpage
+\pdfbookmark[0]{2017–2018 第二学期 A 卷}{b2}\hypertarget{v2}{}
+\head{03\quad 2017–2018\quad {\normalsize 第二学期 A 卷}}{一　选择题　/　每题 3 分}
+\itemq{75.7}{01}{复数 $\displaystyle \frac{1}{3 + 2i}$ 的代数表示式为（\qquad）\par\vspace{2mm}\op{0.497}{A}{$\displaystyle \frac{3}{13} + \frac{2}{13} i$}\op{0.497}{B}{$\displaystyle \frac{2}{13} + \frac{3}{13} i$}\par\vspace{1.2mm}\op{0.497}{C}{$\displaystyle \frac{2}{13} - \frac{3}{13} i$}\op{0.497}{D}{$\displaystyle \frac{3}{13} - \frac{2}{13} i$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{02}{函数 $\ln z$ 在 $i^i$ 的值为（ $k$ 为整数）（\qquad）\par\vspace{2mm}\op{0.497}{A}{$\displaystyle \frac{\pi}{2} + 2k\pi$}\op{0.497}{B}{$\displaystyle -\frac{\pi}{2} - 2k\pi$}\par\vspace{1.2mm}\op{0.497}{C}{$\displaystyle (\frac{\pi}{2} + 2k\pi)i$}\op{0.497}{D}{$\displaystyle (- \frac{\pi}{2} - 2k\pi)i$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{03}{平面点集 $\displaystyle \left|\frac{z-2}{z+2}\right| < 3$ 表示的是（\qquad）\par\vspace{2mm}\op{0.497}{A}{有界单连通区域}\op{0.497}{B}{有界多连通区域}\par\vspace{1.2mm}\op{0.497}{C}{无界单连通区域}\op{0.497}{D}{无界多连通区域}\par\vspace{1.2mm}}\vspace{4mm}
+\newpage
+\head{03\quad 2017–2018\quad {\normalsize 第二学期 A 卷}}{一　选择题　/　每题 3 分}
+\itemq{75.7}{04}{设 $c_1:|z|=1$ 为负向，$c_2:|z|=2$ 为正向，则 $\displaystyle \int_{c=c_1+c_2}\frac{\sin z}{z^2}\,dz=$（\qquad）\par\vspace{2mm}\op{0.497}{A}{$-2\pi i$}\op{0.497}{B}{$0$}\par\vspace{1.2mm}\op{0.497}{C}{$2\pi i$}\op{0.497}{D}{$4\pi i$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{05}{设 $C$ 为从 $0$ 到 $2+i$ 的直线段，则 $\displaystyle \int_C x\,dz=$\textsuperscript{*}（\qquad）\par\vspace{2mm}\op{0.497}{A}{$2-i$}\op{0.497}{B}{$2+i$}\par\vspace{1.2mm}\op{0.497}{C}{$0$}\op{0.497}{D}{$2\pi i$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{06}{级数 $\displaystyle \frac{1}{z^{3}} + \frac{1}{z^{2}} + \frac{1}{z} + 1 + z + z^{2} + \cdots$ 的收敛域是（\qquad）\par\vspace{2mm}\op{0.497}{A}{$|z| < 1$}\op{0.497}{B}{$0 < |z| < 1$}\par\vspace{1.2mm}\op{0.497}{C}{$1 < |z| < +\infty$}\op{0.497}{D}{不存在的}\par\vspace{1.2mm}}\vspace{4mm}
+\newpage
+\head{03\quad 2017–2018\quad {\normalsize 第二学期 A 卷}}{一　选择题　/　每题 3 分}
+\itemq{75.7}{07}{$z = 1$ 是函数 $\displaystyle \frac{\sin(z - 1)}{z - 1}$ 的（\qquad）\par\vspace{2mm}\op{0.497}{A}{可去奇点}\op{0.497}{B}{极点}\par\vspace{1.2mm}\op{0.497}{C}{本性奇点}\op{0.497}{D}{非孤立奇点}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{08}{积分 $\displaystyle \int_{|z| = \frac{1}{2}}\frac{\sin z}{z(1 - e^z)}\mathrm{d}z$ 的值是（\qquad）\par\vspace{2mm}\op{0.497}{A}{$1$}\op{0.497}{B}{$2\pi i$}\par\vspace{1.2mm}\op{0.497}{C}{$0$}\op{0.497}{D}{$-2\pi i$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{09}{设 $f(t)=\delta(t+2)+\delta(t-2)$，则 $f(t)$ 的傅里叶变换为（\qquad）\par\vspace{2mm}\op{0.497}{A}{$2\sin2\omega$}\op{0.497}{B}{$\cos2\omega$}\par\vspace{1.2mm}\op{0.497}{C}{$2\cos2\omega$}\op{0.497}{D}{$\sin2\omega$}\par\vspace{1.2mm}}\vspace{4mm}
+\newpage
+\head{03\quad 2017–2018\quad {\normalsize 第二学期 A 卷}}{二　填空题　/　每题 3 分}
+\itemq{43.8}{01}{对于映射 $\displaystyle \omega = \frac{i}{z}$，圆周 $(x - 1)^2 + y^2 = 1$ 的像曲线为（写出方程） \blank}\vspace{4mm}
+\itemq{43.8}{02}{函数 $\displaystyle f(z)=\frac{z^{2}}{iz^{3}+2z}$ 在 $z=1$ 处的导数为 \blank}\vspace{4mm}
+\itemq{43.8}{03}{已知 $u(x,y)=xy$，由 $u$ 及其共轭调和函数 $v$ 构成的解析函数 $f(z)=u+iv=$ \blank}\vspace{4mm}
+\itemq{43.8}{04}{设 $C$ 为从 $-i$ 到 $i$ 的右半单位圆周，则 $\displaystyle \int_C\frac{1}{z+1}\,dz=$ \blank}\vspace{4mm}
+\itemq{43.8}{05}{函数 $\displaystyle \frac{1}{z^{2}}$ 在 $z=1$ 处的泰勒展开式为 \blank}\vspace{4mm}
+\newpage
+\head{03\quad 2017–2018\quad {\normalsize 第二学期 A 卷}}{二　填空题　/　每题 3 分}
+\itemq{55.8}{06}{$\displaystyle \operatorname{Res}\left[\frac{1}{\sin z+\cos z},z=-\frac{\pi}{4}\right]=$ \blank}\vspace{4mm}
+\itemq{55.8}{07}{函数 $t$ 和 $\sin t$ 的拉普拉斯变换卷积为 \blank}\vspace{4mm}
+\itemq{55.8}{08}{积分 $\displaystyle \int_{0}^{+\infty}\frac{1-\cos2t}{t}e^{-2t}dt$ 的值为 \blank}\vspace{4mm}
+\itemq{55.8}{09}{函数 $\displaystyle F(s)=\frac{s}{s+1}e^{-2s}$ 的 Laplace 逆变换为 \blank}\vspace{4mm}
+\newpage
+\head{03\quad 2017–2018\quad {\normalsize 第二学期 A 卷}}{解答题}
+\itemq{115.5}{三}{（12 分）计算积分 $\displaystyle \int_{C} \frac{e^{z}}{(z-1)(z+2)^{2}} dz$，其中曲线 C 为不经过 1, -2 的正向简单闭曲线。}\vspace{4mm}
+\itemq{115.5}{四}{（10 分）将 $\displaystyle f(z)=\frac{1}{(z-1)(z+i)}$ 在适当的圆环域内展成以1为心的幂级数。}\vspace{4mm}
+\newpage
+\head{03\quad 2017–2018\quad {\normalsize 第二学期 A 卷}}{解答题}
+\itemq{235.0}{五}{（8 分）求函数 $f(t) = tu(t)e^{-\beta t}e^{it}$ 的傅里叶变换。}\vspace{4mm}
+\newpage
+\head{03\quad 2017–2018\quad {\normalsize 第二学期 A 卷}}{解答题}
+\itemq{115.5}{六}{（10 分）利用Laplace变换求解微分方程 $x''(t) + 2x'(t) + x(t) = \sin t$ 满足初始条件 $\left\{ \begin{array}{l}x(0) = 1\\ x'(0) = 0 \end{array} \right.$ 的解。}\vspace{4mm}
+\itemq{115.5}{七}{（6 分）证明若解析函数 $f(z)$ 将区域 $D$ 映射为直线的一部分，则 $f(z)$ 在区域 $D$ 内为常数。}\vspace{4mm}
+\newpage
+\pdfbookmark[0]{2020–2021 第一学期 A 卷}{b3}\hypertarget{v3}{}
+\head{04\quad 2020–2021\quad {\normalsize 第一学期 A 卷}}{一　选择题　/　每题 3 分}
+\itemq{55.8}{01}{设复数 $a,b$ 有且仅有一个模为 $1$，则 $\displaystyle \left|\frac{a-b}{1-\bar a b}\right|$ 的值（\qquad）\par\vspace{2mm}\op{0.497}{A}{大于 1}\op{0.497}{B}{等于 1}\par\vspace{1.2mm}\op{0.497}{C}{小于 1}\op{0.497}{D}{是无穷大}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{55.8}{02}{满足 $\displaystyle \left|\frac{z}{z+1}\right|<\sqrt 2$ 的所有点 $z$ 构成的集合是（\qquad）\par\vspace{2mm}\op{0.497}{A}{有界单连通区域}\op{0.497}{B}{有界多连通区域}\par\vspace{1.2mm}\op{0.497}{C}{无界单连通区域}\op{0.497}{D}{无界多连通区域}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{55.8}{03}{设 $D$ 是单连通区域，则函数 $f(z)$ 沿 $D$ 内任一简单闭曲线 $C$ 的积分 $\displaystyle \int_C|f(z)|\,dz=0$ 是 $f(z)$ 在 $D$ 内解析的（\qquad）\par\vspace{2mm}\op{0.497}{A}{充分条件}\op{0.497}{B}{必要条件}\par\vspace{1.2mm}\op{0.497}{C}{充要条件}\op{0.497}{D}{既非充分也非必要}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{55.8}{04}{设 $C$ 为正向圆周 $|z|=3$，若 $f(z)=$（\quad），则 $\displaystyle \int_C f(z)\,dz=0$。\par\vspace{2mm}\op{0.497}{A}{$\displaystyle \frac{3}{z-2}$}\op{0.497}{B}{$\displaystyle \frac{3(z-1)}{z-2}$}\par\vspace{1.2mm}\op{0.497}{C}{$\displaystyle \frac{3(z-1)}{(z-2)^2}$}\op{0.497}{D}{$\displaystyle \frac{3}{(z-2)^2}$}\par\vspace{1.2mm}}\vspace{4mm}
+\newpage
+\head{04\quad 2020–2021\quad {\normalsize 第一学期 A 卷}}{一　选择题　/　每题 3 分}
+\itemq{75.7}{05}{设 $c_1:|z|=1$ 为负向，$c_2:|z|=3$ 正向，则 $\displaystyle \int_{c=c_1+c_2}\frac{\cos z}{z^3}\,dz=$（\qquad）\par\vspace{2mm}\op{0.497}{A}{$-2\pi i$}\op{0.497}{B}{$0$}\par\vspace{1.2mm}\op{0.497}{C}{$2\pi i$}\op{0.497}{D}{$4\pi i$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{06}{积分 $\displaystyle \int_{|z|=\frac12}\ln(1+z)\,dz=$（\qquad）\par\vspace{2mm}\op{0.497}{A}{$2\pi$}\op{0.497}{B}{$2\pi i$}\par\vspace{1.2mm}\op{0.497}{C}{$0$}\op{0.497}{D}{$\infty$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{07}{设 $\displaystyle f(z)=\oint_{|\xi|=4}\frac{e^\xi}{(\xi-z)^3}\,d\xi$，其中 $|z|\ne4$，则 $f'(\pi i)=$（\qquad）\par\vspace{2mm}\op{0.497}{A}{$-\pi i$}\op{0.497}{B}{$-1$}\par\vspace{1.2mm}\op{0.497}{C}{$\pi i$}\op{0.497}{D}{$1$}\par\vspace{1.2mm}}\vspace{4mm}
+\newpage
+\head{04\quad 2020–2021\quad {\normalsize 第一学期 A 卷}}{一　选择题　/　每题 3 分}
+\itemq{75.7}{08}{级数 $\displaystyle \sum_{n=0}^\infty\frac{z^n}{2^{n+1}}+\sum_{n=0}^\infty\frac{1}{z^{n+1}}$ 的收敛域是（\qquad）\par\vspace{2mm}\op{0.497}{A}{$|z|<1$}\op{0.497}{B}{$0<|z|<1$}\par\vspace{1.2mm}\op{0.497}{C}{$1<|z|<2$}\op{0.497}{D}{$1<|z|<+\infty$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{09}{设 $f(t)=\sin 2\omega$，则 $f(t)$ 的傅里叶逆变换为\textsuperscript{*}（\qquad）\par\vspace{2mm}\op{0.497}{A}{$\displaystyle \frac{i[\delta(t+2)+\delta(t-2)]}{2}$}\op{0.497}{B}{$\displaystyle \frac{i[\delta(t+2)-\delta(t-2)]}{2}$}\par\vspace{1.2mm}\op{0.497}{C}{$\displaystyle \frac{i[\delta(t-2)-\delta(t+2)]}{2}$}\op{0.497}{D}{$\displaystyle \frac{\delta(t-2)-\delta(t+2)}2$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{10}{函数 $\displaystyle f(t)=\int_0^t e^{-2t}\sin t\,dt$ 的拉普拉斯变换为（\qquad）\par\vspace{2mm}\op{0.497}{A}{$\displaystyle \frac1s\frac1{(s-2)^2+1}$}\op{0.497}{B}{$\displaystyle \frac1s\frac1{(s+2)^2+1}$}\par\vspace{1.2mm}\op{0.497}{C}{$\displaystyle -\frac1s\frac1{(s+2)^2+1}$}\op{0.497}{D}{$\displaystyle -\frac1s\frac1{(s-2)^2+1}$}\par\vspace{1.2mm}}\vspace{4mm}
+\newpage
+\head{04\quad 2020–2021\quad {\normalsize 第一学期 A 卷}}{二　填空题　/　每题 3 分}
+\itemq{43.8}{01}{对于映射 $\displaystyle \omega=\frac1z$，直线 $x=1$ 的像曲线为（写出方程） \blank}\vspace{4mm}
+\itemq{43.8}{02}{复数 $(1-i)^i=$ \blank}\vspace{4mm}
+\itemq{43.8}{03}{设 $f(z)=x^2+y^2+y-2-ix$，则 $f'(0)=$ \blank}\vspace{4mm}
+\itemq{43.8}{04}{若解析函数 $f(z)=u+iv$ 的实部 $u=2(x-1)y$，那么 $f(z)=$ \blank}\vspace{4mm}
+\itemq{43.8}{05}{设 $c$ 为圆周 $|z|=1$ 负向，则 $\displaystyle \int_c\bar z\,dz=$ \blank}\vspace{4mm}
+\newpage
+\head{04\quad 2020–2021\quad {\normalsize 第一学期 A 卷}}{二　填空题　/　每题 3 分}
+\itemq{43.8}{06}{积分 $\displaystyle \int_{|z|=2}\frac{e^z}{\cos z}\,dz=$ \blank}\vspace{4mm}
+\itemq{43.8}{07}{函数 $\displaystyle \frac{e^{1/(z-2)}}{z^2+1}$ 在 $z=0$ 处的泰勒展开式的收敛域是 \blank}\vspace{4mm}
+\itemq{43.8}{08}{$z=0$ 是函数 $1-\cos z^4$ 的 \blank 级零点。}\vspace{4mm}
+\itemq{43.8}{09}{函数 $e^{it}$ 的傅里叶变换为 \blank}\vspace{4mm}
+\itemq{43.8}{10}{函数 $\displaystyle F(s)=\frac{s}{s^2+1}e^{-3s}$ 的拉普拉斯逆变换为 \blank}\vspace{4mm}
+\newpage
+\head{04\quad 2020–2021\quad {\normalsize 第一学期 A 卷}}{解答题}
+\itemq{115.5}{三}{（8 分）计算积分 $\displaystyle \int_{|z|=r}\frac{e^z}{z(1-z)^2}\,dz$，其中 $r\ne 0,1$。}\vspace{4mm}
+\itemq{115.5}{四}{（8 分）将 $\displaystyle f(z)=\frac1{(z-1)^2z}$ 在适当的圆环域内展成以 $1$ 为心的幂级数。}\vspace{4mm}
+\newpage
+\head{04\quad 2020–2021\quad {\normalsize 第一学期 A 卷}}{解答题}
+\itemq{235.0}{五}{（8 分）求函数 $f(t)=\begin{cases}e^{-t+1},&t\ge0\\0,&t<0\end{cases}$ 的傅里叶变换和傅里叶积分，并计算积分 $\displaystyle \int_0^{+\infty}\frac{\cos\omega t+\omega\sin\omega t}{1+\omega^2}\,d\omega$。}\vspace{4mm}
+\newpage
+\head{04\quad 2020–2021\quad {\normalsize 第一学期 A 卷}}{解答题}
+\itemq{115.5}{六}{（10 分）利用 Laplace 变换求微分方程 $y''-3y'+2y=2e^{-t}$ 满足初始条件 $y(0)=2,\ y'(0)=-1$ 的解。}\vspace{4mm}
+\itemq{115.5}{七}{（6 分）设函数 $f(z)$ 在区域 $D$ 内解析，则 $f(z)$ 在区域 $D$ 内为常值的充分必要条件是 $\overline{f(z)}$ 在区域 $D$ 内解析。}\vspace{4mm}
+\newpage
+\pdfbookmark[0]{2022–2023 积分变换卷 · 12 月 18 日}{b4}\hypertarget{v4}{}
+\head{05\quad 2022–2023\quad {\normalsize 积分变换卷 · 12 月 18 日}}{一　选择题　/　每题 3 分}
+\itemq{55.8}{01}{设 $\displaystyle \frac{\overline{z}}{z} = a + ib$，则 $a^2 + b^2 = (\quad)$\par\vspace{2mm}\op{0.497}{A}{$0$}\op{0.497}{B}{$1$}\par\vspace{1.2mm}\op{0.497}{C}{$2$}\op{0.497}{D}{$10$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{55.8}{02}{不等式 $z\overline{z} + (2 + i)z + (2 - i)\overline{z} + 4 < 0$ 表示的平面点集为（\qquad）\par\vspace{2mm}\op{0.497}{A}{单连通有界区域}\op{0.497}{B}{多连通有界区域}\par\vspace{1.2mm}\op{0.497}{C}{单连通无界区域}\op{0.497}{D}{多连通无界区域}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{55.8}{03}{映射 $w = z i$ 将图形 $|z - 1| = 1$ 映为（\qquad）\par\vspace{2mm}\op{0.497}{A}{$|w - i| = 1$}\op{0.497}{B}{$|w + i| = 1$}\par\vspace{1.2mm}\op{0.497}{C}{$|w - 1| = 1$}\op{0.497}{D}{$|w + 1| = 1$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{55.8}{04}{设 $c$ 为 $-i$ 到 $i$ 的右半正向单位圆周, 则 $\displaystyle \int_{c} \frac{1}{z} \mathrm{d}z = (\quad)$\par\vspace{2mm}\op{0.497}{A}{$2\pi i$}\op{0.497}{B}{$\pi i$}\par\vspace{1.2mm}\op{0.497}{C}{$\pi$}\op{0.497}{D}{$2\pi$}\par\vspace{1.2mm}}\vspace{4mm}
+\newpage
+\head{05\quad 2022–2023\quad {\normalsize 积分变换卷 · 12 月 18 日}}{一　选择题　/　每题 3 分}
+\itemq{75.7}{05}{下列数项级数绝对收敛的是（\qquad）\par\vspace{2mm}\op{0.497}{A}{$\displaystyle \sum_{n=1}^{\infty}\frac{i^{n}}{n}$}\op{0.497}{B}{$\displaystyle \sum_{n=1}^{\infty}e^{in}$}\par\vspace{1.2mm}\op{0.497}{C}{$\displaystyle \sum_{n=1}^{\infty}\frac{(1+i)^{n}}{3^{n}}$}\op{0.497}{D}{$\displaystyle \sum_{n=1}^{\infty}\frac{\cos in}{2^{n}}$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{06}{设 $c$ 为正向圆周 $\left|z\right| = 1$，则 $\displaystyle \int_{c} \frac{e^z}{(z - 2)^3} \mathrm{d}z = (\quad)$\par\vspace{2mm}\op{0.497}{A}{$2\pi$}\op{0.497}{B}{$0$}\par\vspace{1.2mm}\op{0.497}{C}{$-2\pi i$}\op{0.497}{D}{$2\pi i$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{07}{若幂级数 $\displaystyle \sum_{n=0}^{\infty} c_n z^n$ 在 $z = 1 + 2i$ 处收敛，该级数在 $z = 1 - 2i$ 处的敛散性为（\qquad）\par\vspace{2mm}\op{0.497}{A}{绝对收敛}\op{0.497}{B}{条件收敛}\par\vspace{1.2mm}\op{0.497}{C}{发散}\op{0.497}{D}{不能确定}\par\vspace{1.2mm}}\vspace{4mm}
+\newpage
+\head{05\quad 2022–2023\quad {\normalsize 积分变换卷 · 12 月 18 日}}{一　选择题　/　每题 3 分}
+\itemq{75.7}{08}{$z = 1$ 是函数 $\displaystyle \frac{\sin(z - 1)}{(z - 1)^3}$ 的（\qquad）\par\vspace{2mm}\op{0.497}{A}{可去奇点}\op{0.497}{B}{本性奇点}\par\vspace{1.2mm}\op{0.497}{C}{二级极点}\op{0.497}{D}{三级极点}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{09}{设 $f(t)$ 的傅里叶变换是 $F(\omega)$，则 $f(-2t)$ 的傅里叶变换为（\qquad）\par\vspace{2mm}\op{0.497}{A}{$\displaystyle \frac{1}{2} F\left(\frac{\omega}{2}\right)$}\op{0.497}{B}{$\displaystyle \frac{1}{2} F\left(-\frac{\omega}{2}\right)$}\par\vspace{1.2mm}\op{0.497}{C}{$\displaystyle -\frac{1}{2} F\left(\frac{\omega}{2}\right)$}\op{0.497}{D}{$\displaystyle -\frac{1}{2} F\left(-\frac{\omega}{2}\right)$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{10}{积分 $\displaystyle \int_0^{+\infty} e^{-2t} \cos 3t \, dt$ 的值为（\qquad）\par\vspace{2mm}\op{0.497}{A}{$\displaystyle \frac{1}{13}$}\op{0.497}{B}{$\displaystyle \frac{2}{13}$}\par\vspace{1.2mm}\op{0.497}{C}{$\displaystyle \frac{3}{13}$}\op{0.497}{D}{$\displaystyle \frac{4}{13}$}\par\vspace{1.2mm}}\vspace{4mm}
+\newpage
+\head{05\quad 2022–2023\quad {\normalsize 积分变换卷 · 12 月 18 日}}{二　填空题　/　每题 3 分}
+\itemq{43.8}{01}{$\displaystyle \frac{|(2 + i)^{100}|}{|(2 - i)^{100}|} =$ \blank}\vspace{4mm}
+\itemq{43.8}{02}{函数 $f(z)=\cos z+i\sin z$ 在 $z=0$ 处的导数为 \blank}\vspace{4mm}
+\itemq{43.8}{03}{复数 $(1 - \sqrt{3} i)^{i} =$ \blank}\vspace{4mm}
+\itemq{43.8}{04}{设 $c$ 为包含1的正向简单闭曲线，积分 $\displaystyle \int_{c} \left[ \frac{1}{z - 1} + \frac{1}{(z - 1)^2} \right] \mathrm{d}z =$ \blank}\vspace{4mm}
+\itemq{43.8}{05}{已知 $f(z)=u+iv$ 是解析函数, 则 \blank 是 $v$ 的共轭调和函数}\vspace{4mm}
+\newpage
+\head{05\quad 2022–2023\quad {\normalsize 积分变换卷 · 12 月 18 日}}{二　填空题　/　每题 3 分}
+\itemq{43.8}{06}{级数 $\displaystyle \frac{e^{z^2}}{\sin z}$ 在 $\displaystyle z = \frac{\pi}{2}$ 处的泰勒展开式的收敛域是 \blank}\vspace{4mm}
+\itemq{43.8}{07}{函数 $\displaystyle \frac{e^z - 1}{z^5}$ 在 $z = 0$ 处的留数为 \blank}\vspace{4mm}
+\itemq{43.8}{08}{积分 $\displaystyle \int_{|z|=1} z^2 \sin \frac{1}{z} dz$ 的值为 \blank}\vspace{4mm}
+\itemq{43.8}{09}{函数 $\displaystyle F(\omega) = \frac{2}{(3 + i\omega)(5 + i\omega)}$ 的傅里叶逆变换为 \blank}\vspace{4mm}
+\itemq{43.8}{10}{函数 $\displaystyle F(s) = \frac{1}{s^2 + 1} e^{-s}$ 的拉普拉斯逆变换为 \blank}\vspace{4mm}
+\newpage
+\head{05\quad 2022–2023\quad {\normalsize 积分变换卷 · 12 月 18 日}}{解答题}
+\itemq{115.5}{三}{（10 分）计算积分 $\displaystyle \int_{C} \frac{1}{z^3(z - 2)} \mathrm{d}z$，其中 $C$ 为不经过0,2的简单闭曲线}\vspace{4mm}
+\itemq{115.5}{四}{（8 分）将 $\displaystyle f(z) = \frac{1}{(z - 2i)(z - i)}$ 在适当的圆环域内展成以 $i$ 为心的洛朗级数。}\vspace{4mm}
+\newpage
+\head{05\quad 2022–2023\quad {\normalsize 积分变换卷 · 12 月 18 日}}{解答题}
+\itemq{235.0}{五}{（8 分）计算下列函数的傅里叶变换.\par（1） $f(t) = t\delta (t - 2)$ ;\par（2） $f(t) = e^{-2it}\cos t$}\vspace{4mm}
+\newpage
+\head{05\quad 2022–2023\quad {\normalsize 积分变换卷 · 12 月 18 日}}{解答题}
+\itemq{115.5}{六}{（8 分）利用拉普拉斯变换求解微分方程组\par $\left\{ \begin{array}{l l} x ^ {\prime} + y ^ {\prime} = 1 \\ x ^ {\prime} - y ^ {\prime} = 0 \end{array} \right. \quad x (0) = 1, y (0) = 0$}\vspace{4mm}
+\itemq{115.5}{七}{（6 分）设曲线 $C$ 为以原点为心的正向上半单位圆周，证明 $\displaystyle \left|\int_{C}\frac{e^{z}}{z}\mathrm{d}z\right| \leq \pi e$}\vspace{4mm}
+\newpage
+\pdfbookmark[0]{2022–2023 复变函数卷 · 12 月 23 日}{b5}\hypertarget{v5}{}
+\head{06\quad 2022–2023\quad {\normalsize 复变函数卷 · 12 月 23 日}}{一　选择题　/　每题 3 分}
+{\small 原卷附式\quad $e^z=\sum_{n=0}^\infty z^n/n!$\qquad $\frac1{1-z}=\sum_{n=0}^\infty z^n$\par
+   $\sin z=\sum_{n=0}^\infty(-1)^n\frac{z^{2n+1}}{(2n+1)!}$\qquad $\cos z=\sum_{n=0}^\infty(-1)^n\frac{z^{2n}}{(2n)!}$}\par\bigskip
+\itemq{64.3}{01}{当 $\displaystyle z = \frac{1 + i}{1 - i}$ 时， $z^{2022} + z^{2023}$ 的值等于（\qquad）\par\vspace{2mm}\op{0.249}{A}{$1 + i$}\op{0.249}{B}{$1 - i$}\op{0.249}{C}{$-1 + i$}\op{0.249}{D}{$-1 - i$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{64.3}{02}{$\displaystyle \lim_{z\to z_0}\frac{\mathrm{Im}(z) - \mathrm{Im}(z_0)}{z - z_0}$ 等于（\qquad）\par\vspace{2mm}\op{0.249}{A}{$i$}\op{0.249}{B}{$-i$}\op{0.249}{C}{$0$}\op{0.249}{D}{不存在}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{64.3}{03}{若函数 $f(z) = x^{2} + 2xy - y^{2} + i(y^{2} + axy - x^{2})$ 在复平面内处处解析, 那么实常数 $a =$ （\qquad）\par\vspace{2mm}\op{0.249}{A}{$-2$}\op{0.249}{B}{$0$}\op{0.249}{C}{$1$}\op{0.249}{D}{$2$}\par\vspace{1.2mm}}\vspace{4mm}
+\newpage
+\head{06\quad 2022–2023\quad {\normalsize 复变函数卷 · 12 月 23 日}}{一　选择题　/　每题 3 分}
+\itemq{75.7}{04}{设 $\displaystyle f(z)=\oint_{|\xi|=2}\frac{e^{\xi}}{\xi-z}\mathrm{d}\xi$，其中 $\left|z\right|\neq2$，则 $\displaystyle f'(-\frac{\pi i}{2})=$ （\qquad）\par\vspace{2mm}\op{0.249}{A}{$2\pi$}\op{0.249}{B}{$2\pi i$}\op{0.249}{C}{$-2\pi$}\op{0.249}{D}{$-2\pi i$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{05}{下列级数中，绝对收敛的级数为（\qquad）\par\vspace{2mm}\op{0.497}{A}{$\displaystyle \sum_{n=2}^{\infty} \frac{i^n}{\ln n}$}\op{0.497}{B}{$\displaystyle \sum_{n=1}^{\infty} \left[ \frac{i^n}{3^n} + \frac{1}{2^n} \right]$}\par\vspace{1.2mm}\op{0.497}{C}{$\displaystyle \sum_{n=2}^{\infty} \frac{\cos in}{2^n}$}\op{0.497}{D}{$\displaystyle \sum_{n=1}^{\infty} \left[ \frac{(-1)^n}{n} + \frac{i}{2^n} \right]$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{06}{下列结论正确的是（\qquad）\par\vspace{2mm}\op{0.995}{A}{如果函数 $f(z)$ 在 $z_0$ 点可导，则 $f(z)$ 在 $z_0$ 点一定解析；}\par\vspace{1.2mm}\op{0.995}{B}{如果函数 $\displaystyle \oint_{C} f(z) dz = 0$，则函数 $f(z)$ 在 C 所围成的区域一定解析；}\par\vspace{1.2mm}\op{0.995}{C}{如果 $f(z)$ 在 $C$ 所围成的区域内解析, 则 $\displaystyle \oint_{C} f(z) \mathrm{d} z = 0$ ;}\par\vspace{1.2mm}\op{0.995}{D}{函数 $f(z) = u(x, y) + iv(x, y)$ 在区域内解析的充分必要条件是 $u(x, y)$，$v(x,y)$ 在该区域内均为调和函数。}\par\vspace{1.2mm}}\vspace{4mm}
+\newpage
+\head{06\quad 2022–2023\quad {\normalsize 复变函数卷 · 12 月 23 日}}{解答题}
+\itemq{115.5}{二·1}{（5 分）若 $(1 + \sqrt{3} i)^n = (1 - \sqrt{3} i)^n$，试求 $n$ 的值。}\vspace{4mm}
+\itemq{115.5}{二·2}{（5 分）复数 $z$ 满足 $z + z^{-1} = 2\cos \theta$ （ $z \neq 0$， $\theta$ 为 $z$ 的辐角），计算 $z^n + z^{-n}$。}\vspace{4mm}
+\newpage
+\head{06\quad 2022–2023\quad {\normalsize 复变函数卷 · 12 月 23 日}}{解答题}
+\itemq{115.5}{二·3}{（5 分）已知 $u + v = x^{2} - y^{2}$，求解析函数 $f(z) = u + iv$。}\vspace{4mm}
+\itemq{115.5}{二·4}{（5 分）计算复积分 $\displaystyle \oint_{|z|=4} \frac{z}{(2z+1)(z-2)} dz$。}\vspace{4mm}
+\newpage
+\head{06\quad 2022–2023\quad {\normalsize 复变函数卷 · 12 月 23 日}}{解答题}
+\itemq{115.5}{二·5}{（5 分）已知 $a, b$ 均大于0，求幂级数 $\displaystyle f(z) = \sum_{n=1}^{\infty} \left( \frac{z^n}{a^n - ib^n} \right)$ 的收敛半径。}\vspace{4mm}
+\itemq{115.5}{二·6}{（5 分）将 $\displaystyle f(z) = \frac{z}{(1 + z^2)^2}$ 展开为 $z$ 的幂级数，并指出收敛区域。}\vspace{4mm}
+\newpage
+\head{06\quad 2022–2023\quad {\normalsize 复变函数卷 · 12 月 23 日}}{解答题}
+\itemq{115.5}{三}{将函数 $\displaystyle f(z) = \frac{z + 1}{z^2 (z - 1)}$ 在指定圆环域内展开成洛朗级数。（10 分） 1. $0 <   |z| <   1;$ 2. $1 < |z| < +\infty$。}\vspace{4mm}
+\itemq{115.5}{四}{计算积分 $\displaystyle I = \oint_{C} \frac{e^{z}}{z(z + 1)(z - 2)} \mathrm{d}z$， $C$ 为正向圆周： $|z| = r (r \neq 1, 2)$。（12 分）}\vspace{4mm}
+\newpage
+\head{06\quad 2022–2023\quad {\normalsize 复变函数卷 · 12 月 23 日}}{解答题}
+\itemq{115.5}{五·1}{（10 分）计算积分 $\displaystyle \int_0^\pi \frac{1}{1 + 2\sin^2x}\mathrm{d}x;$}\vspace{4mm}
+\itemq{115.5}{五·2}{（10 分）计算积分 $\displaystyle \int_{0}^{+\infty}\frac{x\sin\beta x}{\left(x^{2} + b^{2}\right)^{2}}\mathrm{d}x,\beta >0,b > 0;$}\vspace{4mm}
+\newpage
+\head{06\quad 2022–2023\quad {\normalsize 复变函数卷 · 12 月 23 日}}{解答题}
+\itemq{235.0}{五·3}{（10 分）计算积分 $\displaystyle \int_{-\infty}^{+\infty}\frac{x^2 - x + 2}{x^4 + 10x^2 + 9}\mathrm{d}x$}\vspace{4mm}
+\newpage
+\pdfbookmark[0]{2023–2024 第一学期 A 卷}{b6}\hypertarget{v6}{}
+\head{07\quad 2023–2024\quad {\normalsize 第一学期 A 卷}}{一　选择题　/　每题 3 分}
+\itemq{75.7}{01}{不等式 $\displaystyle \left|\frac{z-i}{1-iz}\right|<2$ 表示的平面点集为（\qquad）\par\vspace{2mm}\op{0.497}{A}{单连通有界区域}\op{0.497}{B}{多连通有界区域}\par\vspace{1.2mm}\op{0.497}{C}{单连通无界区域}\op{0.497}{D}{多连通无界区域}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{02}{映射 $\displaystyle w = \frac{1}{z}$ 将图形 $|z - 1| = 1$ 映为（\qquad）\par\vspace{2mm}\op{0.497}{A}{Re w = - $\displaystyle \frac{1}{2}$}\op{0.497}{B}{Re w = $\displaystyle \frac{1}{2}$}\par\vspace{1.2mm}\op{0.497}{C}{Im w = $\displaystyle \frac{1}{2}$}\op{0.497}{D}{Im w = - $\displaystyle \frac{1}{2}$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{03}{下列选项中正确的是（\qquad）\par\vspace{2mm}\op{0.497}{A}{$\ln z$ 仅在 z=0 处不可导}\op{0.497}{B}{$f(z)=\overline{z}$ 处处连续，无处可导}\par\vspace{1.2mm}\op{0.497}{C}{$\displaystyle \lim_{z\to\infty}\frac{1-\cos z}{z^{4}}=0$}\op{0.497}{D}{$\displaystyle \int_{0}^{2\pi}e^{i\theta}d\theta=2\pi e^{i\xi},\xi\in[0,2\pi]$}\par\vspace{1.2mm}}\vspace{4mm}
+\newpage
+\head{07\quad 2023–2024\quad {\normalsize 第一学期 A 卷}}{一　选择题　/　每题 3 分}
+\itemq{88.0}{04}{下列陈述中正确的是( )\par （1）$f(z)$ 在区域 D 内可导，则 $f(z)$ 在 D 内解析\par （2）$f(z)$ 在 $z_{0}$ 点可导，则 $f(z)$ 在 $z_{0}$ 点解析\par （3）$f(z)$ 在区域 D 内可导，则 $f(z)$ 在 D 内不一定存在二阶导数\par （4）$f(z)$ 在 $z_{0}$ 点解析，则 $f(z)$ 在 $z_{0}$ 点的某邻域内解析（\qquad）\par\vspace{2mm}\op{0.249}{A}{(1) (3)}\op{0.249}{B}{(3) (4)}\op{0.249}{C}{(1) (4)}\op{0.249}{D}{(1) (3) (4)}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{52.0}{05}{已知 $f(z)=u+iv, \overline{f(z)}$ 是解析函数，则下述论断错误的是（\qquad）\par\vspace{2mm}\op{0.497}{A}{u 是 v 的共轭调和函数}\op{0.497}{B}{-v 是 u 的共轭调和函数}\par\vspace{1.2mm}\op{0.497}{C}{u 是 -v 的共轭调和函数}\op{0.497}{D}{-u 是 -v 的共轭调和函数}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{87.0}{06}{下列选项中正确的是（\qquad）\par\vspace{2mm}\op{0.995}{A}{若 $z_{0}$ 是函数 $f(z)$ 的奇点，则 $f(z)$ 在点 $z_{0}$ 不可导}\par\vspace{1.2mm}\op{0.995}{B}{若 $f(z)$ 与 $\overline{f(z)}$ 在 D 内解析，则 $f(z)$ 在 D 内是一常数}\par\vspace{1.2mm}\op{0.995}{C}{若 $\displaystyle \oint_{C} f(z) dz = 0$，则 $f(z)$ 在 C 内无奇点}\par\vspace{1.2mm}\op{0.995}{D}{若 $f(z)$ 在 $0 < |z| < 1$ 内解析，且沿任何圆周 $|z| = r (0 < r < 1)$ 的积分等于零，则 $f(z)$ 在 $z = 0$ 处解析}\par\vspace{1.2mm}}\vspace{4mm}
+\newpage
+\head{07\quad 2023–2024\quad {\normalsize 第一学期 A 卷}}{一　选择题　/　每题 3 分}
+\itemq{55.8}{07}{若幂级数 $\displaystyle \sum_{n=0}^{\infty} c_n (z + i)^n$ 在 $z = i$ 处收敛，该级数在 $\displaystyle z = \frac{3}{2}$ 处的敛散性为（\qquad）\par\vspace{2mm}\op{0.497}{A}{绝对收敛}\op{0.497}{B}{条件收敛}\par\vspace{1.2mm}\op{0.497}{C}{发散}\op{0.497}{D}{不能确定}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{55.8}{08}{$z = 0$ 是函数 $\displaystyle \frac{1}{e^z - 1} -\frac{1}{z}$ 的（\qquad）\par\vspace{2mm}\op{0.497}{A}{可去奇点}\op{0.497}{B}{二级极点}\par\vspace{1.2mm}\op{0.497}{C}{一级极点}\op{0.497}{D}{本性奇点}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{55.8}{09}{$f(t)$ 的傅里叶变换是 $\displaystyle F(\omega), \lim_{t \to +\infty} \int_{-\infty}^{t} f(\tau) \mathrm{d}\tau = 0,$ 则 $\displaystyle \int_{-\infty}^{-\frac{t}{2}} f(\tau) \mathrm{d}\tau$ 的傅里叶变换为（\qquad）\par\vspace{2mm}\op{0.497}{A}{$\displaystyle \frac{iF(2\omega)}{\omega}$}\op{0.497}{B}{$\displaystyle \frac{F(-2\omega)}{i\omega}$}\par\vspace{1.2mm}\op{0.497}{C}{$\displaystyle \frac{iF(-2\omega)}{\omega}$}\op{0.497}{D}{$\displaystyle \frac{iF(-\frac{\omega}{2})}{\omega}$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{55.8}{10}{积分 $\displaystyle \int_0^{+\infty}te^{-2t}\sin 3tdt$ 的值为（\qquad）\par\vspace{2mm}\op{0.497}{A}{$\displaystyle -\frac{12}{169}$}\op{0.497}{B}{$\displaystyle \frac{12}{169}$}\par\vspace{1.2mm}\op{0.497}{C}{$\displaystyle -\frac{12}{13}$}\op{0.497}{D}{$\displaystyle \frac{12}{13}$}\par\vspace{1.2mm}}\vspace{4mm}
+\newpage
+\head{07\quad 2023–2024\quad {\normalsize 第一学期 A 卷}}{二　填空题　/　每题 3 分}
+\itemq{43.8}{01}{$\displaystyle \left|\frac{(1+zi)^{n}}{(1-\bar z i)^{n}}\right|=$ \blank，其中 $z \neq i, n$ 为正整数}\vspace{4mm}
+\itemq{43.8}{02}{$f(z)=e^{x^{2}-y^{2}}[\cos(2xy)+i\sin(2xy)]$，则 $f'(1)=$ \blank}\vspace{4mm}
+\itemq{43.8}{03}{复数 $(1 - i)^{1 + i} =$ \blank}\vspace{4mm}
+\itemq{43.8}{04}{$C$ 为正向椭圆周 $\displaystyle \frac{x^2}{4} +\frac{y^2}{9} = 1,f(z) = \overline{e^{\overline{z}}}$ 则 $\displaystyle \int_{C}f(z)\mathrm{d}z = $ \blank}\vspace{4mm}
+\itemq{43.8}{05}{数项级数 $\displaystyle \sum_{n=1}^{\infty} \frac{\cos in}{2^n}$ 的敛散性为 \blank}\vspace{4mm}
+\newpage
+\head{07\quad 2023–2024\quad {\normalsize 第一学期 A 卷}}{二　填空题　/　每题 3 分}
+\itemq{43.8}{06}{设 $\displaystyle f(z) = \sum_{n=0}^{\infty} c_n z^n$，其收敛半径为 $R, C$ 为正向闭曲线 $\displaystyle |z| = \frac{R}{2}$，则 $\displaystyle \int_C f(z) \mathrm{d}z =$ \blank}\vspace{4mm}
+\itemq{43.8}{07}{级数 $\displaystyle \frac{e^z}{\cos z}$ 在 $\displaystyle z = \frac{\pi}{3}$ 处的泰勒展开式的收敛半径是 \blank}\vspace{4mm}
+\itemq{43.8}{08}{积分 $\displaystyle \oint_{|z|=1}\frac{1}{\sin z}dz$ 的值为 \blank}\vspace{4mm}
+\itemq{43.8}{09}{函数 $f(t)=tu(t)e^{-\beta t}$ 的傅里叶变换为 \blank}\vspace{4mm}
+\itemq{43.8}{10}{函数 $\displaystyle F(s) = \frac{e^{-2s}}{(s + 1)^2 + 1}$ 的拉普拉斯逆变换为 \blank}\vspace{4mm}
+\newpage
+\head{07\quad 2023–2024\quad {\normalsize 第一学期 A 卷}}{解答题}
+\itemq{115.5}{三}{（8 分）计算积分 $\displaystyle \oint_{C} \frac{e^{2z}}{z^2(z - 1)} \mathrm{d}z$，其中 $C$ 为不经过0，1的正向简单闭曲线}\vspace{4mm}
+\itemq{115.5}{四}{（10 分）将 $\displaystyle f(z) = \frac{1}{z^2(z - 3)^2}$ 在适当的圆环域内展开为 $z$ 的洛朗级数}\vspace{4mm}
+\newpage
+\head{07\quad 2023–2024\quad {\normalsize 第一学期 A 卷}}{解答题}
+\itemq{235.0}{五}{（6 分）\par（1）求函数 $F(\omega) = \cos \omega$ 的傅里叶逆变换；\par（2）求函数 $f(t) = \delta (t - 2)e^{2it}$ 的傅里叶变换}\vspace{4mm}
+\newpage
+\head{07\quad 2023–2024\quad {\normalsize 第一学期 A 卷}}{解答题}
+\itemq{115.5}{六}{（10 分）利用拉普拉斯变换求解微分方程组\par $\left\{ \begin{array}{l} x ^ {\prime \prime} - y ^ {\prime \prime} + 5 x ^ {\prime} = 0 \\ x ^ {\prime} - y - 3 x = 1 \end{array},\quad x (0) = y (0) = y ^ {\prime} (0) = 0, x ^ {\prime} (0) = 1. \right.$}\vspace{4mm}
+\itemq{115.5}{七}{（6 分）设 $f(z)$ 在 $|z| < R(R > 1)$ 内解析，且 $f(0) = 1$， $f'(0) = 2$\par（1）计算积分 $\displaystyle \oint_{|z|=1} \frac{(z+1)^2 f(z)}{z^2} dz$ ;\par（2）证明 $\displaystyle \int_0^{2\pi}\cos^2\frac{\theta}{2} f(e^{i\theta})\mathrm{d}\theta = 2\pi$。}\vspace{4mm}
+\newpage
+\pdfbookmark[0]{2024–2025 第一学期 A 卷}{b7}\hypertarget{v7}{}
+\head{08\quad 2024–2025\quad {\normalsize 第一学期 A 卷}}{一　选择题　/　每题 3 分}
+\itemq{45.0}{01}{关于 $i^{i}$，下列说法正确的是（\qquad）\par\vspace{2mm}\op{0.497}{A}{$\displaystyle \arg i^{i} = e^{-\frac{\pi}{2}}$}\op{0.497}{B}{$|i^{i}| = 1$}\par\vspace{1.2mm}\op{0.497}{C}{$i^{i}$ 是实数}\op{0.497}{D}{$\sin(i^{i}) < 0$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{45.0}{02}{下述集合不是单连通区域的是（\qquad）\par\vspace{2mm}\op{0.497}{A}{$\mathrm{Re}(z^{2}) < 1$}\op{0.497}{B}{$|z - 1| > 4$}\par\vspace{1.2mm}\op{0.497}{C}{$\mathrm{Im}(z) < 0$}\op{0.497}{D}{$1 < \arg z < 2$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{55.0}{03}{函数 $f(z)=u+iv$ 在区域D内解析，则 $au+bv=c(a,b,c$ 为不全为零的实常数 $)$ 是 $f(z)$ 为常数的（\qquad）\par\vspace{2mm}\op{0.497}{A}{充分条件}\op{0.497}{B}{必要条件}\par\vspace{1.2mm}\op{0.497}{C}{充要条件}\op{0.497}{D}{既非充分也非必要}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{77.0}{04}{下列结论正确的是（\qquad）\par\vspace{2mm}\op{0.995}{A}{如果函数 $f(z)$ 在 $z_{0}$ 可导，则 $f(z)$ 在 $z_{0}$ 一定解析}\par\vspace{1.2mm}\op{0.995}{B}{$f(z)=x^{3}+3yi$，则 $f(z)$ 在整个复平面上都不解析}\par\vspace{1.2mm}\op{0.995}{C}{若 $\displaystyle \int_{C}f(z)\mathrm{d}z=0$，则 $f(z)$ 在曲线C围成的区域内一定解析}\par\vspace{1.2mm}\op{0.995}{D}{函数 $f(z) = u(x,y) + \mathrm{i}v(x,y)$ 在区域 $D$ 内解析的充要条件是 $u(x,y)$ 和 $v(x,y)$ 均为调和函数}\par\vspace{1.2mm}}\vspace{4mm}
+\newpage
+\head{08\quad 2024–2025\quad {\normalsize 第一学期 A 卷}}{一　选择题　/　每题 3 分}
+\itemq{75.7}{05}{$\displaystyle \int_{C}\frac{\mathrm{e}^{\cos z}}{z}\mathrm{d}z = (\quad)$，其中 $C:|z| = 1$\par\vspace{2mm}\op{0.497}{A}{$2\pi \mathrm{i}$}\op{0.497}{B}{$1$}\par\vspace{1.2mm}\op{0.497}{C}{$0$}\op{0.497}{D}{$2\pi \mathrm{ei}$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{06}{$z = 0$ 是函数 $\displaystyle f(z) = \frac{(e^z - 1)\sin z}{z^3}$ 的（\qquad）级极点\par\vspace{2mm}\op{0.249}{A}{$0$}\op{0.249}{B}{$1$}\op{0.249}{C}{$2$}\op{0.249}{D}{$3$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{07}{下列说法错误的是（\qquad）\par\vspace{2mm}\op{0.497}{A}{幂级数的和函数在它的收敛圆内解析}\op{0.497}{B}{解析函数的导函数仍为解析函数}\par\vspace{1.2mm}\op{0.497}{C}{在收敛圆内，幂级数绝对收敛}\op{0.497}{D}{在收敛圆上，幂级数条件收敛}\par\vspace{1.2mm}}\vspace{4mm}
+\newpage
+\head{08\quad 2024–2025\quad {\normalsize 第一学期 A 卷}}{一　选择题　/　每题 3 分}
+\itemq{75.7}{08}{级数 $\displaystyle \sum_{n=1}^{\infty} \frac{2^n}{(z-3)^n} + \sum_{n=0}^{\infty} (-1)^n \left(1 - \frac{z}{3}\right)^n$ 的收敛域是（\qquad）\par\vspace{2mm}\op{0.497}{A}{$|z-3| < 2$}\op{0.497}{B}{$2 < |z-3| < 3$}\par\vspace{1.2mm}\op{0.497}{C}{$0 < |z-3| < 3$}\op{0.497}{D}{$|z-3| > 3$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{09}{对于函数 $f(t) = \mathrm{e}^{\mathrm{i}\omega_0(t - \tau)}$，其傅里叶变换为（\qquad）\par\vspace{2mm}\op{0.497}{A}{$2\pi\delta(\omega - \omega_0)$}\op{0.497}{B}{$2\pi\delta(\omega)\mathrm{e}^{-\mathrm{i}\omega_0\tau}$}\par\vspace{1.2mm}\op{0.497}{C}{$2\pi\delta(\omega - \omega_0)\mathrm{e}^{\mathrm{i}\omega_0\tau}$}\op{0.497}{D}{$2\pi\delta(\omega - \omega_0)\mathrm{e}^{-\mathrm{i}\omega_0\tau}$}\par\vspace{1.2mm}}\vspace{4mm}
+\itemq{75.7}{10}{函数 $\delta(5t - 5)$ 的拉普拉斯变换为（\qquad）\par\vspace{2mm}\op{0.497}{A}{$e^{-s}$}\op{0.497}{B}{$\displaystyle \frac{1}{5} e^{-s}$}\par\vspace{1.2mm}\op{0.497}{C}{$1$}\op{0.497}{D}{$\displaystyle \frac{1}{5}$}\par\vspace{1.2mm}}\vspace{4mm}
+\newpage
+\head{08\quad 2024–2025\quad {\normalsize 第一学期 A 卷}}{解答题}
+\itemq{75.7}{二·1}{（4 分）已知 $f(z)=ay^{3}-3x^{2}y+i(x^{3}+bxy^{2})$ 在整个复平面上解析，求 $a,b$ 的值}\vspace{4mm}
+\itemq{75.7}{二·2}{（4 分）已知复数 $z_{0}$ 满足 $\displaystyle \arg(z_{0}+2)=\frac{\pi}{3},\quad\arg(z_{0}-2)=\frac{5\pi}{6}$，求 $z_{0}$ 的值}\vspace{4mm}
+\itemq{75.7}{二·3}{（4 分）求方程 $z^{100} = (z - \mathrm{i})^{100}$ 的解}\vspace{4mm}
+\newpage
+\head{08\quad 2024–2025\quad {\normalsize 第一学期 A 卷}}{解答题}
+\itemq{75.7}{三·1}{（5 分）计算积分 $\displaystyle \int_{C} \frac{\mathrm{e}^{z}}{(z - 1)(z + 1)} \mathrm{d}z$，其中 $C: |z| = 3$。}\vspace{4mm}
+\itemq{75.7}{三·2}{（5 分）计算积分 $\displaystyle \int_{C}\frac{e^{z}}{z^{2}(z-4)}dz$，其中C: $|z|=3$。}\vspace{4mm}
+\itemq{75.7}{三·3}{（5 分）求 $\displaystyle \mathrm{Res}\left(\frac{\sin z}{z^{2}(1-\mathrm{e}^{z})},0\right).$}\vspace{4mm}
+\newpage
+\head{08\quad 2024–2025\quad {\normalsize 第一学期 A 卷}}{解答题}
+\itemq{115.5}{四·1}{（5 分）求 $\displaystyle F(z)=\int_{0}^{z}e^{\zeta^{2}}d\zeta$ 在 $z=0$ 处的泰勒展式}\vspace{4mm}
+\itemq{115.5}{四·2}{（10 分）求函数 $\displaystyle f(z) = \frac{1}{z^2 (z - 1)}$ 在如下区域的洛朗展式\par （1）$0<|z-1|<1$；\qquad（2）$|z|>1$。}\vspace{4mm}
+\newpage
+\head{08\quad 2024–2025\quad {\normalsize 第一学期 A 卷}}{解答题}
+\itemq{115.5}{五·1}{（5 分）若 $f(t) = \delta (3 - t) + \mathrm{sgn}(t)$，计算 $\mathcal{F}[f(t)]$。（已知： $\displaystyle \mathcal{F}[u(t)] = \frac{1}{i\omega} +\pi \delta (\omega)$）}\vspace{4mm}
+\itemq{115.5}{五·2}{（5 分）已知 $\displaystyle F(s)=\frac{1}{(s^{2}+4)^{2}}$，求其拉氏逆变换}\vspace{4mm}
+\newpage
+\head{08\quad 2024–2025\quad {\normalsize 第一学期 A 卷}}{解答题}
+\itemq{115.5}{六}{（8 分）求函数 $f(t)=\mathrm{e}^{-|t|}\cos t$ 傅里叶变换，并证明积分 $\displaystyle \int_ {0} ^ {+ \infty} \frac {\omega^ {2} + 2}{\omega^ {4} + 4} \cos (\omega t) \mathrm{d} \omega = \frac {\pi}{2} \mathrm{e} ^ {- | t |} \cos t$}\vspace{4mm}
+\itemq{115.5}{七}{（10 分）利用 Laplace 变换求解下述方程组的解， $\left\{ \begin{array}{l} x ^ {\prime} + x - y = \mathrm{e} ^ {t}, \\ 3 x + y ^ {\prime} - 2 y = 2 \mathrm{e} ^ {t}, \end{array} \right. x (0) = y (0) = 1.$}\vspace{4mm}
+\newpage
+\end{document}

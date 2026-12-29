@@ -1,0 +1,3484 @@
+[
+    {
+        "type": "text",
+        "text": "Topic 4 Notes Jeremy Orloff",
+        "text_level": 1,
+        "bbox": [
+            398,
+            89,
+            539,
+            126
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "4 Cauchy's integral formula",
+        "text_level": 2,
+        "bbox": [
+            111,
+            157,
+            416,
+            176
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "4.1 Introduction",
+        "text_level": 2,
+        "bbox": [
+            112,
+            196,
+            269,
+            214
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Cauchy's theorem is a big theorem which we will use almost daily from here on out. Right away it will reveal a number of interesting and useful properties of analytic functions. More will follow as the course progresses.",
+        "bbox": [
+            111,
+            229,
+            825,
+            281
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "If you learn just one theorem this week it should be Cauchy's integral formula!",
+        "bbox": [
+            179,
+            287,
+            751,
+            304
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "We start with a statement of the theorem for functions. After some examples, we'll give a generalization to all derivatives of a function. After some more examples we will prove the theorems. After that we will see some remarkable consequences that follow fairly directly from the Cauchy's formula.",
+        "bbox": [
+            111,
+            311,
+            826,
+            378
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "4.2 Cauchy's integral for functions",
+        "text_level": 2,
+        "bbox": [
+            112,
+            404,
+            421,
+            422
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Theorem 4.1. (Cauchy's integral formula) Suppose $C$ is a simple closed curve and the function $f(z)$ is analytic on a region containing $C$ and its interior. We assume $C$ is oriented counterclockwise. Then for any $z_0$ inside $C$ :",
+        "bbox": [
+            111,
+            436,
+            825,
+            489
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\boxed {f (z _ {0}) = \\frac {1}{2 \\pi i} \\int_ {C} \\frac {f (z)}{z - z _ {0}} d z}\\tag{1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            366,
+            489,
+            571,
+            529
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/7777957486a5fa3e31d6546349e7222590ab28230b03c610a4392b2acaf17aa7.jpg",
+        "image_caption": [
+            "Cauchy's integral formula: simple closed curve $C$ , $f(z)$ analytic on and inside $C$ ."
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            341,
+            542,
+            589,
+            708
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "This is remarkable: it says that knowing the values of $f$ on the boundary curve $C$ means we know everything about $f$ inside $C!!$ . This is probably unlike anything you've encountered with functions of real variables.",
+        "bbox": [
+            111,
+            739,
+            825,
+            790
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Aside 1. With a slight change of notation (z becomes w and $z_{0}$ becomes z) we often write the formula as \\_\\_\\_\\_",
+        "bbox": [
+            112,
+            797,
+            823,
+            829
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\boxed {f (z) = \\frac {1}{2 \\pi i} \\int_ {C} \\frac {f (w)}{w - z} d w}\\tag{2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            367,
+            827,
+            570,
+            867
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Aside 2. We're not being entirely fair to functions of real variables. We will see that for $f = u + iv$ the real and imaginary parts u and v have many similar remarkable properties. u and v are called conjugate harmonic functions.",
+        "bbox": [
+            112,
+            881,
+            825,
+            897
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "1",
+        "bbox": [
+            464,
+            926,
+            473,
+            939
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            109,
+            92,
+            826,
+            127
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "4.2.1 Examples",
+        "text_level": 2,
+        "bbox": [
+            112,
+            152,
+            248,
+            169
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Example 4.2. Compute $\\int_{c} \\frac{\\mathrm{e}^{z^2}}{z - 2} dz$ , where $C$ is the curve shown.",
+        "bbox": [
+            111,
+            181,
+            589,
+            220
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/677bd5366eb39e7dd7d79eec0184f713a6e46f4a60d6aab9259d7fcd85ad5717.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            325,
+            231,
+            598,
+            348
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Solution: Let $f(z) = \\mathrm{e}^{z^2}$ . $f(z)$ is entire. Since $C$ is a simple closed curve (counterclockwise) and $z = 2$ is inside $C$ , Cauchy's integral formula says that the integral is $2\\pi if(2) = 2\\pi ie^4$ .",
+        "bbox": [
+            111,
+            361,
+            825,
+            396
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Example 4.3. Do the same integral as the previous example with C the curve shown.",
+        "bbox": [
+            111,
+            402,
+            727,
+            419
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/7f2fe7e572346813ec87cc1514b755b24dae5d678eb89f29d66cca0f038948a6.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            325,
+            430,
+            598,
+            546
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Solution: Since $f(z) = \\mathrm{e}^{z^2} / (z - 2)$ is analytic on and inside $C$ , Cauchy's theorem says that the integral is 0.",
+        "bbox": [
+            111,
+            560,
+            825,
+            594
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Example 4.4. Do the same integral as the previous examples with C the curve shown.",
+        "bbox": [
+            111,
+            601,
+            733,
+            618
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/a28eb9d4a5a42d51b839ddaf140d78997ae29f84d7638f4c394d52e3b4314e5c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            325,
+            628,
+            598,
+            763
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Solution: This one is trickier. Let $f(z) = \\mathrm{e}^{z^2}$ . The curve $C$ goes around 2 twice in the clockwise direction, so we break $C$ into $C_1 + C_2$ as shown in the next figure.",
+        "bbox": [
+            111,
+            776,
+            825,
+            811
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "4",
+        "bbox": [
+            112,
+            47,
+            129,
+            61
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "CAUCHY'S INTEGRAL FORMULA",
+        "bbox": [
+            140,
+            47,
+            403,
+            61
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "2",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/00658ab253a239b075e9fa3436a0f539fb25def36daa0be2973d42c3d1b25e4c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            326,
+            97,
+            599,
+            231
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "These are both simple closed curves, so we can apply the Cauchy integral formula to each separately. (The negative signs are because they go clockwise around $z = 2$ .)",
+        "bbox": [
+            111,
+            244,
+            823,
+            279
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C} \\frac {f (z)}{z - 2} d z = \\int_ {C _ {1}} \\frac {f (z)}{z - 2} d z + \\int_ {C _ {2}} \\frac {f (z)}{z - 2} d z = - 2 \\pi i f (2) - 2 \\pi i f (2) = - 4 \\pi i f (2).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            171,
+            284,
+            763,
+            321
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "4.3 Cauchy's integral formula for derivatives",
+        "text_level": 2,
+        "bbox": [
+            111,
+            344,
+            508,
+            362
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Cauchy's integral formula is worth repeating several times. So, now we give it for all derivatives $f^{(n)}(z)$ of $f$ . This will include the formula for functions as a special case.",
+        "bbox": [
+            111,
+            377,
+            823,
+            412
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Theorem 4.5. Cauchy's integral formula for derivatives. If $f(z)$ and $C$ satisfy the same hypotheses as for Cauchy's integral formula then, for all $z$ inside $C$ we have",
+        "bbox": [
+            111,
+            417,
+            825,
+            450
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf ^ {(n)} (z) = \\frac {n !}{2 \\pi i} \\int_ {C} \\frac {f (w)}{(w - z) ^ {n + 1}} d w, \\quad n = 0, 1, 2, \\ldots\\tag{3}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            284,
+            457,
+            651,
+            492
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "where, C is a simple closed curve, oriented counterclockwise, z is inside C and $f(w)$ is analytic on and inside C.",
+        "bbox": [
+            111,
+            497,
+            825,
+            530
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Example 4.6. Evaluate $I = \\int_{C} \\frac{\\mathrm{e}^{2z}}{z^4} dz$ where $C: |z| = 1$ .",
+        "bbox": [
+            112,
+            532,
+            570,
+            568
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Solution: With Cauchy's formula for derivatives this is easy. Let $f(z) = \\mathrm{e}^{2z}$ . Then,",
+        "bbox": [
+            111,
+            573,
+            710,
+            590
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\nI = \\int_ {C} {\\frac {f (z)}{z ^ {4}}} d z = \\frac {2 \\pi i}{3 !} f ^ {\\prime \\prime \\prime} (0) = \\frac {8}{3} \\pi i.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            331,
+            595,
+            606,
+            631
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Example 4.7. Now Let C be the contour shown below and evaluate the same integral as in the previous example.",
+        "bbox": [
+            111,
+            642,
+            825,
+            676
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/e1cd0600633e872f64313c5a94f89c807b87bd3446523ab027809505937048b3.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            320,
+            689,
+            617,
+            859
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Solution: Again this is easy: the integral is the same as the previous example, i.e. $I = \\frac{8}{3}\\pi i$ .",
+        "bbox": [
+            112,
+            878,
+            767,
+            909
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "CAUCHY'S INTEGRAL FORMULA",
+        "bbox": [
+            138,
+            47,
+            403,
+            61
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "3",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "4.3.1 Another approach to some basic examples",
+        "text_level": 2,
+        "bbox": [
+            111,
+            93,
+            493,
+            109
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Suppose C is a simple closed curve around 0. We have seen that",
+        "bbox": [
+            111,
+            125,
+            578,
+            142
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C} \\frac {1}{z} d z = 2 \\pi i.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            410,
+            152,
+            527,
+            189
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "The Cauchy integral formula gives the same result. That is, let $f(z) = 1$ , then the formula says",
+        "bbox": [
+            111,
+            199,
+            794,
+            215
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n{\\frac {1}{2 \\pi i}} \\int_ {C} {\\frac {f (z)}{z - 0}} d z = f (0) = 1.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            359,
+            227,
+            578,
+            263
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Likewise Cauchy's formula for derivatives shows",
+        "bbox": [
+            111,
+            273,
+            470,
+            290
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C} \\frac {1}{(z) ^ {n}} d z = \\int_ {C} \\frac {f (z)}{z ^ {n + 1}} d z = f ^ {(n)} (0) = 0, \\quad \\text { for   integers } n > 1.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            241,
+            301,
+            692,
+            338
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "4.3.2 More examples",
+        "text_level": 2,
+        "bbox": [
+            111,
+            361,
+            290,
+            377
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Example 4.8. Compute $\\int_{C} \\frac{\\cos(z)}{z(z^2 + 8)} dz$ over the contour shown.",
+        "bbox": [
+            111,
+            390,
+            620,
+            426
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/993815ae340e6dbd99a892bdb2d62a942f719cba75207faa0add9e4563dbf9a9.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            331,
+            436,
+            591,
+            609
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Solution: Let $f(z) = \\cos(z)/(z^{2} + 8)$ . $f(z)$ is analytic on and inside the curve C. That is, the roots of $z^{2} + 8$ are outside the curve. So, we rewrite the integral as",
+        "bbox": [
+            111,
+            625,
+            823,
+            659
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C} \\frac {\\cos (z) / (z ^ {2} + 8)}{z} d z = \\int_ {C} \\frac {f (z)}{z} d z = 2 \\pi i f (0) = 2 \\pi i \\frac {1}{8} = \\frac {\\pi i}{4}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            236,
+            670,
+            700,
+            708
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Example 4.9. Compute $\\int_{C} \\frac{1}{(z^2 + 4)^2} dz$ over the contour shown.",
+        "bbox": [
+            112,
+            724,
+            619,
+            761
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "CAUCHY'S INTEGRAL FORMULA",
+        "bbox": [
+            138,
+            47,
+            403,
+            61
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "page_number",
+        "text": "4",
+        "bbox": [
+            810,
+            47,
+            825,
+            60
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/6ee76a5cb9672f40ef274e10ba16eb3fb0aa52f72141decabb4967f9d89424ea.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            349,
+            95,
+            571,
+            344
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Solution: We factor the denominator as",
+        "bbox": [
+            111,
+            354,
+            401,
+            372
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n{\\frac {1}{(z ^ {2} + 4) ^ {2}}} = {\\frac {1}{(z - 2 i) ^ {2} (z + 2 i) ^ {2}}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            352,
+            380,
+            584,
+            417
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Let",
+        "bbox": [
+            111,
+            426,
+            145,
+            441
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {1}{(z + 2 i) ^ {2}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            401,
+            436,
+            535,
+            472
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Clearly $f(z)$ is analytic inside $C$ . So, by Cauchy's formula for derivatives:",
+        "bbox": [
+            111,
+            476,
+            648,
+            494
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C} \\frac {1}{(z ^ {2} + 4) ^ {2}} d z = \\int_ {C} \\frac {f (z)}{(z - 2 i) ^ {2}} = 2 \\pi i f ^ {\\prime} (2 i) = 2 \\pi i \\left[ \\frac {- 2}{(z + 2 i) ^ {3}} \\right] _ {z = 2 i} = \\frac {4 \\pi i}{6 4 i} = \\frac {\\pi}{1 6}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            176,
+            503,
+            761,
+            544
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Example 4.10. Compute $\\int_{C}\\frac{z}{z^{2}+4}dz$ over the curve C shown below.",
+        "bbox": [
+            111,
+            561,
+            658,
+            595
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/c949c1987f4cfb8370d241ac5ad0baee7426a4e0ceb9cfe150d1da500de7f675.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            321,
+            604,
+            602,
+            820
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Solution: The integrand has singularities at $\\pm 2i$ and the curve $C$ encloses them both. The solution to the previous solution won't work because we can't find an appropriate $f(z)$ that is analytic on the whole interior of $C$ . Our solution is to split the curve into two pieces. Notice that $C_3$ is traversed both forward and backward.",
+        "bbox": [
+            111,
+            833,
+            826,
+            901
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "CAUCHY'S INTEGRAL FORMULA",
+        "bbox": [
+            138,
+            46,
+            405,
+            63
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "page_number",
+        "text": "5",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/a2954ef6871f063db044bc8c78507369a71d4610c387f6fbc44efa6fbff3c547.jpg",
+        "image_caption": [
+            "Split the original curve C into 2 pieces that each surround just one singularity."
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            292,
+            95,
+            640,
+            362
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "We have",
+        "bbox": [
+            112,
+            393,
+            181,
+            410
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n{\\frac {z}{z ^ {2} + 4}} = {\\frac {z}{(z - 2 i) (z + 2 i)}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            370,
+            405,
+            568,
+            438
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "We let",
+        "bbox": [
+            112,
+            441,
+            166,
+            458
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf _ {1} (z) = \\frac {z}{z + 2 i} \\quad \\text { and } \\quad f _ {2} (z) = \\frac {z}{z - 2 i}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            323,
+            454,
+            612,
+            484
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "So,",
+        "bbox": [
+            111,
+            489,
+            143,
+            503
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n{\\frac {z}{z ^ {2} + 4}} = {\\frac {f _ {1} (z)}{z - 2 i}} = {\\frac {f _ {2} (z)}{z + 2 i}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            369,
+            501,
+            568,
+            537
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "The integral, can be written out as",
+        "bbox": [
+            111,
+            541,
+            364,
+            558
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C} \\frac {z}{z ^ {2} + 4} d z = \\int_ {C _ {1} + C _ {3} - C _ {3} + C _ {2}} \\frac {z}{z ^ {2} + 4} d z = \\int_ {C _ {1} + C _ {3}} \\frac {f _ {1} (z)}{z - 2 i} d z + \\int_ {C _ {2} - C _ {3}} \\frac {f _ {2} (z)}{z + 2 i} d z\n$$",
+        "text_format": "latex",
+        "bbox": [
+            176,
+            568,
+            759,
+            609
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Since $f_{1}$ is analytic inside the simple closed curve $C_1 + C_3$ and $f_{2}$ is analytic inside the simple closed curve $C_2 - C_3$ , Cauchy's formula applies to both integrals. The total integral equals",
+        "bbox": [
+            111,
+            618,
+            825,
+            654
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n2 \\pi i (f _ {1} (2 i) + f _ {2} (- 2 i)) = 2 \\pi i (1 / 2 + 1 / 2) = 2 \\pi i.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            292,
+            666,
+            643,
+            684
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Remarks. 1. We could also have done this problem using partial fractions:",
+        "bbox": [
+            111,
+            696,
+            653,
+            714
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n{\\frac {z}{(z - 2 i) (z + 2 i)}} = {\\frac {A}{z - 2 i}} + {\\frac {B}{z + 2 i}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            336,
+            724,
+            601,
+            758
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "It will turn out that $A = f_{1}(2i)$ and $B = f_{2}(-2i)$ . It is easy to apply the Cauchy integral formula to both terms.",
+        "bbox": [
+            111,
+            768,
+            825,
+            803
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "2. Important note. In an upcoming topic we will formulate the Cauchy residue theorem. This will allow us to compute the integrals in Examples 4.8-4.10 in an easier and less ad hoc manner.",
+        "bbox": [
+            109,
+            809,
+            825,
+            844
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "CAUCHY'S INTEGRAL FORMULA",
+        "bbox": [
+            138,
+            47,
+            405,
+            61
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "page_number",
+        "text": "6",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "4.3.3 The triangle inequality for integrals",
+        "text_level": 2,
+        "bbox": [
+            111,
+            92,
+            444,
+            109
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "We discussed the triangle inequality in the Topic 1 notes. It says that",
+        "bbox": [
+            111,
+            125,
+            611,
+            142
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n| z _ {1} + z _ {2} | \\leq | z _ {1} | + | z _ {2} |,\\tag{4a}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            380,
+            152,
+            555,
+            171
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "with equality if and only if $z_{1}$ and $z_{2}$ lie on the same ray from the origin.",
+        "bbox": [
+            111,
+            181,
+            635,
+            198
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "A useful variant of this statement is",
+        "bbox": [
+            111,
+            204,
+            375,
+            220
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n| z _ {1} | - | z _ {2} | \\leq | z _ {1} - z _ {2} |.\\tag{4b}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            380,
+            232,
+            555,
+            250
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "This follows because Equation 4a implies",
+        "bbox": [
+            111,
+            258,
+            416,
+            277
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n| z _ {1} | = | (z _ {1} - z _ {2}) + z _ {2} | \\leq | z _ {1} - z _ {2} | + | z _ {2} |.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            313,
+            287,
+            622,
+            306
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Now subtracting $z_{2}$ from both sides give Equation 4b",
+        "bbox": [
+            111,
+            316,
+            500,
+            334
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Since an integral is basically a sum, this translates to the triangle inequality for integrals. We'll state it in two ways that will be useful to us.",
+        "bbox": [
+            111,
+            339,
+            825,
+            373
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Theorem 4.11. (Triangle inequality for integrals) Suppose $g(t)$ is a complex valued function of a real variable, defined on $a \\leq t \\leq b$ . Then",
+        "bbox": [
+            111,
+            378,
+            826,
+            412
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| \\int_ {a} ^ {b} g (t) d t \\right| \\leq \\int_ {a} ^ {b} | g (t)) | d t,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            361,
+            419,
+            576,
+            462
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "with equality if and only if the values of $g(t)$ all lie on the same ray from the origin.",
+        "bbox": [
+            112,
+            470,
+            714,
+            488
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Proof. This follows by approximating the integral as a Riemann sum.",
+        "bbox": [
+            111,
+            493,
+            612,
+            510
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| \\int_ {a} ^ {b} g (t) d t \\right| \\approx \\left| \\sum g \\left(t _ {k}\\right) \\Delta t \\right| \\leq \\sum | g \\left(t _ {k}\\right) | \\Delta t \\approx \\int_ {a} ^ {b} | g (t) | d t.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            251,
+            518,
+            684,
+            559
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "The middle inequality is just the standard triangle inequality for sums of complex numbers. $\\square$",
+        "bbox": [
+            112,
+            566,
+            790,
+            585
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Theorem 4.12. (Triangle inequality for integrals II) For any function $f(z)$ and any curve $\\gamma$ , we have",
+        "bbox": [
+            112,
+            590,
+            825,
+            608
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| \\int_ {\\gamma} f (z) d z \\right| \\leq \\int_ {\\gamma} | f (z) | | d z |.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            359,
+            616,
+            578,
+            657
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Here $dz = \\gamma'(t)dt$ and $|dz| = |\\gamma'(t)|dt$ .",
+        "bbox": [
+            111,
+            666,
+            403,
+            683
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Proof. This follows immediately from the previous theorem:",
+        "bbox": [
+            111,
+            689,
+            550,
+            705
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| \\int_ {\\gamma} f (z) d z \\right| = \\left| \\int_ {a} ^ {b} f (\\gamma (t)) \\gamma^ {\\prime} (t) d t \\right| \\leq \\int_ {a} ^ {b} | f (\\gamma (t)) | | \\gamma^ {\\prime} (t) | d t = \\int_ {\\gamma} | f (z) | | d z |.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            187,
+            714,
+            750,
+            756
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Corollary. If $|f(z)| < M$ on $C$ then",
+        "bbox": [
+            112,
+            770,
+            380,
+            787
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| \\int_ {C} f (z) d z \\right| \\leq M \\cdot (\\text { length   of } C).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            344,
+            794,
+            594,
+            830
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Proof. Let $\\gamma(t)$ , with $a \\leq t \\leq b$ , be a parametrization of $C$ . Using the triangle inequality",
+        "bbox": [
+            111,
+            844,
+            743,
+            862
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| \\int_ {C} f (z) d z \\right| \\leq \\int_ {C} | f (z) | | d z | = \\int_ {a} ^ {b} | f (\\gamma (t)) | | \\gamma^ {\\prime} (t) | d t \\leq \\int_ {a} ^ {b} M | \\gamma^ {\\prime} (t) | d t = M \\cdot (\\text { length   of } C).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            124,
+            869,
+            810,
+            909
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "4 CAUCHY'S INTEGRAL FORMULA",
+        "bbox": [
+            112,
+            47,
+            405,
+            61
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "page_number",
+        "text": "7",
+        "bbox": [
+            810,
+            47,
+            823,
+            61
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Here we have used that",
+        "bbox": [
+            111,
+            93,
+            285,
+            109
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n| \\gamma^ {\\prime} (t) | d t = \\sqrt {(x ^ {\\prime}) ^ {2} + (y ^ {\\prime}) ^ {2}} d t = d s,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            338,
+            107,
+            599,
+            126
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "the arclength element. □",
+        "bbox": [
+            111,
+            135,
+            300,
+            152
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Example 4.13. Compute the real integral",
+        "bbox": [
+            111,
+            157,
+            416,
+            175
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\nI = \\int_ {- \\infty} ^ {\\infty} \\frac {1}{(x ^ {2} + 1) ^ {2}} d x\n$$",
+        "text_format": "latex",
+        "bbox": [
+            383,
+            185,
+            553,
+            223
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Solution: The trick is to integrate $f(z) = 1/(z^{2} + 1)^{2}$ over the closed contour $C_{1} + C_{R}$ shown, and then show that the contribution of $C_{R}$ to this integral vanishes as R goes to $\\infty$ .",
+        "bbox": [
+            111,
+            250,
+            825,
+            284
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/9d9d723b7f37ccdfe51d9b3d983fdc67dbd80024df055edfd76a4463cc097b88.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            261,
+            296,
+            666,
+            444
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "The only singularity of",
+        "bbox": [
+            111,
+            460,
+            285,
+            477
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {1}{(z + i) ^ {2} (z - i) ^ {2}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            380,
+            474,
+            555,
+            508
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "inside the contour is at z = i. Let",
+        "bbox": [
+            111,
+            513,
+            357,
+            529
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng (z) = \\frac {1}{(z + i) ^ {2}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            406,
+            525,
+            529,
+            559
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Since $g$ is analytic on and inside the contour, Cauchy's formula gives",
+        "bbox": [
+            111,
+            564,
+            612,
+            580
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C _ {1} + C _ {R}} f (z) d z = \\int_ {C _ {1} + C _ {R}} \\frac {g (z)}{(z - i) ^ {2}} d z = 2 \\pi i g ^ {\\prime} (i) = 2 \\pi i \\frac {- 2}{(2 i) ^ {3}} = \\frac {\\pi}{2}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            228,
+            592,
+            707,
+            631
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "We parametrize $C_1$ by",
+        "bbox": [
+            111,
+            641,
+            277,
+            657
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\gamma (x) = x, \\quad \\text { with } \\quad - R \\leq x \\leq R.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            333,
+            659,
+            602,
+            674
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "So,",
+        "bbox": [
+            111,
+            684,
+            143,
+            699
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C _ {1}} f (z) d z = \\int_ {- R} ^ {R} \\frac {1}{(x ^ {2} + 1) ^ {2}} d x.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            346,
+            696,
+            591,
+            737
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "This goes to $I$ (the value we want to compute) as $R \\to \\infty$ .",
+        "bbox": [
+            111,
+            743,
+            532,
+            758
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Next, we parametrize $C_R$ by",
+        "bbox": [
+            112,
+            766,
+            321,
+            782
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\gamma (\\theta) = R \\mathrm{e} ^ {i \\theta}, \\qquad \\mathrm{with} \\quad 0 \\leq \\theta \\leq \\pi .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            334,
+            795,
+            601,
+            814
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "So,",
+        "bbox": [
+            111,
+            828,
+            143,
+            843
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C _ {R}} f (z) d z = \\int_ {0} ^ {\\pi} \\frac {1}{(R ^ {2} \\mathrm{e} ^ {2 i \\theta} + 1) ^ {2}} i R \\mathrm{e} ^ {i \\theta} d \\theta\n$$",
+        "text_format": "latex",
+        "bbox": [
+            312,
+            840,
+            625,
+            878
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "page_number",
+        "text": "4",
+        "bbox": [
+            112,
+            47,
+            130,
+            60
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "CAUCHY'S INTEGRAL FORMULA",
+        "bbox": [
+            140,
+            47,
+            405,
+            61
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "page_number",
+        "text": "8",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "By the triangle inequality for integrals, if R > 1",
+        "bbox": [
+            111,
+            93,
+            459,
+            109
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| \\int_ {C _ {R}} f (z) d z \\right| \\leq \\int_ {0} ^ {\\pi} \\left| \\frac {1}{(R ^ {2} \\mathrm{e} ^ {2 i \\theta} + 1) ^ {2}} i R \\mathrm{e} ^ {i \\theta} \\right| d \\theta .\\tag{5}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            297,
+            121,
+            638,
+            162
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "From the triangle equality in the form Equation 4b we know that",
+        "bbox": [
+            111,
+            172,
+            581,
+            190
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n| R ^ {2} \\mathrm{e} ^ {2 i \\theta} + 1 | \\geq | R ^ {2} \\mathrm{e} ^ {2 i \\theta} | - | 1 | = R ^ {2} - 1.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            323,
+            200,
+            614,
+            220
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Thus,",
+        "bbox": [
+            112,
+            234,
+            160,
+            251
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {1}{| R ^ {2} \\mathrm{e} ^ {2 i \\theta} + 1 |} \\leq \\frac {1}{R ^ {2} - 1} \\quad \\Rightarrow \\quad \\frac {1}{| R ^ {2} \\mathrm{e} ^ {2 i \\theta} + 1 | ^ {2}} \\leq \\frac {1}{(R ^ {2} - 1) ^ {2}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            250,
+            247,
+            687,
+            282
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Using Equation 5, we then have",
+        "bbox": [
+            112,
+            287,
+            346,
+            304
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| \\int_ {C _ {R}} f (z) d z \\right| \\leq \\int_ {0} ^ {\\pi} \\left| \\frac {1}{(R ^ {2} \\mathrm{e} ^ {2 i \\theta} + 1) ^ {2}} i R \\mathrm{e} ^ {i \\theta} \\right| d \\theta \\leq \\int_ {0} ^ {\\pi} \\frac {R}{(R ^ {2} - 1) ^ {2}} d \\theta = \\frac {\\pi R}{(R ^ {2} - 1) ^ {2}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            178,
+            316,
+            756,
+            357
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Clearly this goes to 0 as R goes to infinity. Thus, the integral over the contour $C_{1} + C_{R}$ goes to I as R gets large. But",
+        "bbox": [
+            112,
+            367,
+            825,
+            401
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C _ {1} + C _ {R}} f (z) d z = \\pi / 2\n$$",
+        "text_format": "latex",
+        "bbox": [
+            385,
+            398,
+            553,
+            436
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "for all R > 1. We can therefore conclude that $I = \\pi/2$ .",
+        "bbox": [
+            111,
+            441,
+            511,
+            459
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "As a sanity check, we note that our answer is real and positive as it needs to be.",
+        "bbox": [
+            111,
+            465,
+            683,
+            482
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "4.4 Proof of Cauchy's integral formula",
+        "text_level": 2,
+        "bbox": [
+            111,
+            508,
+            455,
+            526
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "4.4.1 A useful theorem",
+        "text_level": 2,
+        "bbox": [
+            112,
+            541,
+            303,
+            558
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Before proving the theorem we'll need a theorem that will be useful in its own right.",
+        "bbox": [
+            111,
+            574,
+            720,
+            590
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Theorem 4.14. (A second extension of Cauchy's theorem) Suppose that $A$ is a simply connected region containing the point $z_0$ . Suppose $g$ is a function which is",
+        "bbox": [
+            111,
+            595,
+            825,
+            631
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "1. Analytic on $A - \\{z_0\\}$",
+        "bbox": [
+            135,
+            648,
+            316,
+            665
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "2. Continuous on A. (In particular, g does not blow up at $z_{0}$ .)",
+        "bbox": [
+            133,
+            676,
+            581,
+            694
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Then,",
+        "bbox": [
+            112,
+            710,
+            160,
+            727
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C} g (z) d z = 0\n$$",
+        "text_format": "latex",
+        "bbox": [
+            411,
+            724,
+            527,
+            761
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "for all closed curves C in A.",
+        "bbox": [
+            112,
+            765,
+            320,
+            780
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Proof. The extended version of Cauchy's theorem in the Topic 3 notes tells us that",
+        "bbox": [
+            112,
+            787,
+            707,
+            804
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C} g (z) d z = \\int_ {C _ {r}} g (z) d z,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            372,
+            815,
+            563,
+            853
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "where $C_{r}$ is a circle of radius r around $z_{0}$ .",
+        "bbox": [
+            112,
+            864,
+            413,
+            882
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "header",
+        "text": "CAUCHY'S INTEGRAL FORMULA",
+        "bbox": [
+            138,
+            47,
+            403,
+            61
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "page_number",
+        "text": "9",
+        "bbox": [
+            810,
+            47,
+            823,
+            61
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/86a3751423b6a89ea7e6b199767a86b61d64ef560fc626b589cf379e03603e93.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            339,
+            95,
+            588,
+            258
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Since $g(z)$ is continuous we know that $|g(z)|$ is bounded inside $C_r$ . Say, $|g(z)| < M$ . The corollary to the triangle inequality says that",
+        "bbox": [
+            111,
+            273,
+            823,
+            309
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| \\int_ {C _ {r}} g (z) d z \\right| \\leq M (\\text {length of} C _ {r}) = M 2 \\pi r.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            310,
+            319,
+            627,
+            362
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Since r can be as small as we want, this implies that",
+        "bbox": [
+            111,
+            372,
+            491,
+            388
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C _ {r}} g (z) d z = 0.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            406,
+            398,
+            529,
+            438
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Note. Using this, we can show that $g(z)$ is, in fact, analytic at $z_0$ . The proof will be the same as in our proof of Cauchy's theorem that $g(z)$ has an antiderivative.",
+        "bbox": [
+            111,
+            454,
+            825,
+            489
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "4.4.2 Proof of Cauchy's integral formula",
+        "text_level": 2,
+        "bbox": [
+            111,
+            513,
+            439,
+            532
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "We reiterate Cauchy's integral formula from Equation 1: $f(z_0) = \\frac{1}{2\\pi i}\\int_C\\frac{f(z)}{z - z_0} dz.$",
+        "bbox": [
+            111,
+            545,
+            738,
+            580
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/003d0b29c5d48dcb0adc152a3da1df91d7704daa12f9aa5051ecb665c84cca10.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            339,
+            590,
+            588,
+            755
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Proof. (of Cauchy's integral formula) We use a trick that is useful enough to be worth remembering. Let $f(x) = f(x)$ .",
+        "bbox": [
+            111,
+            768,
+            823,
+            801
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng (z) = \\frac {f (z) - f (z _ {0})}{z - z _ {0}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            387,
+            797,
+            547,
+            834
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Since $f(z)$ is analytic on $A$ , we know that $g(z)$ is analytic on $A - \\{z_0\\}$ . Since the derivative of $f$ exists at $z_0$ , we know that",
+        "bbox": [
+            111,
+            839,
+            825,
+            873
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\lim _ {z \\to z _ {0}} g (z) = f ^ {\\prime} (z _ {0}).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            397,
+            873,
+            540,
+            898
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "4 CAUCHY'S INTEGRAL FORMULA",
+        "bbox": [
+            116,
+            47,
+            405,
+            61
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "page_number",
+        "text": "10",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "That is, if we define $g(z_0) = f'(z_0)$ then $g$ is continuous at $z_0$ . From the extension of Cauchy's theorem just above, we have",
+        "bbox": [
+            111,
+            92,
+            826,
+            126
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C} g (z) d z = 0, \\quad \\mathrm{i.e.} \\qquad \\int_ {C} \\frac {f (z) - f (z _ {0})}{z - z _ {0}} d z = 0.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            279,
+            130,
+            656,
+            167
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Thus",
+        "bbox": [
+            111,
+            171,
+            156,
+            186
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C} \\frac {f (z)}{z - z _ {0}} d z = \\int_ {C} \\frac {f (z _ {0})}{z - z _ {0}} d z = f (z _ {0}) \\int_ {C} \\frac {1}{z - z _ {0}} d z = 2 \\pi i f (z _ {0}).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            228,
+            181,
+            707,
+            219
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "The last equality follows from our, by now, well known integral of $1 / (z - z_0)$ on a loop around $z_0$ .",
+        "bbox": [
+            111,
+            220,
+            818,
+            238
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "4.5 Proof of Cauchy's integral formula for derivatives",
+        "text_level": 2,
+        "bbox": [
+            111,
+            262,
+            581,
+            280
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Recall that Cauchy's integral formula in Equation 3 says",
+        "bbox": [
+            111,
+            295,
+            522,
+            311
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf ^ {(n)} (z) = \\frac {n !}{2 \\pi i} \\int_ {C} \\frac {f (w)}{(w - z) ^ {n + 1}} d w, \\quad n = 0, 1, 2, \\ldots\n$$",
+        "text_format": "latex",
+        "bbox": [
+            284,
+            316,
+            651,
+            352
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "First we'll offer a quick proof which captures the reason behind the formula, and then a formal proof. Quick proof: We have an integral representation for $f(z), z \\in A$ , we use that to find an integral representation for $f'(z), z \\in A$ .",
+        "bbox": [
+            111,
+            354,
+            825,
+            412
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf ^ {\\prime} (z) = \\frac {d}{d z} \\left[ \\frac {1}{2 \\pi i} \\int_ {C} \\frac {f (w)}{w - z} d w \\right] = \\frac {1}{2 \\pi i} \\int_ {C} \\frac {d}{d z} \\left(\\frac {f (w)}{w - z}\\right) d w = \\frac {1}{2 \\pi i} \\int_ {C} \\frac {f (w)}{(w - z) ^ {2}} d w\n$$",
+        "text_format": "latex",
+        "bbox": [
+            153,
+            417,
+            782,
+            454
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "(Note, since $z \\in A$ and $w \\in C$ , we know that $w - z \\neq 0$ ) Thus,",
+        "bbox": [
+            112,
+            458,
+            571,
+            474
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf ^ {\\prime} (z) = \\frac {1}{2 \\pi i} \\int_ {C} \\frac {f (w)}{(w - z) ^ {2}} d w\n$$",
+        "text_format": "latex",
+        "bbox": [
+            359,
+            479,
+            578,
+            513
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Now, by iterating this process, i.e. by mathematical induction, we can show the formula for higher order derivatives.",
+        "bbox": [
+            109,
+            517,
+            825,
+            551
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Formal proof: We do this by taking the limit of",
+        "bbox": [
+            111,
+            556,
+            460,
+            574
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\lim _ {\\Delta z \\to 0} \\frac {f (z + \\Delta z) - f (z)}{\\Delta z}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            380,
+            579,
+            555,
+            612
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "using the integral representation of both terms:",
+        "bbox": [
+            111,
+            614,
+            455,
+            632
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z + \\Delta z) = \\frac {1}{2 \\pi i} \\int_ {C} \\frac {f (w)}{w - z - \\Delta z} d w, \\qquad f (z) = \\frac {1}{2 \\pi i} \\int_ {C} \\frac {f (w)}{w - z} d w\n$$",
+        "text_format": "latex",
+        "bbox": [
+            215,
+            636,
+            720,
+            671
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Now, using a little algebraic manipulation we get",
+        "bbox": [
+            111,
+            675,
+            470,
+            691
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} & {\\frac {f (z + \\Delta z) - f (z)}{\\Delta z} = \\frac {1}{2 \\pi i \\Delta z} \\int_ {C} \\frac {f (w)}{w - z - \\Delta z} - \\frac {f (w)}{w - z} d w} \\\\ & {\\qquad = \\frac {1}{2 \\pi i \\Delta z} \\int_ {C} \\frac {f (w) \\Delta z}{(w - z - \\Delta z) (w - z)} d w} \\\\ & {\\qquad = \\frac {1}{2 \\pi i} \\int_ {C} \\frac {f (w)}{(w - z) ^ {2} - \\Delta z (w - z)} d w} \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            256,
+            695,
+            681,
+            805
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Letting $\\Delta z$ go to 0, we get Cauchy's formula for $f'(z)$ :",
+        "bbox": [
+            111,
+            810,
+            509,
+            827
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf ^ {\\prime} (z) = \\frac {1}{2 \\pi i} \\int_ {C} \\frac {f (w)}{(w - z) ^ {2}} d w\n$$",
+        "text_format": "latex",
+        "bbox": [
+            359,
+            832,
+            578,
+            867
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "There is no problem taking the limit under the integral sign because everything is continuous and the denominator is never 0. $\\square$",
+        "bbox": [
+            111,
+            871,
+            825,
+            904
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "header",
+        "text": "CAUCHY'S INTEGRAL FORMULA",
+        "bbox": [
+            138,
+            47,
+            405,
+            61
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "page_number",
+        "text": "11",
+        "bbox": [
+            803,
+            47,
+            823,
+            61
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "4.6 Amazing consequence of Cauchy's integral formula",
+        "text_level": 2,
+        "bbox": [
+            111,
+            90,
+            591,
+            109
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "4.6.1 Existence of derivatives",
+        "text_level": 2,
+        "bbox": [
+            111,
+            125,
+            352,
+            141
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Theorem. Suppose $f(z)$ is analytic on a region A. Then, f has derivatives of all order.",
+        "bbox": [
+            111,
+            157,
+            741,
+            174
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Proof. This follows from Cauchy's integral formula for derivatives. That is, we have a formula for all the derivatives, so in particular the derivatives all exist.",
+        "bbox": [
+            109,
+            180,
+            825,
+            214
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "A little more precisely: for any point $z$ in $A$ we can put a small disk around $z_0$ that is entirely contained in $A$ . Let $C$ be the boundary of the disk, then Cauchy's formula gives a formula for all the derivatives $f^{(n)}(z_0)$ in terms of integrals over $C$ . In particular, those derivatives exist.",
+        "bbox": [
+            109,
+            220,
+            825,
+            272
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Remark. If you look at the proof of Cauchy's formula for derivatives you'll see that $f$ having derivatives of all orders boils down to $1 / (w - z)$ having derivatives of all orders for $w$ on a curve not containing $z$ .",
+        "bbox": [
+            111,
+            277,
+            825,
+            329
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Important remark. We have at times assumed that for $f = u + iv$ analytic, $u$ and $v$ have continuous higher order partial derivatives. This theorem confirms that fact. In particular, $u_{xy} = u_{yx}$ , etc.",
+        "bbox": [
+            111,
+            334,
+            825,
+            369
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "4.6.2 Cauchy's inequality",
+        "text_level": 2,
+        "bbox": [
+            112,
+            395,
+            323,
+            412
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Theorem 4.15. (Cauchy's inequality) Let $C_R$ be the circle $|z - z_0| = R$ . Assume that $f(z)$ is analytic on $C_R$ and its interior, i.e. on the disk $|z - z_0| \\leq R$ . Finally let $M_R = \\max |f(z)|$ over $z$ on $C_R$ . Then",
+        "bbox": [
+            111,
+            426,
+            823,
+            476
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n| f ^ {(n)} (z _ {0}) | \\leq \\frac {n ! M _ {R}}{R ^ {n}}, \\quad n = 1, 2, 3, \\ldots\\tag{6}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            334,
+            474,
+            602,
+            507
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Proof. Using Cauchy's integral formula for derivatives (Equation 3) we have",
+        "bbox": [
+            111,
+            531,
+            665,
+            549
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n| f ^ {(n)} (z _ {0}) | \\leq \\frac {n !}{2 \\pi} \\int_ {C _ {R}} \\frac {| f (w) |}{| w - z _ {0} | ^ {n + 1}} | d w | \\leq \\frac {n !}{2 \\pi} \\frac {M _ {R}}{R ^ {n + 1}} \\int_ {C _ {R}} | d w | = \\frac {n !}{2 \\pi} \\frac {M _ {R}}{R ^ {n + 1}} \\cdot 2 \\pi R\n$$",
+        "text_format": "latex",
+        "bbox": [
+            183,
+            558,
+            754,
+            595
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "4.6.3 Liouville's theorem",
+        "text_level": 2,
+        "bbox": [
+            112,
+            619,
+            321,
+            636
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Theorem 4.16. (Liouville's theorem) Assume $f(z)$ is entire and suppose it is bounded in the complex plane, namely $|f(z)| < M$ for all $z \\in \\mathbf{C}$ then $f(z)$ is constant.",
+        "bbox": [
+            111,
+            652,
+            823,
+            686
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Proof. For any circle of radius R around $z_{0}$ the Cauchy inequality says $|f'(z_{0})| \\leq \\frac{M}{R}$ . But, R can be as large as we like so we conclude that $|f'(z_{0})| = 0$ for every $z_{0} \\in C$ . Since the derivative is 0, the function itself is constant.",
+        "bbox": [
+            111,
+            691,
+            825,
+            752
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "In short:",
+        "bbox": [
+            112,
+            758,
+            179,
+            773
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "If $f$ is entire and bounded then $f$ is constant.",
+        "bbox": [
+            297,
+            773,
+            633,
+            792
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Note. $P(z) = a_{n}z^{n} + \\ldots + a_{0}, \\sin(z), e^{z}$ are all entire but not bounded.",
+        "bbox": [
+            111,
+            799,
+            627,
+            816
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Now, practically for free, we get the fundamental theorem of algebra.",
+        "bbox": [
+            111,
+            821,
+            611,
+            839
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Corollary. (Fundamental theorem of algebra) Any polynomial P of degree $n \\geq 1$ , i.e.",
+        "bbox": [
+            112,
+            844,
+            730,
+            862
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\nP (z) = a _ {0} + a _ {1} z + \\ldots + a _ {n} z ^ {n}, a _ {n} \\neq 0,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            331,
+            876,
+            607,
+            893
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "header",
+        "text": "4 CAUCHY'S INTEGRAL FORMULA",
+        "bbox": [
+            112,
+            47,
+            405,
+            61
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "page_number",
+        "text": "12",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "has exactly $n$ roots.",
+        "bbox": [
+            111,
+            93,
+            254,
+            109
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "Proof. There are two parts to the proof.",
+        "bbox": [
+            112,
+            116,
+            401,
+            133
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "Hard part: Show that P has at least one root.",
+        "bbox": [
+            111,
+            138,
+            447,
+            155
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "This is done by contradiction, together with Liouville's theorem. Suppose $P(z)$ does not have a zero. Then",
+        "bbox": [
+            109,
+            161,
+            826,
+            195
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "1. $f(z) = 1 / P(z)$ is entire. This is obvious because (by assumption) $P(z)$ has no zeros.",
+        "bbox": [
+            111,
+            200,
+            741,
+            219
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "2. $f(z)$ is bounded. This follows because $1/P(z)$ goes to 0 as $|z|$ goes to $\\infty$ .",
+        "bbox": [
+            111,
+            224,
+            663,
+            242
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/2588b3809518cc6c3fb8b07881d41d29d00657a6c8070ef61c2a603ac93178f1.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            284,
+            253,
+            651,
+            494
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "(It is clear that $|1 / P(z)|$ goes to 0 as $z$ goes to infinity, i.e. $|1 / P(z)|$ is small outside a large circle. So $|1 / P(z)|$ is bounded by $M$ .)",
+        "bbox": [
+            111,
+            502,
+            823,
+            537
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "So, by Liouville's theorem $f(z)$ is constant, and therefore $P(z)$ must be constant as well. But this is a contradiction, so the hypothesis of \"No zeros\" must be wrong, i.e. $P$ must have a zero.",
+        "bbox": [
+            111,
+            550,
+            823,
+            584
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "Easy part: P has exactly n zeros. Let $z_{0}$ be one zero. We can factor $P(z) = (z - z_{0})Q(z)$ . $Q(z)$ has degree n - 1. If n - 1 > 0, then we can apply the result to $Q(z)$ . We can continue this process until the degree of Q is 0.",
+        "bbox": [
+            111,
+            590,
+            825,
+            642
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "4.6.4 Maximum modulus principle",
+        "text_level": 2,
+        "bbox": [
+            111,
+            667,
+            395,
+            685
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "Briefly, the maximum modulus principle states that if $f$ is analytic and not constant in a domain $A$ then $|f(z)|$ has no relative maximum in $A$ and the absolute maximum of $|f|$ occurs on the boundary of $A$ .",
+        "bbox": [
+            109,
+            700,
+            825,
+            751
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "In order to prove the maximum modulus principle we will first prove the mean value property. This will give you a good feel for the maximum modulus principle. It is also important and interesting in its own right.",
+        "bbox": [
+            109,
+            757,
+            825,
+            809
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "Theorem 4.17. (Mean value property) Suppose $f(z)$ is analytic on the closed disk of radius $r$ centered at $z_0$ , i.e. the set $|z - z_0| \\leq r$ . Then,",
+        "bbox": [
+            111,
+            814,
+            823,
+            849
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z _ {0}) = \\frac {1}{2 \\pi} \\int_ {0} ^ {2 \\pi} f (z _ {0} + r e ^ {i \\theta}) d \\theta\\tag{7}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            344,
+            859,
+            591,
+            898
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "page_number",
+        "text": "4",
+        "bbox": [
+            112,
+            47,
+            129,
+            60
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "header",
+        "text": "CAUCHY'S INTEGRAL FORMULA",
+        "bbox": [
+            140,
+            47,
+            403,
+            61
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "page_number",
+        "text": "13",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "Proof. This is an application of Cauchy's integral formula on the disk $D_r = |z - z_0| \\leq r$ .",
+        "bbox": [
+            112,
+            116,
+            751,
+            133
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/1020c966f1554823d287d71b58325b2beff740b65d6a8ecc0fab0682eacd2025.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            364,
+            136,
+            565,
+            268
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "We can parametrize $C_{r}$ , the boundary of $D_{r}$ , as",
+        "bbox": [
+            111,
+            281,
+            455,
+            299
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\gamma (\\theta) = z _ {0} + r \\mathrm{e} ^ {i \\theta}, \\text {with} 0 \\leq \\theta \\leq 2 \\pi , \\text {so} \\gamma^ {\\prime} (\\theta) = i r \\mathrm{e} ^ {i \\theta}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            272,
+            309,
+            661,
+            328
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "By Cauchy's formula we have",
+        "bbox": [
+            111,
+            340,
+            334,
+            357
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z _ {0}) = \\frac {1}{2 \\pi i} \\int_ {C _ {r}} \\frac {f (z)}{z - z _ {0}} d z = \\frac {1}{2 \\pi i} \\int_ {0} ^ {2 \\pi} \\frac {f (z _ {0} + r \\mathrm{e} ^ {i \\theta})}{r \\mathrm{e} ^ {i \\theta}} i r \\mathrm{e} ^ {i \\theta} d \\theta = \\frac {1}{2 \\pi} \\int_ {0} ^ {2 \\pi} f (z _ {0} + r \\mathrm{e} ^ {i \\theta}) d \\theta\n$$",
+        "text_format": "latex",
+        "bbox": [
+            147,
+            367,
+            790,
+            407
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "This proves the property. □",
+        "bbox": [
+            112,
+            417,
+            320,
+            434
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "In words, the mean value property says $f(z_{0})$ is the arithmetic mean of the values on the circle.",
+        "bbox": [
+            111,
+            440,
+            797,
+            458
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Now we can state and prove the maximum modulus principle. We state the assumptions carefully. When applying this theorem, it is important to verify that the assumptions are satisfied.",
+        "bbox": [
+            111,
+            463,
+            823,
+            498
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Theorem 4.18. (Maximum modulus principle) Suppose $f(z)$ is analytic in a connected region A and $z_{0}$ is a point in A.",
+        "bbox": [
+            111,
+            503,
+            825,
+            537
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "1. If $|f|$ has a relative maximum at $z_{0}$ then $f(z)$ is constant in a neighborhood of $z_{0}$ .",
+        "bbox": [
+            135,
+            553,
+            746,
+            571
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "2. If $A$ is bounded and connected, and $f$ is continuous on $A$ and its boundary, then either $f$ is constant or the absolute maximum of $|f|$ occurs only on the boundary of $A$ .",
+        "bbox": [
+            133,
+            580,
+            823,
+            616
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Proof. Part (1): The argument for part (1) is a little fussy. We will use the mean value property and the triangle inequality from Theorem 4.11.",
+        "bbox": [
+            111,
+            631,
+            825,
+            666
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Since $z_{0}$ is a relative maximum of $|f|$ , for every small enough circle C: $|z - z_{0}| = r$ around $z_{0}$ we have $|f(z)| \\leq |f(z_{0})|$ for z on C. Therefore, by the mean value property and the triangle inequality",
+        "bbox": [
+            111,
+            672,
+            825,
+            707
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} & {| f (z _ {0}) | = \\left| \\frac {1}{2 \\pi} \\int_ {0} ^ {2 \\pi} f (z _ {0} + r \\mathrm{e} ^ {i \\theta}) d \\theta \\right|} \\\\ & {\\quad \\leq \\frac {1}{2 \\pi} \\int_ {0} ^ {2 \\pi} | f (z _ {0} + r \\mathrm{e} ^ {i \\theta}) | d \\theta} \\\\ & {\\quad \\leq \\frac {1}{2 \\pi} \\int_ {0} ^ {2 \\pi} | f (z _ {0}) | d \\theta} \\\\ & {\\quad = | f (z _ {0}) |} \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            197,
+            714,
+            465,
+            859
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "(mean value property)",
+        "bbox": [
+            575,
+            728,
+            741,
+            747
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "(triangle inequality)",
+        "bbox": [
+            591,
+            770,
+            740,
+            789
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "text": "$$\n(| f (z _ {0} + r \\mathrm{e} ^ {i \\theta}) | \\leq | f (z _ {0}) |)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            550,
+            809,
+            740,
+            830
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Since the beginning and end of the above are both $|f(z_{0})|$ all the inequalities in the chain must be equalities.",
+        "bbox": [
+            111,
+            869,
+            825,
+            904
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "header",
+        "text": "CAUCHY'S INTEGRAL FORMULA",
+        "bbox": [
+            138,
+            47,
+            403,
+            61
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "page_number",
+        "text": "14",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "The first inequality can only be an equality if for all $\\theta$ , $f(z_{0} + re^{i\\theta})$ lie on the same ray from the origin, i.e. have the same argument or are 0.",
+        "bbox": [
+            111,
+            92,
+            825,
+            126
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "The second inequality can only be an equality if all $|f(z_{0}+re^{i\\theta})|=|f(z_{0})|$ . So we have all $f(z_{0}+re^{i\\theta})$ have the same magnitude and the same argumenty. This implies they are all the same.",
+        "bbox": [
+            111,
+            132,
+            823,
+            167
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Finally, if $f(z)$ is constant along the circle and $f(z_{0})$ is the average of $f(z)$ over the circle then $f(z) = f(z_{0})$ , i.e. f is constant on a small disk around $z_{0}$ .",
+        "bbox": [
+            111,
+            172,
+            823,
+            208
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Part (2): The assumptions that A is bounded and f is continuous on A and its boundary serve to guarantee that $|f|$ has an absolute maximum (on A combined with its boundary). Part (1) guarantees that the absolute maximum can not lie in the interior of the region A unless f is constant. (This requires a bit more argument. Do you see why?) If the absolute maximum is not in the interior it must be on the boundary. ☐",
+        "bbox": [
+            109,
+            213,
+            826,
+            299
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Example 4.19. Find the maximum modulus of $e^{z}$ on the unit square with $0 \\leq x, y \\leq 1$ .",
+        "bbox": [
+            111,
+            304,
+            735,
+            321
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Solution:",
+        "bbox": [
+            111,
+            328,
+            184,
+            344
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| \\mathrm{e} ^ {x + i y} \\right| = \\mathrm{e} ^ {x},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            419,
+            343,
+            517,
+            359
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "so the maximum is when $x = 1, 0 \\leq y \\leq 1$ is arbitrary. This is indeed on the boundary of the unit square",
+        "bbox": [
+            111,
+            369,
+            825,
+            402
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Example 4.20. Find the maximum modulus for $\\sin(z)$ on the square $[0,2\\pi]\\times[0,2\\pi]$ .",
+        "bbox": [
+            111,
+            409,
+            725,
+            426
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Solution: We use the formula",
+        "bbox": [
+            112,
+            431,
+            331,
+            448
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\sin (z) = \\sin x \\cosh y + i \\cos x \\sinh y.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            334,
+            460,
+            601,
+            477
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "So,",
+        "bbox": [
+            111,
+            489,
+            143,
+            505
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} | \\sin (z) | ^ {2} & = \\sin^ {2} x \\cosh^ {2} y + \\cos^ {2} x \\sinh^ {2} y \\\\ & = \\sin^ {2} x \\cosh^ {2} y + (1 - \\sin^ {2} x) \\sinh^ {2} y \\\\ & = \\sin^ {2} x + \\sinh^ {2} y. \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            297,
+            513,
+            640,
+            580
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "We know the maximum over $x$ of $\\sin^2 (x)$ is at $x = \\pi / 2$ and $x = 3\\pi / 2$ . The maximum of $\\sinh^2 y$ is at $y = 2\\pi$ . So maximum modulus is",
+        "bbox": [
+            109,
+            599,
+            825,
+            633
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\sqrt {1 + \\sinh^ {2} (2 \\pi)} = \\sqrt {\\cosh^ {2} (2 \\pi)} = \\cosh (2 \\pi).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            305,
+            643,
+            632,
+            672
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "This occurs at the points",
+        "bbox": [
+            111,
+            681,
+            295,
+            699
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz = x + i y = \\frac {\\pi}{2} + 2 \\pi i, \\quad \\mathrm{and} \\quad z = \\frac {3 \\pi}{2} + 2 \\pi i.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            299,
+            708,
+            637,
+            739
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Both these points are on the boundary of the region.",
+        "bbox": [
+            111,
+            747,
+            490,
+            763
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Example 4.21. Suppose $f(z)$ is entire. Show that if $\\lim_{z\\to \\infty}f(z) = 0$ then $f(z)\\equiv 0$ .",
+        "bbox": [
+            111,
+            768,
+            697,
+            792
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Solution: This is a standard use of the maximum modulus principle. The strategy is to show that the maximum of $|f(z)|$ is not on the boundary (of the appropriately chosen region), so $f(z)$ must be constant.",
+        "bbox": [
+            111,
+            796,
+            825,
+            845
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Fix $z_{0}$ . For $R > |z_{0}|$ let $M_{R}$ be the maximum of $|f(z)|$ on the circle $|z| = R$ . The maximum modulus theorem says that $|f(z_{0})| < M_{R}$ . Since $f(z)$ goes to 0, as R goes to infinity, we must have $M_{R}$ also goes to 0. This means $|f(z_{0})| = 0$ . Since this is true for any $z_{0}$ , we have $f(z) \\equiv 0$ .",
+        "bbox": [
+            111,
+            853,
+            825,
+            906
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "header",
+        "text": "CAUCHY'S INTEGRAL FORMULA",
+        "bbox": [
+            138,
+            47,
+            403,
+            61
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "page_number",
+        "text": "15",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Example 4.22. Here is an example of why you need $A$ to be bounded in the maximum modulus theorem. Let $A$ be the upper half-plane",
+        "bbox": [
+            109,
+            92,
+            823,
+            126
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Im} (z) > 0.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            426,
+            127,
+            509,
+            143
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "So the boundary of $A$ is the real axis.",
+        "bbox": [
+            111,
+            152,
+            385,
+            167
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "Let $f(z) = \\mathrm{e}^{-iz}$ . We have",
+        "bbox": [
+            111,
+            174,
+            303,
+            191
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "text": "$$\n| f (x) | = | \\mathrm{e} ^ {- i x} | = 1\n$$",
+        "text_format": "latex",
+        "bbox": [
+            397,
+            191,
+            540,
+            209
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "for x along the real axis. Since $|f(2i)| = |e^{2}| > 1$ , we see $|f|$ cannot take its maximum along the boundary of A.",
+        "bbox": [
+            111,
+            217,
+            823,
+            251
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "Of course, it can't take its maximum in the interior of $A$ either. What happens here is that $f(z)$ doesn't have a maximum modulus. Indeed $|f(z)|$ goes to infinity along the positive imaginary axis.",
+        "bbox": [
+            111,
+            257,
+            823,
+            292
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "header",
+        "text": "CAUCHY'S INTEGRAL FORMULA",
+        "bbox": [
+            138,
+            47,
+            403,
+            61
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "page_number",
+        "text": "16",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "Spring 2018",
+        "bbox": [
+            104,
+            175,
+            202,
+            193
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "18.04 Complex Variables with Applications",
+        "bbox": [
+            107,
+            152,
+            483,
+            172
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms.",
+        "bbox": [
+            104,
+            244,
+            808,
+            263
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "header",
+        "text": "MIT OpenCourseWare\nhttps://ocw.mit.edu",
+        "bbox": [
+            104,
+            70,
+            277,
+            104
+        ],
+        "page_idx": 16
+    }
+]

@@ -1,0 +1,1303 @@
+[
+    {
+        "type": "text",
+        "text": "Topic 13 Notes Jeremy Orloff",
+        "text_level": 1,
+        "bbox": [
+            393,
+            89,
+            545,
+            126
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "13 Analytic continuation and the Gamma function",
+        "text_level": 2,
+        "bbox": [
+            112,
+            157,
+            638,
+            176
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "13.1 Introduction",
+        "text_level": 2,
+        "bbox": [
+            112,
+            196,
+            279,
+            214
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "In this topic we will look at the Gamma function. This is an important and fascinating function that generalizes factorials from integers to all complex numbers. We look at a few of its many interesting properties. In particular, we will look at its connection to the Laplace transform.",
+        "bbox": [
+            111,
+            229,
+            825,
+            282
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "We will start by discussing the notion of analytic continuation. We will see that we have, in fact, been using this already without any comment. This was a little sloppy mathematically speaking and we will make it more precise here.",
+        "bbox": [
+            111,
+            287,
+            826,
+            339
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "13.2 Analytic continuation",
+        "text_level": 2,
+        "bbox": [
+            112,
+            364,
+            354,
+            382
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "If we have an function which is analytic on a region A, we can sometimes extend the function to be analytic on a bigger region. This is called analytic continuation.",
+        "bbox": [
+            111,
+            397,
+            825,
+            431
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Example 13.1. Consider the function",
+        "bbox": [
+            112,
+            436,
+            388,
+            454
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\nF (z) = \\int_ {0} ^ {\\infty} \\mathrm{e} ^ {3 t} \\mathrm{e} ^ {- z t} d t.\\tag{1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            383,
+            465,
+            553,
+            502
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "We recognize this as the Laplace transform of $f(t) = \\mathrm{e}^{3t}$ (though we switched the variable from s to z). The integral converges absolutely and F is analytic in the region $A = \\{\\operatorname{Re}(z) > 3\\}$ .",
+        "bbox": [
+            111,
+            513,
+            825,
+            549
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Can we extend $F(z)$ to be analytic on a bigger region $B$ ? That is, can we find a region $B$ a function $\\tilde{F}(z)$ such that",
+        "bbox": [
+            112,
+            555,
+            823,
+            588
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1. $B$ contains $A$",
+        "bbox": [
+            114,
+            590,
+            233,
+            604
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2. $\\tilde{F} (z)$ is analytic on $B$",
+        "bbox": [
+            112,
+            606,
+            290,
+            622
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "3. $\\tilde{F}(z)$ agrees with $F$ on $A$ , i.e. $\\tilde{F}(z) = F(z)$ for $z \\in A$ .",
+        "bbox": [
+            112,
+            623,
+            519,
+            638
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Solution: Yes! We know that $F(z) = \\frac{1}{z - 3}$ -valid for any $z$ in $A$ . So we can define $\\tilde{F}(z) = \\frac{1}{z - 3}$ for any $z$ in $B = \\mathbf{C} - \\{3\\}$ .",
+        "bbox": [
+            111,
+            645,
+            823,
+            689
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "We say that we have analytically continued $F$ on $A$ to $\\tilde{F}$ on $B$ .",
+        "bbox": [
+            112,
+            694,
+            563,
+            710
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Note. Usually we don't rename the function. We would just say $F(z)$ defined by Equation 1 can be continued to $F(z) = \\frac{1}{z - 3}$ on $B$ .",
+        "bbox": [
+            111,
+            718,
+            823,
+            762
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Definition. Suppose $f(z)$ is analytic on a region A. Suppose also that A is contained in a region B. We say that f can be analytically continued from A to B if there is a function $\\tilde{f}(z)$ such that",
+        "bbox": [
+            111,
+            766,
+            823,
+            800
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1. $\\tilde{f} (z)$ is analytic on $B$ .",
+        "bbox": [
+            114,
+            806,
+            290,
+            821
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2. $\\tilde{f} (z) = f(z)$ for all $z$ in $A$ .",
+        "bbox": [
+            112,
+            824,
+            325,
+            839
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "As noted above, we usually just use the same symbol $f$ for the function on $A$ and its continuation to $B$ .",
+        "bbox": [
+            112,
+            847,
+            825,
+            878
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "1",
+        "bbox": [
+            462,
+            926,
+            473,
+            939
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/3e1d675cf3f3500a23934ca99b9f26948531604356e2106c12958696e8fc6c31.jpg",
+        "image_caption": [
+            "The region $A = \\operatorname{Re}(z) > 0$ is contained in $B = \\operatorname{Re}(z) > -1$ ."
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            284,
+            97,
+            648,
+            224
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Note. We used analytic continuation implicitly in, for example, the Laplace inversion formula involving residues of $F(s) = \\mathcal{L}(f; s)$ . Recall that we wrote that for $f(t) = e^{3t}$ , $F(s) = \\frac{1}{s-3}$ and",
+        "bbox": [
+            111,
+            253,
+            823,
+            292
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (t) = \\sum \\text { residues   of } F.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            372,
+            304,
+            563,
+            328
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "As an integral, $F(s)$ was defined for $\\operatorname{Re}(s) > 3$ , but the residue formula relies on its analytic continuation to $C - \\{3\\}$ .",
+        "bbox": [
+            111,
+            338,
+            825,
+            372
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "13.2.1 Analytic continuation is unique",
+        "text_level": 2,
+        "bbox": [
+            112,
+            398,
+            419,
+            415
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Theorem 13.2. Suppose f, g are analytic on a connected region A. If f = g on an open subset of A then f = g on all of A.",
+        "bbox": [
+            112,
+            431,
+            825,
+            465
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Proof. Let h = f - g. By hypothesis $h(z) = 0$ on an open set in A. Clearly this means that the zeros of h are not isolated. Back in Topic 7 we showed that for analytic h on a connected region A either the zeros are isolated or else h is identically zero on A. Thus, h is identically 0, which implies f = g on A.",
+        "bbox": [
+            111,
+            470,
+            825,
+            539
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Corollary. There is at most one way to analytically continue a function from a region A to a connected region B.",
+        "bbox": [
+            111,
+            545,
+            825,
+            579
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Proof. Two analytic continuations would agree on A and therefore must be the same.",
+        "bbox": [
+            112,
+            585,
+            723,
+            602
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Extension. Since the proof of the theorem uses the fact that zeros are isolated, we actually have the stronger statement: if f and g agree on a nondiscrete subset of A then they are equal. In particular, if f and g are two analytic functions on A and they agree on a line or ray in A then they are equal.",
+        "bbox": [
+            111,
+            608,
+            825,
+            660
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Here is an example that shows why we need $A$ to be connected in Theorem 13.2.",
+        "bbox": [
+            112,
+            665,
+            694,
+            681
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Example 13.3. Suppose A is the plane minus the real axis. Define two functions on A as follows.",
+        "bbox": [
+            111,
+            689,
+            813,
+            705
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} f (z) = \\left\\{ \\begin{array}{l l} 1 \\text {for} z \\text {in the upper half - plane} \\\\ 0 \\text {for} z \\text {in the lower half - plane} \\end{array} \\right. \\\\ g (z) = \\left\\{ \\begin{array}{l l} 1 \\text {for} z \\text {in the upper half - plane} \\\\ 1 \\text {for} z \\text {in the lower half - plane} \\end{array} \\right. \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            310,
+            717,
+            607,
+            810
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Both f and g are analytic on A and agree on an open set (the upper half-plane), but they are not the same function.",
+        "bbox": [
+            111,
+            821,
+            825,
+            854
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "13 ANALYTIC CONTINUATION AND THE GAMMA FUNCTION",
+        "bbox": [
+            114,
+            47,
+            607,
+            63
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "2",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Here is an example that shows a little care must be taken in applying the corollary.",
+        "bbox": [
+            111,
+            93,
+            705,
+            109
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Example 13.4. Suppose we define f and g as follows",
+        "bbox": [
+            111,
+            116,
+            504,
+            133
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r} f (z) = \\log (z) \\mathrm{with} 0 <   \\theta <   2 \\pi \\\\ g (z) = \\log (z) \\mathrm{with} - \\pi <   \\theta <   \\pi \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            351,
+            143,
+            588,
+            181
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Clearly $f$ and $g$ agree on the first quadrant. But we can't use the theorem to conclude that $f = g$ everywhere. The problem is that the regions where they are defined are different. $f$ is defined on $\\mathbf{C}$ minus the positive real axis, and $g$ is defined on $\\mathbf{C}$ minus the negative real axis. The region where they are both defined is $\\mathbf{C}$ minus the real axis, which is not connected.",
+        "bbox": [
+            111,
+            193,
+            826,
+            262
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Because they are both defined on the upper half-plane, we can conclude that they are the same there. (It's easy to see this is true.) But (in this case) being equal in the first quadrant doesn't imply they are the same in the lower half-plane.",
+        "bbox": [
+            111,
+            267,
+            826,
+            319
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "13.3 Definition and properties of the Gamma function",
+        "text_level": 2,
+        "bbox": [
+            112,
+            344,
+            581,
+            362
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Definition. The Gamma function is defined by the integral formula",
+        "bbox": [
+            112,
+            377,
+            599,
+            393
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\Gamma (z) = \\int_ {0} ^ {\\infty} t ^ {z - 1} \\mathrm{e} ^ {- t} d t\\tag{2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            383,
+            402,
+            553,
+            439
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "The integral converges absolutely for $\\operatorname{Re}(z) > 0$ .",
+        "bbox": [
+            111,
+            446,
+            462,
+            464
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Properties",
+        "text_level": 2,
+        "bbox": [
+            112,
+            470,
+            200,
+            487
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "1. $\\Gamma(z)$ is defined and analytic in the region $\\operatorname{Re}(z) > 0$ .",
+        "bbox": [
+            135,
+            502,
+            532,
+            518
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "2. $\\Gamma(n + 1) = n!$ , for integers $n \\geq 0$ .",
+        "bbox": [
+            133,
+            529,
+            398,
+            546
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "3. $\\Gamma(z + 1) = z\\Gamma(z)$ (functional equation)",
+        "bbox": [
+            133,
+            556,
+            441,
+            573
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "This property and Property 2 characterize the factorial function. Thus, $\\Gamma(z)$ generalizes $n!$ to complex numbers $z$ . Some authors will write $\\Gamma(z + 1) = z!$ .",
+        "bbox": [
+            151,
+            574,
+            823,
+            609
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "4. $\\Gamma(z)$ can be analytically continued to be meromorphic on the entire plane with simple poles at $0, -1, -2$ .... The residues are",
+        "bbox": [
+            133,
+            619,
+            825,
+            652
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{Res} (\\Gamma , - m) = \\frac {(- 1) ^ {m}}{m !}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            411,
+            659,
+            568,
+            694
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "5. $\\Gamma(z) = \\left[ze^{\\gamma z}\\prod_{1}^{\\infty}\\left(1 + \\frac{z}{n}\\right)e^{-z / n}\\right]^{-1}$ , where $\\gamma$ is Euler's constant",
+        "bbox": [
+            133,
+            707,
+            622,
+            755
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\gamma = \\lim _ {n \\to \\infty} 1 + \\frac {1}{2} + \\frac {1}{3} + \\dots \\frac {1}{n} - \\log (n) \\approx 0. 5 7 7\n$$",
+        "text_format": "latex",
+        "bbox": [
+            326,
+            763,
+            655,
+            797
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "This property uses an infinite product. Unfortunately we won't have time, but infinite products represent an entire topic on their own. Note that the infinite product makes the positions of the poles of $\\Gamma$ clear.",
+        "bbox": [
+            155,
+            803,
+            825,
+            854
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n6. \\Gamma (z) \\Gamma (1 - z) = \\frac {\\pi}{\\sin (\\pi z)}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            133,
+            859,
+            333,
+            888
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "With Property 5 this gives a product formula for $\\sin(\\pi z)$ .",
+        "bbox": [
+            156,
+            888,
+            566,
+            904
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "13 ANALYTIC CONTINUATION AND THE GAMMA FUNCTION",
+        "bbox": [
+            114,
+            47,
+            607,
+            63
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "3",
+        "bbox": [
+            810,
+            47,
+            823,
+            61
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "7. $\\Gamma(z + 1) \\approx \\sqrt{2\\pi} z^{z + 1/2} e^{-z}$ for $|z|$ large, $\\operatorname{Re}(z) > 0$ .",
+        "bbox": [
+            133,
+            90,
+            524,
+            111
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "In particular, $n! \\approx \\sqrt{2\\pi n^{n+1/2}} e^{-n}$ . (Stirling's formula)",
+        "bbox": [
+            155,
+            113,
+            550,
+            130
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "8. $2^{2z-1}\\Gamma(z)\\Gamma(z+1/2)=\\sqrt{\\pi}\\Gamma(2z)$ (Legendre duplication formula)",
+        "bbox": [
+            133,
+            140,
+            630,
+            159
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Notes. These are just some of the many properties of $\\Gamma(z)$ . As is often the case, we could have chosen to define $\\Gamma(z)$ in terms of some of its properties and derived Equation 2 as a theorem.",
+        "bbox": [
+            111,
+            176,
+            825,
+            210
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "We will prove (some of) these properties below.",
+        "bbox": [
+            112,
+            217,
+            460,
+            233
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Example 13.5. Use the properties of $\\Gamma$ to show that $\\Gamma(1/2)=\\sqrt{\\pi}$ and $\\Gamma(3/2)=\\sqrt{\\pi}/2$ .",
+        "bbox": [
+            111,
+            238,
+            746,
+            257
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Solution: From Property 2 we have $\\Gamma(1) = 0! = 1$ . The Legendre duplication formula with $z = 1/2$ then shows",
+        "bbox": [
+            111,
+            263,
+            825,
+            295
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n2 ^ {0} \\Gamma \\left(\\frac {1}{2}\\right) \\Gamma (1) = \\sqrt {\\pi} \\Gamma (1) \\Rightarrow \\Gamma \\left(\\frac {1}{2}\\right) = \\sqrt {\\pi}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            307,
+            292,
+            629,
+            321
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Now, using the functional equation Property 3 we get",
+        "bbox": [
+            111,
+            327,
+            501,
+            344
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\Gamma \\left(\\frac {3}{2}\\right) = \\Gamma \\left(\\frac {1}{2} + 1\\right) = \\frac {1}{2} \\Gamma \\left(\\frac {1}{2}\\right) = \\frac {\\sqrt {\\pi}}{2}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            320,
+            357,
+            614,
+            393
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "13.4 Connection to Laplace",
+        "text_level": 2,
+        "bbox": [
+            112,
+            416,
+            361,
+            434
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Claim. For $\\operatorname{Re}(z)>1$ and $\\operatorname{Re}(s)>0$ , $\\mathcal{L}(t^{z-1};s)=\\frac{\\Gamma(z)}{s^{z}}$ .",
+        "bbox": [
+            111,
+            448,
+            519,
+            479
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Proof. By definition $\\mathcal{L}(t^{z - 1};s) = \\int_0^\\infty t^{z - 1}\\mathrm{e}^{-st}dt$ . It is clear that if $\\operatorname {Re}(z) > 1$ , then the integral converges absolutely for $\\operatorname {Re}(s) > 0$ .",
+        "bbox": [
+            111,
+            483,
+            823,
+            532
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Let's start by assuming that $s > 0$ is real. Use the change of variable $\\tau = st$ . The Laplace integral becomes",
+        "bbox": [
+            111,
+            539,
+            823,
+            571
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {0} ^ {\\infty} t ^ {z - 1} \\mathrm{e} ^ {- s t} d t = \\int_ {0} ^ {\\infty} \\left(\\frac {\\tau}{s}\\right) ^ {z - 1} \\mathrm{e} ^ {- \\tau} \\frac {d \\tau}{s} = \\frac {1}{s ^ {z}} \\int_ {0} ^ {\\infty} \\tau^ {z - 1} \\mathrm{e} ^ {- \\tau} = \\frac {\\Gamma (z)}{s ^ {z}} d \\tau .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            215,
+            566,
+            720,
+            604
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "This shows that $\\mathcal{L}(t^{z-1};s)=\\frac{\\Gamma(z)}{s^{z}}$ for s real and positive. Since both sides of this equation are analytic on $\\operatorname{Re}(s)>0$ , the extension to Theorem 13.2 guarantees they are the same.",
+        "bbox": [
+            111,
+            611,
+            825,
+            656
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Corollary. $\\Gamma(z) = \\mathcal{L}(t^{z-1}; 1)$ . (Of course, this is also clear directly from the definition of $\\Gamma(z)$ in Equation 2.",
+        "bbox": [
+            111,
+            661,
+            825,
+            696
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "13.5 Proofs of (some) properties of $\\Gamma$",
+        "text_level": 2,
+        "bbox": [
+            112,
+            720,
+            437,
+            739
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Property 1. This is clear since the integral converges absolutely for $\\operatorname{Re}(z) > 0$ .",
+        "bbox": [
+            111,
+            753,
+            674,
+            772
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Property 2. We know (see the Laplace table) $\\mathcal{L}(t^n; s) = \\frac{n!}{s^{n+1}}$ . Setting $s = 1$ and using the corollary to the claim above we get",
+        "bbox": [
+            111,
+            777,
+            823,
+            820
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\Gamma (n + 1) = \\mathcal {L} (t ^ {n}; 1) = n!.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            375,
+            820,
+            560,
+            837
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(We could also prove this formula directly from the integral definition of of $\\Gamma(z)$ .)",
+        "bbox": [
+            111,
+            845,
+            702,
+            863
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "13 ANALYTIC CONTINUATION AND THE GAMMA FUNCTION",
+        "bbox": [
+            114,
+            47,
+            607,
+            61
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "page_number",
+        "text": "4",
+        "bbox": [
+            810,
+            47,
+            825,
+            60
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Property 3. We could do this relatively easily using integration by parts, but let's continue using the Laplace transform. Let $f(t) = t^z$ . We know",
+        "bbox": [
+            109,
+            92,
+            825,
+            126
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathcal {L} (f, s) = \\frac {\\Gamma (z + 1)}{s ^ {z + 1}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            395,
+            136,
+            540,
+            171
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Now assume $\\operatorname{Re}(z)>0$ , so $f(0)=0$ . Then $f' = z t^{z-1}$ and we can compute $\\mathcal{L}(f'; s)$ two ways.",
+        "bbox": [
+            111,
+            181,
+            794,
+            199
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathcal {L} (f ^ {\\prime}; s) = \\mathcal {L} (z t ^ {z - 1}; s) = \\frac {z \\Gamma (z)}{s ^ {z}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            351,
+            209,
+            583,
+            241
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathcal {L} (f ^ {\\prime}; s) = s \\mathcal {L} (t ^ {z}; s) = \\frac {\\Gamma (z + 1)}{s ^ {z}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            351,
+            243,
+            584,
+            276
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Comparing these two equations we get property 3 for $\\operatorname{Re}(z) > 0$ .",
+        "bbox": [
+            111,
+            309,
+            576,
+            325
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Property 4. We'll need the following notation for regions in the plane.",
+        "bbox": [
+            111,
+            332,
+            617,
+            349
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} & B _ {0} = \\{\\mathrm{Re} (z) > 0 \\} \\\\ & B _ {1} = \\{\\mathrm{Re} (z) > - 1 \\} - \\{0 \\} \\\\ & B _ {2} = \\{\\mathrm{Re} (z) > - 2 \\} - \\{0, - 1 \\} \\\\ & B _ {n} = \\{\\mathrm{Re} (z) > - n \\} - \\{0, - 1, \\ldots , - n + 1 \\} \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            308,
+            361,
+            627,
+            441
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "So far we know that $\\Gamma(z)$ is defined and analytic on $B_{0}$ . Our strategy is to use Property 3 to analytically continue $\\Gamma$ from $B_{0}$ to $B_{n}$ . Along the way we will compute the residues at 0 and the negative integers.",
+        "bbox": [
+            111,
+            481,
+            825,
+            532
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Rewrite Property 3 as",
+        "bbox": [
+            112,
+            539,
+            274,
+            555
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\Gamma (z) = \\frac {\\Gamma (z + 1)}{z}\\tag{3}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            405,
+            551,
+            529,
+            585
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "The right side of this equation is analytic on $B_{1}$ . Since it agrees with $\\Gamma(z)$ on $B_{0}$ it represents an analytic continuation from $B_{0}$ to $B_{1}$ . We easily compute",
+        "bbox": [
+            111,
+            589,
+            825,
+            625
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (\\Gamma , 0) = \\lim _ {z \\to 0} z \\Gamma (z) = \\Gamma (1) = 1.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            341,
+            636,
+            594,
+            660
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Similarly, Equation 3 can be expressed as $\\Gamma(z + 1) = \\frac{\\Gamma(z + 2)}{z + 1}$ . So,",
+        "bbox": [
+            111,
+            671,
+            599,
+            704
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\Gamma (z) = \\frac {\\Gamma (z + 1)}{z} = \\frac {\\Gamma (z + 2)}{(z + 1) z}\\tag{4}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            361,
+            714,
+            573,
+            750
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "The right side of this equation is analytic on $B_{2}$ . Since it agrees with $\\Gamma$ on $B_{0}$ it is an analytic continuation to $B_{2}$ . The residue at $-1$ is",
+        "bbox": [
+            111,
+            758,
+            823,
+            794
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (\\Gamma , - 1) = \\lim _ {z \\rightarrow - 1} (z + 1) \\Gamma (z) = \\frac {\\Gamma (1)}{- 1} = - 1.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            303,
+            804,
+            630,
+            837
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "We can iterate this procedure as far as we want",
+        "bbox": [
+            112,
+            847,
+            454,
+            863
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\Gamma (z) = \\frac {\\Gamma (z + m + 1)}{(z + m) (z + m - 1) + \\ldots + (z + 1) z}\\tag{5}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            307,
+            875,
+            627,
+            909
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "13 ANALYTIC CONTINUATION AND THE GAMMA FUNCTION",
+        "bbox": [
+            114,
+            47,
+            609,
+            63
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "page_number",
+        "text": "5",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "The right side of this equation is analytic on $B_{m+1}$ . Since it agrees with $\\Gamma$ on $B_0$ it is an analytic continuation to $B_{m+1}$ . The residue at $-m$ is",
+        "bbox": [
+            111,
+            92,
+            823,
+            126
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (\\Gamma , - m) = \\lim _ {z \\rightarrow - m} (z + m) \\Gamma (z) = \\frac {\\Gamma (1)}{(- 1) (- 2) \\dots (- m)} = \\frac {(- 1) ^ {m}}{m !}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            238,
+            138,
+            697,
+            172
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "We'll leave the proofs of Properties 5-8 to another class!",
+        "bbox": [
+            112,
+            189,
+            521,
+            205
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "13 ANALYTIC CONTINUATION AND THE GAMMA FUNCTION",
+        "bbox": [
+            114,
+            47,
+            607,
+            61
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "page_number",
+        "text": "6",
+        "bbox": [
+            810,
+            49,
+            823,
+            61
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Spring 2018",
+        "bbox": [
+            104,
+            175,
+            202,
+            193
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "18.04 Complex Variables with Applications",
+        "bbox": [
+            107,
+            152,
+            483,
+            172
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms.",
+        "bbox": [
+            104,
+            244,
+            808,
+            263
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "MIT OpenCourseWare\nhttps://ocw.mit.edu",
+        "bbox": [
+            104,
+            70,
+            277,
+            104
+        ],
+        "page_idx": 6
+    }
+]

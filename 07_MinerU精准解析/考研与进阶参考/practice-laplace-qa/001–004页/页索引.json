@@ -1,0 +1,784 @@
+[
+    {
+        "type": "text",
+        "text": "18.04 Practice Laplace transform, Spring 2018 Solutions",
+        "text_level": 1,
+        "bbox": [
+            184,
+            89,
+            754,
+            109
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "On the final exam you will be given a copy of the Laplace table posted with these problems.",
+        "bbox": [
+            112,
+            127,
+            767,
+            143
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 1.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            162,
+            202,
+            176
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Do each of the following directly from the definition of Laplace transform as an integral.",
+        "bbox": [
+            111,
+            179,
+            748,
+            196
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(a) Compute the Laplace transform of $f_{1}(t) = \\mathrm{e}^{at}$ .",
+        "bbox": [
+            111,
+            202,
+            473,
+            219
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(b) Compute the Laplace transform of $f_{2}(t) = t$ .",
+        "bbox": [
+            112,
+            224,
+            460,
+            242
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(c) Let $F(s) = \\mathcal{L}(f; s)$ . Prove the $s$ -derivative rule: $\\mathcal{L}(tf(t); s) = -F'(s)$ .",
+        "bbox": [
+            112,
+            248,
+            640,
+            263
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\text {(a)} \\mathcal {L} (f _ {1}; s) = \\int_ {0} ^ {\\infty} \\mathrm{e} ^ {a t} \\mathrm{e} ^ {- s t}   d s = \\left. \\frac {\\mathrm{e} ^ {(a - s) t}}{a - s} \\right| _ {0} ^ {\\infty} = \\left\\{ \\begin{array}{l l} 1 / (s - a) & \\text {if} \\operatorname{Re} (s) > \\operatorname{Re} (a) \\\\ \\text {divergent} & \\text {if} \\operatorname{Re} (a) \\leq \\operatorname{Re} (s) \\end{array} \\right.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            112,
+            270,
+            666,
+            311
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Of course, we can analytically continue this to the region $\\mathbf{C} - \\{a\\}$ .",
+        "bbox": [
+            111,
+            316,
+            589,
+            334
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathbf {(b)}   \\mathcal {L} (f _ {2}; s) = \\int_ {0} ^ {\\infty} t \\mathrm{e} ^ {- s t}   d s = \\left. \\frac {t \\mathrm{e} ^ {- s t}}{- s} - \\frac {\\mathrm{e} ^ {- s t}}{s ^ {2}} \\right| _ {0} ^ {\\infty} = \\left\\{ \\begin{array}{l l} 1 / s ^ {2} & \\text {if} \\operatorname{Re} (s) > \\operatorname{Re} (0) \\\\ \\text {divergent} & \\text {if} \\operatorname{Re} (0) \\leq \\operatorname{Re} (s) \\end{array} \\right.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            112,
+            339,
+            694,
+            381
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Of course, we can analytically continue this to the region $\\mathbf{C} - \\{0\\}$ .",
+        "bbox": [
+            111,
+            386,
+            591,
+            402
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(c) (See the topic 12 notes.)",
+        "bbox": [
+            112,
+            409,
+            316,
+            426
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\nF ^ {\\prime} (s) = \\frac {d}{d s} \\int_ {0} ^ {\\infty} f (t) \\mathrm{e} ^ {- s t} d t = \\int_ {0} ^ {\\infty} - t f (t) \\mathrm{e} ^ {- s t} d t = \\mathcal {L} (- t f (t); s).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            233,
+            433,
+            702,
+            470
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 2.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            512,
+            202,
+            527
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "For each of the following you can use the Laplace table if it helps.",
+        "bbox": [
+            111,
+            529,
+            589,
+            546
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(a) Compute the Laplace transform of $\\cosh(at)$ .",
+        "bbox": [
+            111,
+            551,
+            455,
+            569
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(b) Compute the Laplace transform of $f(t) = \\begin{cases} 0 & \\text{for } t < 5 \\\\ \\cosh(a(t - 5)) & \\text{for } t > 5 \\end{cases}$ .",
+        "bbox": [
+            111,
+            574,
+            655,
+            617
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(c) Compute the Laplace transform of $f(t) = \\left\\{ \\begin{array}{ll}\\sin (t) & \\text{for } 0\\leq t\\leq \\pi \\\\ 0 & \\text{for } t > \\pi \\end{array} \\right.$",
+        "bbox": [
+            112,
+            623,
+            620,
+            666
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(d) Compute the Laplace transform of $t \\cos(at)$ .",
+        "bbox": [
+            112,
+            671,
+            457,
+            686
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(e) Let $\\Gamma(z) = \\mathcal{L}(t^{z - 1}; s = 1)$ . Show that $\\Gamma(z + 1) = z\\Gamma(z)$",
+        "bbox": [
+            112,
+            694,
+            531,
+            710
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(a) $\\cosh (at) = \\frac{\\mathrm{e}^{at} + \\mathrm{e}^{-at}}{2}$ . So,",
+        "bbox": [
+            112,
+            714,
+            330,
+            744
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathcal {L} (\\cosh (a t); s) = \\frac {1}{2} \\left(\\frac {1}{s - a} + \\frac {1}{s + a}\\right) = \\frac {s}{s ^ {2} - a ^ {2}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            295,
+            753,
+            640,
+            785
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(b) The $t$ -shift rule says $\\mathcal{L}(f;s) = \\mathrm{e}^{-5s}\\mathcal{L}(\\cosh (at);s) = \\boxed{\\mathrm{e}^{-5s}\\frac{s}{s^2 - a^2}}.$",
+        "bbox": [
+            112,
+            800,
+            619,
+            834
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(c) We could do this directly from the integrals. Instead, notice that for t > 0",
+        "bbox": [
+            112,
+            838,
+            665,
+            854
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (t) = \\sin (t) + \\left\\{ \\begin{array}{l l} 0 & \\text {for} t <   \\pi \\\\ \\sin (t - \\pi) & \\text {for} t > \\pi \\end{array} \\right.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            321,
+            863,
+            614,
+            907
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "1",
+        "bbox": [
+            462,
+            926,
+            473,
+            939
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\text { So, } \\mathcal {L} (f; s) = \\mathcal {L} (\\sin (t); s) + \\mathrm{e} ^ {- \\pi s} \\mathcal {L} (\\sin (t); s) = \\boxed {(1 + \\mathrm{e} ^ {- \\pi s}) \\frac {1}{s ^ {2} + 1}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            112,
+            90,
+            584,
+            127
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(d) Let $F(s) = \\mathcal{L}(\\cos (at); s) = \\frac{s}{s^2 + a^2}$ . The $t$ -derivative rule says",
+        "bbox": [
+            111,
+            132,
+            589,
+            162
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathcal {L} (t \\cos (a t); s) = - F ^ {\\prime} (s) = \\frac {s ^ {2} - a ^ {2}}{(s ^ {2} + a ^ {2}) ^ {2}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            331,
+            171,
+            604,
+            208
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(e) Assume $\\operatorname{Re}(z) > 0$ . Let $f(t) = t^z$ . Since $f(0) = 0$ , the $t$ -derivative rule implies",
+        "bbox": [
+            111,
+            224,
+            705,
+            239
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathcal {L} (f ^ {\\prime} (t); s) = s \\mathcal {L} (f (t); s) = s \\mathcal {L} (t ^ {z}; s).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            334,
+            253,
+            602,
+            270
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Since $f'(t) = z t^{z - 1}$ , we also have $\\mathcal{L}(f'(t); s) = z \\mathcal{L}(t^{z - 1}; s)$ .",
+        "bbox": [
+            111,
+            282,
+            537,
+            299
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Thus $z\\mathcal{L}(t^{z - 1};s) = s\\mathcal{L}(t^z;s)$ . The result now follows by setting $s = 1$ .",
+        "bbox": [
+            112,
+            305,
+            612,
+            323
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Problem 3.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            366,
+            202,
+            381
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(a) Use the Laplace transform to solve the differential equation $x' + x = te^{2t}$ , with $x(0) = 3$ .",
+        "bbox": [
+            112,
+            383,
+            772,
+            400
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Find the Laplace inverse using the formula involving the sums of residues. (Be sure to verify that the hypotheses of the theorem hold.)",
+        "bbox": [
+            111,
+            406,
+            823,
+            440
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "First, the Laplace transform of $te^{2t} = -\\frac{d}{ds}\\left(\\frac{1}{s - 2}\\right) = \\frac{1}{(s - 2)^2}$ .",
+        "bbox": [
+            111,
+            444,
+            573,
+            477
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Now, take the Laplace transform of the differential equation",
+        "bbox": [
+            111,
+            481,
+            547,
+            497
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n(s X (s) - x (0)) + X (s) = \\frac {1}{(s - 2) ^ {2}} \\Rightarrow X (s) = \\frac {1}{(s + 1) (s - 2) ^ {2}} + \\frac {3}{x + 1}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            210,
+            506,
+            727,
+            542
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Since $X(s)$ decays faster than $1 / s$ we can apply this inversion formula using the sums of the residues.",
+        "bbox": [
+            111,
+            550,
+            823,
+            568
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\nx (t) = \\sum \\text { residues   of } e ^ {s t} X (s).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            354,
+            577,
+            581,
+            602
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "We split $\\mathrm{e}^{st}X(s)$ into two pieces $F_{1}(s) = \\frac{\\mathrm{e}^{st}}{(s - 2)^{2}(s + 1)}$ and $F_{2}(s) = \\frac{3}{s + 1}$ . $F_{1}$ has poles at $s = 2$ and $s = -1$ .",
+        "bbox": [
+            109,
+            609,
+            825,
+            659
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "At $s = 2$ : Let $G(s) = (s - 2)^2 F_1(s) = \\frac{\\mathrm{e}^{st}}{s + 1}$ . $G(s)$ is analytic at $s = 2$ , so $G(s) = G(2) + G'(2)(s - 2) + \\ldots$ . Thus,",
+        "bbox": [
+            111,
+            662,
+            823,
+            705
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} \\left(F _ {1}, 2\\right) = G ^ {\\prime} (2) = \\frac {t \\mathrm{e} ^ {2 t} 3 - \\mathrm{e} ^ {2 t}}{3 ^ {2}} = \\frac {t \\mathrm{e} ^ {2 t}}{3} - \\frac {\\mathrm{e} ^ {2 t}}{9}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            297,
+            703,
+            638,
+            739
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\text {   At   } s = - 1 \\text {:   } \\operatorname{Res} (F _ {1}, - 1) = \\lim _ {s \\to - 1} (s + 1) F _ {1} (s) = \\frac {\\mathrm{e} ^ {- t}}{9}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            112,
+            744,
+            483,
+            777
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\text { So }, \\mathcal {L} ^ {- 1} (F _ {1}; t) = \\operatorname{Res} (F _ {1}, 2) + \\operatorname{Res} (F _ {1}, - 1) = \\frac {t \\mathrm{e} ^ {2 t}}{3} - \\frac {\\mathrm{e} ^ {2 t}}{9} + \\frac {\\mathrm{e} ^ {- t}}{9}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            111,
+            780,
+            563,
+            814
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\text { Clearly, } \\mathcal {L} ^ {- 1} (F _ {2}; t) = 3 \\mathrm{e} ^ {- t}. \\text {   Thus,   } \\boxed {x (t) = \\frac {t \\mathrm{e} ^ {2 t}}{3} - \\frac {\\mathrm{e} ^ {2 t}}{9} + \\frac {\\mathrm{e} ^ {- t}}{9} + 3 \\mathrm{e} ^ {- t}.}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            111,
+            819,
+            591,
+            857
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(b) Solve $y' - y = \\begin{cases} 0 & \\text{for } t < 1 \\\\ 1 & \\text{for } t > 1 \\end{cases}$ , with $y(0) = 0$ .",
+        "bbox": [
+            112,
+            863,
+            475,
+            907
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "18.04 Practice Laplace transform, Spring 2018 Solutions",
+        "bbox": [
+            114,
+            47,
+            527,
+            64
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "2",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Why does the inversion formula involving sums of residues not apply?",
+        "bbox": [
+            112,
+            92,
+            617,
+            109
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Let $f(t) = \\begin{cases} 0 & \\text{for } t < 1 \\\\ 1 & \\text{for } t > 1 \\end{cases}$ . Since $\\mathcal{L}(1; s) = 1 / s$ , the $t$ -shift rule shows that $\\mathcal{L}(f; s) = \\mathrm{e}^{-s} / s$ .",
+        "bbox": [
+            117,
+            114,
+            774,
+            157
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Now take the Laplace transform of the differential equation:",
+        "bbox": [
+            111,
+            161,
+            547,
+            178
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n(s - 1) Y (s) = \\frac {\\mathrm{e} ^ {- s}}{s} \\Rightarrow Y (s) = \\frac {\\mathrm{e} ^ {- s}}{s (s - 1)}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            323,
+            188,
+            611,
+            222
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Using partial fractions we find that",
+        "bbox": [
+            112,
+            233,
+            367,
+            250
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {1}{s (s - 1)} = - \\frac {1}{s} + \\frac {1}{s - 1}, \\quad \\text { so } \\quad \\mathcal {L} ^ {- 1} \\left(\\frac {1}{s (s - 1)}; t\\right) = - 1 + e ^ {t}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            241,
+            262,
+            697,
+            297
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Now using the t-shift rule we have",
+        "bbox": [
+            112,
+            309,
+            366,
+            325
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\ny (t) = \\left\\{ \\begin{array}{l l} 0 & \\text {for t <   1} \\\\ - 1 + \\mathrm{e} ^ {t - 1} & \\text {for t > 1}. \\end{array} \\right.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            349,
+            338,
+            583,
+            383
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Problem 4.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            430,
+            202,
+            445
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Use the Laplace transform to solve the differential equation $x'' + x = \\sin(t)$ , with $x(0) = 0$ , $x'(0) = 0$ . (Hint: use the table to do the Laplace inverse.)",
+        "bbox": [
+            111,
+            446,
+            821,
+            481
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "The zero initial conditions make taking the Laplace transform of the differential equation easy",
+        "bbox": [
+            112,
+            487,
+            789,
+            503
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n(s ^ {2} + 1) X (s) = \\frac {1}{s ^ {2} + 1} \\Rightarrow X (s) = \\frac {1}{(s ^ {2} + 1) ^ {2}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            303,
+            515,
+            633,
+            550
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "This is in our Laplace table. So, $x(t) = \\frac{1}{2} (\\sin(t) - t \\cos(t))$ .",
+        "bbox": [
+            112,
+            564,
+            553,
+            599
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "18.04 Practice Laplace transform, Spring 2018 Solutions",
+        "bbox": [
+            114,
+            47,
+            527,
+            64
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "3",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Spring 2018",
+        "bbox": [
+            104,
+            175,
+            202,
+            193
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "18.04 Complex Variables with Applications",
+        "bbox": [
+            107,
+            152,
+            483,
+            172
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms.",
+        "bbox": [
+            104,
+            244,
+            808,
+            263
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "MIT OpenCourseWare\nhttps://ocw.mit.edu",
+        "bbox": [
+            104,
+            70,
+            277,
+            104
+        ],
+        "page_idx": 3
+    }
+]

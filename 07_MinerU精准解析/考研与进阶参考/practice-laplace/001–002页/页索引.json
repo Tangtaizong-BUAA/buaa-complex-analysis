@@ -1,0 +1,293 @@
+[
+    {
+        "type": "text",
+        "text": "18.04 Practice Laplace transform, Spring 2018",
+        "text_level": 1,
+        "bbox": [
+            233,
+            89,
+            705,
+            109
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "On the final exam you will be given a copy of the Laplace table posted with these problems.",
+        "bbox": [
+            111,
+            131,
+            774,
+            148
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 1.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            169,
+            202,
+            184
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Do each of the following directly from the definition of Laplace transform as an integral.",
+        "bbox": [
+            111,
+            186,
+            750,
+            203
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(a) Compute the Laplace transform of $f_{1}(t) = \\mathrm{e}^{at}$ .",
+        "bbox": [
+            111,
+            209,
+            473,
+            224
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(b) Compute the Laplace transform of $f_{2}(t)=t$ .",
+        "bbox": [
+            112,
+            232,
+            460,
+            250
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(c) Let $F(s) = \\mathcal{L}(f; s)$ . Prove the $s$ -derivative rule: $\\mathcal{L}(tf(t); s) = -F'(s)$ .",
+        "bbox": [
+            112,
+            253,
+            638,
+            271
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 2.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            292,
+            202,
+            308
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "For each of the following you can use the Laplace table if it helps.",
+        "bbox": [
+            111,
+            310,
+            589,
+            327
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(a) Compute the Laplace transform of $\\cosh(at)$ .",
+        "bbox": [
+            112,
+            334,
+            457,
+            349
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(b) Compute the Laplace transform of $f(t) = \\begin{cases} 0 & \\text{for } t < 5 \\\\ \\cosh(a(t - 5)) & \\text{for } t > 5 \\end{cases}$ .",
+        "bbox": [
+            111,
+            354,
+            656,
+            398
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(c) Compute the Laplace transform of $f(t) = \\left\\{ \\begin{array}{ll}\\sin (t) & \\text{for } 0\\leq t\\leq \\pi \\\\ 0 & \\text{for } t > \\pi \\end{array} \\right.$",
+        "bbox": [
+            112,
+            404,
+            620,
+            448
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(d) Compute the Laplace transform of $t \\cos(at)$ .",
+        "bbox": [
+            112,
+            452,
+            457,
+            469
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(e) Let $\\Gamma(z) = \\mathcal{L}(t^{z - 1}; s = 1)$ . Show that $\\Gamma(z + 1) = z\\Gamma(z)$",
+        "bbox": [
+            112,
+            474,
+            532,
+            492
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 3.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            513,
+            202,
+            529
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(a) Use the Laplace transform to solve the differential equation $x' + x = te^{2t}$ , with $x(0) = 3$ .",
+        "bbox": [
+            111,
+            530,
+            777,
+            547
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Find the Laplace inverse using the formula involving the sums of residues. (Be sure to verify that the hypotheses of the theorem hold.)",
+        "bbox": [
+            111,
+            553,
+            825,
+            587
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(b) Solve $y' - y = \\begin{cases} 0 & \\text{for } t < 1 \\\\ 1 & \\text{for } t > 1 \\end{cases}$ , with $y(0) = 0$ .",
+        "bbox": [
+            112,
+            590,
+            483,
+            635
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Why does the inversion formula involving sums of residues not apply?",
+        "bbox": [
+            112,
+            638,
+            620,
+            657
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 4.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            676,
+            202,
+            693
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Use the Laplace transform to solve the differential equation $x'' + x = \\sin(t)$ , with $x(0) = 0$ , $x'(0) = 0$ . (Hint: use the table to do the Laplace inverse.)",
+        "bbox": [
+            111,
+            694,
+            823,
+            729
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "1",
+        "bbox": [
+            462,
+            926,
+            475,
+            939
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Spring 2018",
+        "bbox": [
+            104,
+            175,
+            202,
+            193
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "18.04 Complex Variables with Applications",
+        "bbox": [
+            107,
+            152,
+            483,
+            172
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms.",
+        "bbox": [
+            104,
+            244,
+            808,
+            263
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "MIT OpenCourseWare\nhttps://ocw.mit.edu",
+        "bbox": [
+            104,
+            70,
+            277,
+            104
+        ],
+        "page_idx": 1
+    }
+]

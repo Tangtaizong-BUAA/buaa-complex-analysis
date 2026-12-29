@@ -1,0 +1,33 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>复变函数与积分变换 · 习题库</title>
+<link rel=stylesheet href="assets/katex.min.css"><script src="assets/katex.min.js"></script><script src="assets/auto-render.min.js"></script>
+<style>*{box-sizing:border-box}body{margin:0;background:#f5f4ee;color:#15314a;font:16px/1.7 system-ui}main{max-width:1120px;margin:auto;padding:24px}h1{font:700 clamp(24px,4vw,38px) serif}small,aside{color:#58687a;font-size:14px}nav{display:flex;flex-wrap:wrap;gap:9px;position:sticky;top:0;background:#f5f4ee;padding:14px 0;z-index:5}input,select,button{background:white;border:1px solid #c9d1d3;border-radius:8px;padding:10px;color:inherit;font-size:15px}input{flex:1;min-width:155px}button,a,summary{cursor:pointer;color:#006857}article{background:white;border-radius:10px;margin:14px 0;padding:18px;overflow-wrap:anywhere}td,th{border:1px solid #ccc;padding:4px}table{border-collapse:collapse}section{white-space:pre-wrap;max-height:30em;overflow:auto;margin:15px 0}img{max-width:100%;display:block;margin:12px auto}.katex-display{overflow:auto;padding:6px}a{margin-right:15px}summary{padding:6px 0}b{display:block;margin:5px 0}</style>
+<main><small>百航全书　/　北航　·　MINERU 云解析</small><h1>复变函数与积分变换</h1>
+<a href="题库目录.md">Markdown 目录</a> <a href="../复变函数与积分变换/试题索引.html">原卷索引</a><aside>按题号自动分段，可能包含小题、解答或跨页片段。公式和题号请对照原页。相关资料按卷名关联。</aside>
+<nav><input id=q placeholder="搜索年份、题干、公式或文件编号"><select id=mode><option>题段</option><option>整卷</option></select><select id=kind><option value="">全部类型</option></select><select id=topic><option value="">全部知识点</option></select><button id=reset>重置</button></nav>
+<small id=stat></small><div id=results></div><button id=more>加载更多</button></main>
+<script src="assets/data.js"></script><script>
+const el=id=>document.getElementById(id),D=Object.fromEntries(docs.map(d=>[d.id,d])),esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+for(const [k,v] of [['kind',docs.map(x=>x.kind)],['topic',parts.flatMap(x=>x.tags)]])for(let t of [...new Set(v)])el(k).add(new Option(t,t))
+let arr=[],n=0
+function run(){
+ const terms=el('q').value.toLowerCase().trim().split(/\s+/),t=el('topic').value,k=el('kind').value
+ arr=(el('mode').selectedIndex?docs:parts).filter(x=>{let d=D[x.id];return (!k||d.kind===k)&&(!t||x.tags.includes(t))&&terms.every(s=>(x.id+' '+(x.key||'')+' '+d.name+' '+x.text+' '+x.tags.join(' ')).toLowerCase().includes(s))})
+ n=0;el('results').replaceChildren();el('stat').textContent=docs.length+' 份原件　·　'+parts.length+' 个题段　/　当前匹配 '+arr.length+' 条';show()
+}
+function show(){
+ for(let x of arr.slice(n,n+12)){
+ let d=D[x.id],a=document.createElement('article'),p='文档/'+x.id+'/'
+ a.innerHTML='<small>'+esc(x.key||x.id)+' · '+d.kind+'　'+esc(x.tags.join(' / '))+'</small><b>'+esc(d.name)+'</b><section></section><a target="_blank" href="'+p+'full.md">整卷 MD</a><a target="_blank" href="'+p+'题段.md">分题 MD</a><a target="_blank" href="'+d.src+'">原件</a>'+(d.original?'<a href="'+p+'首次云解析/full.md" target="_blank">首次解析</a>':'')+d.related.filter(y=>D[y]).map(y=>'<a href="#'+y+'" title="'+esc(D[y].name)+'">'+(D[y].kind==='解答与评分'?'答案或评分 ':'相关 ')+y+'</a>').join('')+'<details><summary>查看原页图片</summary></details>'
+ let s=a.querySelector('section');s.innerHTML=esc(x.text).replace(/&lt;(\/?(?:table|tr|th|td|sub|sup|br|b|i))&gt;/gi,'<$1>').replace(/\*\*([^*\n]+)\*\*/g,'<strong>$1</strong>').replace(/^#{1,5} /gm,'').replace(/!\[.*?\]\((images\/[\w.-]+)\)/g,'<img loading="lazy" src="'+p+'$1">')
+ if(window.renderMathInElement)renderMathInElement(s,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,strict:'ignore'})
+ a.querySelector('details').ontoggle=e=>{let z=e.target;if(z.open&&!z.querySelector('img'))for(let i of x.pages){let im=new Image();im.loading='lazy';im.src=p+'pages/'+i+'.jpg';z.append(im)}}
+ el('results').append(a)
+ }
+ n+=12;el('more').hidden=n>=arr.length
+}
+for(let k of ['q','kind','mode','topic'])el(k).oninput=run
+el('more').onclick=show;el('reset').onclick=()=>{for(let k of ['kind','mode','topic'])el(k).selectedIndex=0;el('q').value='';location.hash="";run()}
+
+window.onhashchange=()=>{let id=location.hash.slice(1);if(!D[id])return;el('kind').selectedIndex=el('topic').selectedIndex=0;el('q').value=id;el('mode').selectedIndex=1;run();window.scrollTo(0,0)}
+run();window.onhashchange()
+</script></html>

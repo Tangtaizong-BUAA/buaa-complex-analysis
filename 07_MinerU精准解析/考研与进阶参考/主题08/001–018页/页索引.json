@@ -1,0 +1,4805 @@
+[
+    {
+        "type": "text",
+        "text": "Topic 8 Notes Jeremy Orloff",
+        "text_level": 1,
+        "bbox": [
+            398,
+            89,
+            540,
+            126
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "8 Residue Theorem",
+        "text_level": 2,
+        "bbox": [
+            112,
+            156,
+            330,
+            175
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "8.1 Poles and zeros",
+        "text_level": 2,
+        "bbox": [
+            112,
+            196,
+            290,
+            213
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "We remind you of the following terminology: Suppose $f(z)$ is analytic at $z_{0}$ and",
+        "bbox": [
+            112,
+            229,
+            692,
+            247
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = a _ {n} (z - z _ {0}) ^ {n} + a _ {n + 1} (z - z _ {0}) ^ {n + 1} + \\ldots ,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            308,
+            257,
+            630,
+            273
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "with $a_{n} \\neq 0$ . Then we say $f$ has a zero of order $n$ at $z_{0}$ . If $n = 1$ we say $z_{0}$ is a simple zero.",
+        "bbox": [
+            112,
+            284,
+            767,
+            301
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Suppose f has an isolated singularity at $z_{0}$ and Laurent series",
+        "bbox": [
+            111,
+            308,
+            563,
+            325
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {b _ {n}}{(z - z _ {0}) ^ {n}} + \\frac {b _ {n - 1}}{(z - z _ {0}) ^ {n - 1}} + \\ldots + \\frac {b _ {1}}{z - z _ {0}} + a _ {0} + a _ {1} (z - z _ {0}) + \\ldots\n$$",
+        "text_format": "latex",
+        "bbox": [
+            212,
+            332,
+            723,
+            369
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "which converges on $0 < |z - z_0| < R$ and with $b_n \\neq 0$ . Then we say $f$ has a pole of order $n$ at $z_0$ . If $n = 1$ we say $z_0$ is a simple pole.",
+        "bbox": [
+            111,
+            377,
+            823,
+            412
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "There are several examples in the Topic 7 notes. Here is one more",
+        "bbox": [
+            112,
+            417,
+            591,
+            434
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Example 8.1.",
+        "bbox": [
+            112,
+            441,
+            217,
+            457
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {z + 1}{z ^ {3} (z ^ {2} + 1)}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            398,
+            455,
+            537,
+            489
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "has isolated singularities at $z = 0, \\pm i$ and a zero at z = -1. We will show that z = 0 is a pole of order 3, $z = \\pm i$ are poles of order 1 and z = -1 is a zero of order 1. The style of argument is the same in each case.",
+        "bbox": [
+            111,
+            492,
+            826,
+            542
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{At} z = 0:\n$$",
+        "text_format": "latex",
+        "bbox": [
+            112,
+            550,
+            184,
+            565
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {1}{z ^ {3}} \\cdot \\frac {z + 1}{z ^ {2} + 1}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            393,
+            561,
+            542,
+            594
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Call the second factor $g(z)$ . Since $g(z)$ is analytic at z = 0 and $g(0) = 1$ , it has a Taylor series",
+        "bbox": [
+            111,
+            597,
+            784,
+            614
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng (z) = \\frac {z + 1}{z ^ {2} + 1} = 1 + a _ {1} z + a _ {2} z ^ {2} + \\ldots\n$$",
+        "text_format": "latex",
+        "bbox": [
+            328,
+            622,
+            604,
+            655
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Therefore",
+        "bbox": [
+            112,
+            662,
+            189,
+            676
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {1}{z ^ {3}} + \\frac {a _ {1}}{z ^ {2}} + \\frac {a _ {2}}{z} + \\dots .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            364,
+            672,
+            573,
+            705
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "This shows $z = 0$ is a pole of order 3.",
+        "bbox": [
+            112,
+            709,
+            387,
+            724
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "At $z = i$ : $f(z) = \\frac{1}{z - i} \\cdot \\frac{z + 1}{z^3(z + i)}$ . Call the second factor $g(z)$ . Since $g(z)$ is analytic at $z = i$ , it has a Taylor series",
+        "bbox": [
+            111,
+            729,
+            825,
+            766
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng (z) = \\frac {z + 1}{z ^ {3} (z + i)} = a _ {0} + a _ {1} (z - i) + a _ {2} (z - i) ^ {2} + \\dots\n$$",
+        "text_format": "latex",
+        "bbox": [
+            279,
+            765,
+            655,
+            797
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "where $a_0 = g(i) \\neq 0$ . Therefore",
+        "bbox": [
+            112,
+            803,
+            344,
+            819
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {a _ {0}}{z - i} + a _ {1} + a _ {2} (z - i) + \\dots .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            334,
+            828,
+            602,
+            859
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "This shows $z = i$ is a pole of order 1.",
+        "bbox": [
+            112,
+            864,
+            383,
+            881
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "The arguments for z = -i and z = -1 are similar.",
+        "bbox": [
+            112,
+            888,
+            473,
+            904
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "1",
+        "bbox": [
+            462,
+            926,
+            473,
+            939
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "8.2 Words: Holomorphic and meromorphic",
+        "text_level": 2,
+        "bbox": [
+            111,
+            90,
+            498,
+            109
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Definition. A function that is analytic on a region A is called holomorphic on A.",
+        "bbox": [
+            111,
+            125,
+            694,
+            142
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A function that is analytic on A except for a set of poles of finite order is called meromorphic on A.",
+        "bbox": [
+            112,
+            148,
+            823,
+            165
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Example 8.2. Let",
+        "bbox": [
+            112,
+            171,
+            250,
+            186
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {z + z ^ {2} + z ^ {3}}{(z - 2) (z - 3) (z - 4) (z - 5)}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            333,
+            185,
+            602,
+            220
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "This is meromorphic on C with (simple) poles at z = 2, 3, 4, 5.",
+        "bbox": [
+            111,
+            222,
+            565,
+            239
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "8.3 Behavior of functions near zeros and poles",
+        "text_level": 2,
+        "bbox": [
+            111,
+            263,
+            517,
+            281
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "The basic idea is that near a zero of order n, a function behaves like $(z - z_{0})^{n}$ and near a pole of order n, a function behaves like $1/(z - z_{0})^{n}$ . The following make this a little more precise.",
+        "bbox": [
+            111,
+            297,
+            825,
+            330
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Behavior near a zero. If f has a zero of order n at $z_{0}$ then near $z_{0}$ ,",
+        "bbox": [
+            112,
+            337,
+            599,
+            354
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) \\approx a _ {n} (z - z _ {0}) ^ {n},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            393,
+            359,
+            542,
+            378
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "for some constant $a_{n}$ .",
+        "bbox": [
+            112,
+            385,
+            267,
+            401
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Proof. By definition $f$ has a Taylor series around $z_0$ of the form",
+        "bbox": [
+            112,
+            407,
+            575,
+            424
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} & f (z) = a _ {n} (z - z _ {0}) ^ {n} + a _ {n + 1} (z - z _ {0}) ^ {n + 1} + \\dots \\\\ & \\qquad = a _ {n} (z - z _ {0}) ^ {n} \\left(1 + \\frac {a _ {n + 1}}{a _ {n}} (z - z _ {0}) + \\frac {a _ {n + 2}}{a _ {n}} (z - z _ {0}) ^ {2} + \\dots\\right) \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            241,
+            430,
+            692,
+            488
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Since the second factor equals 1 at $z_{0}$ , the claim follows.",
+        "bbox": [
+            111,
+            492,
+            522,
+            508
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Behavior near a finite pole. If f has a pole of order n at $z_{0}$ then near $z_{0}$ ,",
+        "bbox": [
+            111,
+            515,
+            640,
+            532
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) \\approx \\frac {b _ {n}}{(z - z _ {0}) ^ {n}},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            401,
+            537,
+            535,
+            571
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "for some constant $b_{n}$ .",
+        "bbox": [
+            112,
+            575,
+            267,
+            593
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Proof. This is nearly identical to the previous argument. By definition $f$ has a Laurent series around $z_0$ of the form",
+        "bbox": [
+            111,
+            598,
+            825,
+            633
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r} f (z) = \\frac {b _ {n}}{(z - z _ {0}) ^ {n}} + \\frac {b _ {n - 1}}{(z - z _ {0}) ^ {n - 1}} + \\ldots + \\frac {b _ {1}}{z - z _ {0}} + a _ {0} + \\ldots \\\\ = \\frac {b _ {n}}{(z - z _ {0}) ^ {n}} \\left(1 + \\frac {b _ {n - 1}}{b _ {n}} (z - z _ {0}) + \\frac {b _ {n - 2}}{b _ {n}} (z - z _ {0}) ^ {2} + \\ldots\\right) \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            248,
+            636,
+            684,
+            713
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Since the second factor equals 1 at $z_{0}$ , the claim follows.",
+        "bbox": [
+            111,
+            715,
+            521,
+            733
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "8.3.1 Picard's theorem and essential singularities",
+        "text_level": 2,
+        "bbox": [
+            111,
+            758,
+            504,
+            773
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Near an essential singularity we have Picard's theorem. We won't prove or make use of this theorem in 18.04. Still, we feel it is pretty enough to warrant showing to you.",
+        "bbox": [
+            111,
+            790,
+            825,
+            824
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Picard's theorem. If $f(z)$ has an essential singularity at $z_0$ then in every neighborhood of $z_0$ , $f(z)$ takes on all possible values infinitely many times, with the possible exception of one value.",
+        "bbox": [
+            111,
+            830,
+            823,
+            864
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Example 8.3. It is easy to see that in any neighborhood of z = 0 the function $w = e^{1/z}$ takes every value except w = 0.",
+        "bbox": [
+            111,
+            869,
+            825,
+            904
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "8",
+        "bbox": [
+            114,
+            47,
+            127,
+            61
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "RESIDUE THEOREM",
+        "bbox": [
+            140,
+            47,
+            307,
+            61
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "2",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "8.3.2 Quotients of functions",
+        "text_level": 2,
+        "bbox": [
+            112,
+            92,
+            341,
+            109
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "We have the following statement about quotients of functions. We could make similar statements if one or both functions has a pole instead of a zero.",
+        "bbox": [
+            111,
+            125,
+            826,
+            159
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Theorem. Suppose f has a zero of order m at $z_{0}$ and g has a zero of order n at $z_{0}$ . Let",
+        "bbox": [
+            112,
+            165,
+            736,
+            181
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\nh (z) = \\frac {f (z)}{g (z)}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            416,
+            194,
+            519,
+            229
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Then",
+        "bbox": [
+            112,
+            239,
+            156,
+            253
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "\\- If $n > m$ then $h(z)$ has a pole of order $n - m$ at $z_0$ .",
+        "bbox": [
+            138,
+            273,
+            519,
+            290
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "\\- If $n < m$ then $h(z)$ has a zero of order $m - n$ at $z_0$ .",
+        "bbox": [
+            138,
+            301,
+            517,
+            318
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "\\- If $n = m$ then $h(z)$ is analytic and nonzero at $z_0$ .",
+        "bbox": [
+            138,
+            330,
+            504,
+            347
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "We can paraphrase this as $h(z)$ has ‘pole’ of order n - m at $z_{0}$ . If n - m is negative then the ‘pole’ is actually a zero.",
+        "bbox": [
+            111,
+            364,
+            823,
+            398
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Proof. You should be able to supply the proof. It is nearly identical to the proofs above: express f and g as Taylor series and take the quotient.",
+        "bbox": [
+            111,
+            404,
+            825,
+            439
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Example 8.4. Let",
+        "bbox": [
+            112,
+            445,
+            250,
+            460
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\nh (z) = \\frac {\\sin (z)}{z ^ {2}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            413,
+            459,
+            522,
+            492
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "We know $\\sin(z)$ has a zero of order 1 at z = 0 and $z^{2}$ has a zero of order 2. So, $h(z)$ has a pole of order 1 at z = 0. Of course, we can see this easily using Taylor series",
+        "bbox": [
+            111,
+            500,
+            826,
+            534
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\nh (z) = \\frac {1}{z ^ {2}} \\left(z - \\frac {z ^ {3}}{3 !} + \\dots\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            367,
+            544,
+            566,
+            580
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "8.4 Residues",
+        "text_level": 2,
+        "bbox": [
+            112,
+            628,
+            238,
+            645
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "In this section we'll explore calculating residues. We've seen enough already to know that this will be useful. We will see that even more clearly when we look at the residue theorem in the next section.",
+        "bbox": [
+            111,
+            662,
+            825,
+            696
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "We introduced residues in the previous topic. We repeat the definition here for completeness.",
+        "bbox": [
+            111,
+            702,
+            782,
+            719
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Definition. Consider the function $f(z)$ with an isolated singularity at $z_{0}$ , i.e. defined on the region $0 < |z - z_{0}| < r$ and with Laurent series (on that region)",
+        "bbox": [
+            111,
+            724,
+            825,
+            758
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\sum_ {n = 1} ^ {\\infty} \\frac {b _ {n}}{(z - z _ {0}) ^ {n}} + \\sum_ {n = 0} ^ {\\infty} a _ {n} (z - z _ {0}) ^ {n}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            323,
+            771,
+            612,
+            815
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "The residue of $f$ at $z_0$ is $b_1$ . This is denoted",
+        "bbox": [
+            111,
+            825,
+            433,
+            842
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (f, z _ {0}) = b _ {1} \\quad \\text { or } \\quad \\operatorname{Res} _ {z = z _ {0}} f = b _ {1}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            334,
+            856,
+            602,
+            881
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "8",
+        "bbox": [
+            114,
+            47,
+            127,
+            61
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "RESIDUE THEOREM",
+        "bbox": [
+            140,
+            47,
+            307,
+            61
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "3",
+        "bbox": [
+            810,
+            47,
+            823,
+            61
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "What is the importance of the residue? If $\\gamma$ is a small, simple closed curve that goes counterclockwise around $b_{1}$ then",
+        "bbox": [
+            111,
+            92,
+            825,
+            126
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\gamma} f (z) = 2 \\pi i b _ {1}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            403,
+            125,
+            532,
+            162
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/317124f432e67f04b7b864e029e4bfea7214ee00633bb11c5a55c916ef200f00.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            380,
+            181,
+            555,
+            301
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "$\\gamma$ small enough to be inside $|z - z_{0}| < r$ , surround $z_{0}$ and contain no other singularity of $f$ . This is easy to see by integrating the Laurent series term by term. The only nonzero integral comes from the term $b_{1}/z$ .",
+        "bbox": [
+            111,
+            313,
+            826,
+            371
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Example 8.5.",
+        "bbox": [
+            112,
+            376,
+            217,
+            393
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\mathrm{e} ^ {1 / 2 z} = 1 + \\frac {1}{2 z} + \\frac {1}{2 (2 z) ^ {2}} + \\dots\n$$",
+        "text_format": "latex",
+        "bbox": [
+            328,
+            388,
+            607,
+            424
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "has an isolated singularity at 0. From the Laurent series we see that $\\operatorname{Res}(f,0)=1/2$ .",
+        "bbox": [
+            111,
+            429,
+            723,
+            446
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Example 8.6.",
+        "bbox": [
+            112,
+            453,
+            218,
+            469
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(i) Let",
+        "bbox": [
+            125,
+            487,
+            184,
+            503
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {1}{z ^ {3}} + \\frac {2}{z ^ {2}} + \\frac {4}{z} + 5 + 6 z.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            374,
+            500,
+            602,
+            532
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "f has a pole of order 3 at z = 0 and $\\text{Res}(f, 0) = 4$ .",
+        "bbox": [
+            151,
+            537,
+            519,
+            554
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(ii) Suppose",
+        "bbox": [
+            120,
+            566,
+            220,
+            584
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {2}{z} + g (z),\n$$",
+        "text_format": "latex",
+        "bbox": [
+            423,
+            580,
+            553,
+            612
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "where g is analytic at z = 0. Then, f has a simple pole at 0 and $\\text{Res}(f, 0) = 2$ .",
+        "bbox": [
+            151,
+            617,
+            715,
+            633
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(iii) Let",
+        "bbox": [
+            117,
+            646,
+            184,
+            662
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\cos (z) = 1 - z ^ {2} / 2! + \\dots .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            366,
+            661,
+            611,
+            679
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Then $f$ is analytic at $z = 0$ and $\\operatorname{Res}(f, 0) = 0$ .",
+        "bbox": [
+            151,
+            688,
+            486,
+            704
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(iv) Let",
+        "bbox": [
+            117,
+            715,
+            184,
+            732
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {\\sin (z)}{z} = \\frac {1}{z} \\left(z - \\frac {z ^ {3}}{3 !} + \\dots\\right) = 1 - \\frac {z ^ {2}}{3 !} + \\dots\n$$",
+        "text_format": "latex",
+        "bbox": [
+            303,
+            729,
+            671,
+            766
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "So, $f$ has a removable singularity at $z = 0$ and $\\operatorname{Res}(f, 0) = 0$ .",
+        "bbox": [
+            151,
+            773,
+            596,
+            789
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Example 8.7. Using partial fractions. Let",
+        "bbox": [
+            112,
+            806,
+            419,
+            824
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {z}{z ^ {2} + 1}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            410,
+            834,
+            527,
+            864
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Find the poles and residues of $f$ .",
+        "bbox": [
+            111,
+            875,
+            352,
+            891
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "page_number",
+        "text": "8",
+        "bbox": [
+            114,
+            47,
+            127,
+            61
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "RESIDUE THEOREM",
+        "bbox": [
+            140,
+            47,
+            307,
+            61
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "page_number",
+        "text": "4",
+        "bbox": [
+            810,
+            47,
+            825,
+            60
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Solution: Using partial fractions we write",
+        "bbox": [
+            111,
+            92,
+            418,
+            109
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {z}{(z - i) (z + i)} = \\frac {1}{2} \\cdot \\frac {1}{z - i} + \\frac {1}{2} \\cdot \\frac {1}{z + i}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            300,
+            119,
+            637,
+            154
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "The poles are at $z = \\pm i$ . We compute the residues at each pole:",
+        "bbox": [
+            111,
+            164,
+            570,
+            181
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{At} z = i:\n$$",
+        "text_format": "latex",
+        "bbox": [
+            112,
+            188,
+            184,
+            204
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {1}{2} \\cdot \\frac {1}{z - i} + \\text {   something   analytic   at   } i.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            308,
+            199,
+            627,
+            231
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Therefore the pole is simple and $\\operatorname{Res}(f, i) = 1/2$ .",
+        "bbox": [
+            111,
+            234,
+            468,
+            252
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{At} z = - i:\n$$",
+        "text_format": "latex",
+        "bbox": [
+            112,
+            258,
+            194,
+            273
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {1}{2} \\cdot \\frac {1}{z + i} + \\text {   something   analytic   at   } - i.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            303,
+            270,
+            632,
+            301
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Therefore the pole is simple and $\\operatorname{Res}(f,-i)=1/2$ .",
+        "bbox": [
+            111,
+            306,
+            483,
+            324
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Example 8.8. Mild warning! Let",
+        "bbox": [
+            111,
+            329,
+            357,
+            347
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = - \\frac {1}{z (1 - z)}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            398,
+            344,
+            537,
+            377
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "then we have the following Laurent expansions for $f$ around $z = 0$ .",
+        "bbox": [
+            111,
+            382,
+            596,
+            398
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "On $0 < |z| < 1$ :",
+        "bbox": [
+            112,
+            405,
+            233,
+            422
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = - \\frac {1}{z} \\cdot \\frac {1}{1 - z} = - \\frac {1}{z} (1 + z + z ^ {2} + \\dots).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            308,
+            419,
+            627,
+            450
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Therefore the pole at $z = 0$ is simple and $\\operatorname{Res}(f,0) = -1$ .",
+        "bbox": [
+            111,
+            455,
+            527,
+            472
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "On $1 < |z| < \\infty$ :",
+        "bbox": [
+            112,
+            479,
+            241,
+            496
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {1}{z ^ {2}} \\cdot \\frac {1}{1 - 1 / z} = \\frac {1}{z ^ {2}} \\left(1 + \\frac {1}{z} + \\frac {1}{z ^ {2}} + \\dots\\right).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            292,
+            492,
+            643,
+            526
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Even though this is a valid Laurent expansion you must not use it to compute the residue at 0. This is because the definition of residue requires that we use the Laurent series on the region $0 < |z - z_{0}| < r$ .",
+        "bbox": [
+            111,
+            532,
+            826,
+            582
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Example 8.9. Let",
+        "bbox": [
+            112,
+            589,
+            248,
+            604
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\log (1 + z).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            398,
+            606,
+            537,
+            623
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "This has a singularity at z = -1, but it is not isolated, so not a pole and therefore there is no residue at z = -1.",
+        "bbox": [
+            111,
+            631,
+            825,
+            664
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "8.4.1 Residues at simple poles",
+        "text_level": 2,
+        "bbox": [
+            111,
+            691,
+            357,
+            709
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Simple poles occur frequently enough that we'll study computing their residues in some detail. Here are a number of ways to spot a simple pole and compute its residue. The justification for all of them goes back to Laurent series.",
+        "bbox": [
+            111,
+            724,
+            826,
+            775
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Suppose $f(z)$ has an isolated singularity at $z = z_{0}$ . Then we have the following properties.",
+        "bbox": [
+            111,
+            781,
+            764,
+            799
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Property 1. If the Laurent series for $f(z)$ has the form",
+        "bbox": [
+            111,
+            804,
+            511,
+            821
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {b _ {1}}{z - z _ {0}} + a _ {0} + a _ {1} (z - z _ {0}) + \\ldots\n$$",
+        "text_format": "latex",
+        "bbox": [
+            357,
+            832,
+            581,
+            868
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "then $f$ has a simple pole at $z_0$ and $\\operatorname{Res}(f, z_0) = b_1$ .",
+        "bbox": [
+            111,
+            878,
+            480,
+            896
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "page_number",
+        "text": "8",
+        "bbox": [
+            114,
+            47,
+            127,
+            61
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "RESIDUE THEOREM",
+        "bbox": [
+            140,
+            47,
+            307,
+            61
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "page_number",
+        "text": "5",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Property 2 If",
+        "text_level": 2,
+        "bbox": [
+            111,
+            92,
+            218,
+            109
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng (z) = (z - z _ {0}) f (z)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            393,
+            109,
+            544,
+            126
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "is analytic at $z_{0}$ then $z_{0}$ is either a simple pole or a removable singularity. In either case $\\operatorname{Res}(f, z_{0}) = g(z_{0})$ . (In the removable singularity case the residue is 0.)",
+        "bbox": [
+            111,
+            135,
+            825,
+            169
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Proof. Directly from the Laurent series for f around $z_{0}$ .",
+        "bbox": [
+            112,
+            175,
+            517,
+            191
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Property 3. If $f$ has a simple pole at $z_0$ then",
+        "bbox": [
+            111,
+            198,
+            441,
+            215
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\lim _ {z \\to z _ {0}} (z - z _ {0}) f (z) = \\mathrm{Res} (f, z _ {0})\n$$",
+        "text_format": "latex",
+        "bbox": [
+            357,
+            229,
+            581,
+            253
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "This says that the limit exists and equals the residue. Conversely, if the limit exists then either the pole is simple, or f is analytic at $z_{0}$ . In both cases the limit equals the residue.",
+        "bbox": [
+            111,
+            266,
+            825,
+            300
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Proof. Directly from the Laurent series for $f$ around $z_0$ .",
+        "bbox": [
+            112,
+            306,
+            519,
+            323
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Property 4. If f has a simple pole at $z_{0}$ and $g(z)$ is analytic at $z_{0}$ then",
+        "bbox": [
+            111,
+            329,
+            620,
+            345
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (f g, z _ {0}) = g (z _ {0}) \\operatorname{Res} (f, z _ {0}).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            351,
+            359,
+            584,
+            377
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "If $g(z_0) \\neq 0$ then",
+        "bbox": [
+            112,
+            391,
+            240,
+            407
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (f / g, z _ {0}) = \\frac {1}{g (z _ {0})} \\operatorname{Res} (f, z _ {0}).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            346,
+            405,
+            591,
+            440
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Proof. Since $z_{0}$ is a simple pole,",
+        "bbox": [
+            112,
+            450,
+            349,
+            468
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {b _ {1}}{z - z _ {0}} + a _ {0} + a _ {1} (z - z _ {0})\n$$",
+        "text_format": "latex",
+        "bbox": [
+            346,
+            479,
+            589,
+            516
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Since $g$ is analytic,",
+        "bbox": [
+            112,
+            526,
+            254,
+            542
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng (z) = c _ {0} + c _ {1} (z - z _ {0}) + \\ldots ,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            362,
+            545,
+            576,
+            561
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "where $c_0 = g(z_0)$ . Multiplying these series together it is clear that",
+        "bbox": [
+            111,
+            569,
+            588,
+            585
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (f g, z _ {0}) = c _ {0} b _ {1} = g (z _ {0}) \\operatorname{Res} (f, z _ {0}). \\quad \\text {QED}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            287,
+            599,
+            650,
+            617
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "The statement about quotients $f / g$ follows from the proof for products because $1 / g$ is analytic at $z_0$ .",
+        "bbox": [
+            111,
+            630,
+            825,
+            665
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Property 5. If $g(z)$ has a simple zero at $z_{0}$ then $1/g(z)$ has a simple pole at $z_{0}$ and",
+        "bbox": [
+            111,
+            671,
+            709,
+            688
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{Res} (1 / g, z _ {0}) = \\frac {1}{g ^ {\\prime} (z _ {0})}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            383,
+            699,
+            553,
+            734
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Proof. The algebra for this is similar to what we've done several times above. The Taylor expansion for $g$ is",
+        "bbox": [
+            111,
+            750,
+            825,
+            782
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng (z) = a _ {1} (z - z _ {0}) + a _ {2} (z - z _ {0}) ^ {2} + \\ldots ,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            328,
+            784,
+            609,
+            803
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "where $a_1 = g'(z_0)$ . So",
+        "bbox": [
+            112,
+            810,
+            277,
+            827
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n{\\frac {1}{g (z)}} = {\\frac {1}{a _ {1} (z - z _ {0})}} \\left({\\frac {1}{1 + {\\frac {a _ {2}}{a _ {1}}} (z - z _ {0}) + \\ldots}}\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            316,
+            825,
+            620,
+            880
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "page_number",
+        "text": "8",
+        "bbox": [
+            114,
+            47,
+            127,
+            61
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "RESIDUE THEOREM",
+        "bbox": [
+            140,
+            47,
+            307,
+            61
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "page_number",
+        "text": "6",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "The second factor on the right is analytic at $z_{0}$ and equals 1 at $z_{0}$ . Therefore we know the Laurent expansion of 1/g is",
+        "bbox": [
+            109,
+            93,
+            826,
+            126
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n{\\frac {1}{g (z)}} = {\\frac {1}{a _ {1} (z - z _ {0})}} \\left(1 + c _ {1} (z - z _ {0}) + \\ldots\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            318,
+            125,
+            617,
+            157
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Clearly the residue is $1/a_{1}=1/g'(z_{0})$ . QED.",
+        "bbox": [
+            111,
+            164,
+            452,
+            181
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Example 8.10. Let",
+        "bbox": [
+            111,
+            186,
+            258,
+            204
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {2 + z + z ^ {2}}{(z - 2) (z - 3) (z - 4) (z - 5)}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            331,
+            202,
+            604,
+            237
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Show all the poles are simple and compute their residues.",
+        "bbox": [
+            111,
+            242,
+            529,
+            258
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Solution: The poles are at $z = 2, 3, 4, 5$ . They are all isolated. We'll look at $z = 2$ the others are similar. Multiplying by $z - 2$ we get",
+        "bbox": [
+            109,
+            265,
+            825,
+            299
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng (z) = (z - 2) f (z) = \\frac {2 + z + z ^ {2}}{(z - 3) (z - 4) (z - 5)}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            305,
+            311,
+            630,
+            345
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "This is analytic at z = 2 and",
+        "bbox": [
+            111,
+            357,
+            321,
+            373
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng (2) = \\frac {8}{- 6} = - \\frac {4}{3}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            398,
+            371,
+            537,
+            402
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "So the pole is simple and $\\operatorname{Res}(f,2) = -4/3$ .",
+        "bbox": [
+            111,
+            407,
+            434,
+            424
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Example 8.11. Let",
+        "bbox": [
+            111,
+            430,
+            258,
+            446
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {1}{\\sin (z)}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            411,
+            445,
+            524,
+            478
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Find all the poles and their residues.",
+        "bbox": [
+            111,
+            483,
+            377,
+            500
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Solution: The poles of $f(z)$ are the zeros of $\\sin(z)$ , i.e. $n\\pi$ for n an integer. Since the derivative",
+        "bbox": [
+            109,
+            506,
+            797,
+            523
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\sin^ {\\prime} (n \\pi) = \\cos (n \\pi) \\neq 0,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            377,
+            536,
+            558,
+            554
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "the zeros are simple and by Property 5 above",
+        "bbox": [
+            111,
+            568,
+            439,
+            585
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (f, n \\pi) = \\frac {1}{\\cos (n \\pi)} = (- 1) ^ {n}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            349,
+            595,
+            584,
+            628
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Example 8.12. Let",
+        "bbox": [
+            111,
+            646,
+            256,
+            662
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {1}{z (z ^ {2} + 1) (z - 2) ^ {2}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            370,
+            660,
+            565,
+            694
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Identify all the poles and say which ones are simple.",
+        "bbox": [
+            111,
+            699,
+            491,
+            715
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Solution: Clearly the poles are at $z = 0, \\pm i, 2$ .",
+        "bbox": [
+            111,
+            723,
+            444,
+            739
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{At} z = 0:\n$$",
+        "text_format": "latex",
+        "bbox": [
+            112,
+            744,
+            187,
+            761
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng (z) = z f (z)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            416,
+            763,
+            519,
+            779
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "is analytic at 0 and $g(0) = 1/4$ . So the pole is simple and the residue is $g(0) = 1/4$ .",
+        "bbox": [
+            111,
+            787,
+            710,
+            805
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{At} z = i:\n$$",
+        "text_format": "latex",
+        "bbox": [
+            112,
+            811,
+            183,
+            825
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng (z) = (z - i) f (z) = \\frac {1}{z (z + i) (z - 2) ^ {2}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            328,
+            823,
+            607,
+            857
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "is analytic at i, the pole is simple and the residue is $g(i)$ .",
+        "bbox": [
+            111,
+            862,
+            517,
+            878
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "At z = -i: This is similar to the case z = i. The pole is simple.",
+        "bbox": [
+            111,
+            885,
+            570,
+            902
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "page_number",
+        "text": "8",
+        "bbox": [
+            114,
+            47,
+            127,
+            61
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "RESIDUE THEOREM",
+        "bbox": [
+            140,
+            47,
+            308,
+            61
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "page_number",
+        "text": "7",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "At $z = 2$ :",
+        "bbox": [
+            111,
+            93,
+            187,
+            108
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng (z) = (z - 2) f (z) = \\frac {1}{z (z ^ {2} + 1) (z - 2)}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            325,
+            104,
+            611,
+            138
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "is not analytic at 2, so the pole is not simple. (It should be obvious that it's a pole of order 2.)",
+        "bbox": [
+            111,
+            143,
+            782,
+            160
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Example 8.13. Let $p(z), q(z)$ be analytic at $z = z_0$ . Assume $p(z_0) \\neq 0$ , $q(z_0) = 0$ , $q'(z_0) \\neq 0$ . Find",
+        "bbox": [
+            111,
+            166,
+            821,
+            184
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\underset {z = z _ {0}} {\\mathrm{Res}} \\frac {p (z)}{q (z)}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            429,
+            195,
+            506,
+            231
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Solution: Since $q'(z_{0}) \\neq 0$ , q has a simple zero at $z_{0}$ . So 1/q has a simple pole at $z_{0}$ and",
+        "bbox": [
+            111,
+            257,
+            748,
+            275
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{Res} (1 / q, z _ {0}) = \\frac {1}{q ^ {\\prime} (z _ {0})}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            385,
+            286,
+            550,
+            321
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Since $p(z_{0}) \\neq 0$ we know",
+        "bbox": [
+            111,
+            332,
+            300,
+            349
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (p / q, z _ {0}) = p (z _ {0}) \\operatorname{Res} (1 / q, z _ {0}) = \\frac {p (z _ {0})}{q ^ {\\prime} (z _ {0})}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            307,
+            361,
+            627,
+            397
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "8.4.2 Residues at finite poles",
+        "text_level": 2,
+        "bbox": [
+            111,
+            419,
+            346,
+            436
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "For higher-order poles we can make statements similar to those for simple poles, but the formulas and computations are more involved. The general principle is the following",
+        "bbox": [
+            111,
+            452,
+            825,
+            487
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Higher order poles. If $f(z)$ has a pole of order k at $z_{0}$ then",
+        "bbox": [
+            111,
+            493,
+            547,
+            510
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng (z) = (z - z _ {0}) ^ {k} f (z)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            388,
+            522,
+            547,
+            541
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "is analytic at $z_0$ and if",
+        "bbox": [
+            111,
+            554,
+            277,
+            571
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng (z) = a _ {0} + a _ {1} (z - z _ {0}) + \\ldots\n$$",
+        "text_format": "latex",
+        "bbox": [
+            364,
+            573,
+            573,
+            589
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "then",
+        "bbox": [
+            111,
+            598,
+            151,
+            612
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (f, z _ {0}) = a _ {k - 1} = \\frac {g ^ {(k - 1)} (z _ {0})}{(k - 1) !}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            349,
+            608,
+            584,
+            645
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Proof. This is clear using Taylor and Laurent series for g and f.",
+        "bbox": [
+            112,
+            657,
+            575,
+            674
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Example 8.14. Let",
+        "bbox": [
+            111,
+            680,
+            258,
+            696
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {\\sinh (z)}{z ^ {5}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            410,
+            694,
+            527,
+            727
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "and find the residue at z = 0.",
+        "bbox": [
+            111,
+            732,
+            323,
+            748
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Solution: We know the Taylor series for",
+        "bbox": [
+            111,
+            755,
+            406,
+            771
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\sinh (z) = z + z ^ {3} / 3! + z ^ {5} / 5! + \\dots\n$$",
+        "text_format": "latex",
+        "bbox": [
+            344,
+            784,
+            591,
+            803
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "(You can find this using $\\sinh(z)=(\\mathrm{e}^{z}-\\mathrm{e}^{-z})/2$ and the Taylor series for $e^{z}$ .) Therefore,",
+        "bbox": [
+            111,
+            816,
+            743,
+            834
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {1}{z ^ {4}} + \\frac {1}{3 ! z ^ {2}} + \\frac {1}{5 !} + \\dots\n$$",
+        "text_format": "latex",
+        "bbox": [
+            359,
+            844,
+            576,
+            878
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "We see $\\operatorname{Res}(f,0) = 0$ .",
+        "bbox": [
+            111,
+            887,
+            274,
+            904
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "page_number",
+        "text": "8",
+        "bbox": [
+            114,
+            47,
+            127,
+            61
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "RESIDUE THEOREM",
+        "bbox": [
+            140,
+            47,
+            307,
+            61
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "page_number",
+        "text": "8",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Note, we could have seen this by realizing that $f(z)$ is an even function.",
+        "bbox": [
+            109,
+            92,
+            630,
+            109
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Example 8.15. Let",
+        "bbox": [
+            112,
+            116,
+            258,
+            132
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {\\sinh (z) \\mathrm{e} ^ {z}}{z ^ {5}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            398,
+            128,
+            535,
+            162
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Find the residue at z = 0.",
+        "bbox": [
+            111,
+            167,
+            300,
+            184
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Solution: It is clear that $\\operatorname{Res}(f,0)$ equals the coefficient of $z^4$ in the Taylor expansion of $\\sinh (z)\\mathrm{e}^z$ . We compute this directly as",
+        "bbox": [
+            109,
+            190,
+            823,
+            224
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\sinh (z) \\mathrm{e} ^ {z} = \\left(z + \\frac {z ^ {3}}{3 !} + \\dots\\right) \\left(1 + z + \\frac {z ^ {2}}{2} + \\frac {z ^ {3}}{3 !} + \\dots\\right) = \\dots + \\left(\\frac {1}{4 !} + \\frac {1}{3 !}\\right) z ^ {4} + \\dots\n$$",
+        "text_format": "latex",
+        "bbox": [
+            169,
+            234,
+            764,
+            271
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "So",
+        "bbox": [
+            112,
+            282,
+            140,
+            297
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (f, 0) = \\frac {1}{3 !} + \\frac {1}{4 !} = \\frac {5}{2 4}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            367,
+            292,
+            571,
+            327
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Example 8.16. Find the residue of",
+        "bbox": [
+            111,
+            335,
+            369,
+            352
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {1}{z (z ^ {2} + 1) (z - 2) ^ {2}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            372,
+            363,
+            563,
+            398
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "at z = 2.",
+        "bbox": [
+            111,
+            407,
+            181,
+            422
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Solution: $g(z) = (z - 2)^{2} f(z) = \\frac{1}{z(z^{2} + 1)}$ is analytic at z = 2. So, the residue we want is the $a_{1}$ term in its Taylor series, i.e. $g'(2)$ . This is easy, if dull, to compute",
+        "bbox": [
+            109,
+            429,
+            826,
+            468
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (f, 2) = g ^ {\\prime} (2) = - \\frac {1 3}{1 0 0}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            367,
+            477,
+            568,
+            510
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "8.4.3 $\\cot (z)$",
+        "bbox": [
+            111,
+            531,
+            217,
+            547
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "The function $\\cot(z)$ turns out to be very useful in applications. This stems largely from the fact that it has simple poles at all multiples of $\\pi$ and the residue is 1 at each pole. We show that first.",
+        "bbox": [
+            109,
+            564,
+            825,
+            599
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Fact. $f(z) = \\cot(z)$ has simple poles at $n\\pi$ for n an integer and $\\operatorname{Res}(f, n\\pi) = 1$ .",
+        "bbox": [
+            111,
+            604,
+            684,
+            621
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Proof.",
+        "bbox": [
+            112,
+            628,
+            163,
+            643
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {\\cos (z)}{\\sin (z)}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            410,
+            642,
+            526,
+            676
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "This has poles at the zeros of $\\sin$ , i.e. at $z = n\\pi$ . At poles $f$ is of the form $p/q$ where $q$ has a simple zero at $z_0$ and $p(z_0) \\neq 0$ . Thus we can use the formula",
+        "bbox": [
+            109,
+            681,
+            825,
+            715
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{Res} (f, z _ {0}) = \\frac {p (z _ {0})}{q ^ {\\prime} (z _ {0})}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            390,
+            726,
+            545,
+            763
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "In our case, we have",
+        "bbox": [
+            111,
+            773,
+            264,
+            787
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (f, n \\pi) = \\frac {\\cos (n \\pi)}{\\cos (n \\pi)} = 1,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            367,
+            785,
+            570,
+            820
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "as claimed.",
+        "bbox": [
+            111,
+            825,
+            200,
+            840
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Sometimes we need more terms in the Laurent expansion of $\\cot(z)$ . There is no known easy formula for the terms, but we can easily compute as many as we need using the following technique.",
+        "bbox": [
+            109,
+            847,
+            826,
+            882
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Example 8.17. Compute the first several terms of the Laurent expansion of $\\cot(z)$ around z = 0.",
+        "bbox": [
+            111,
+            887,
+            805,
+            904
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "page_number",
+        "text": "8",
+        "bbox": [
+            114,
+            47,
+            127,
+            61
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "header",
+        "text": "RESIDUE THEOREM",
+        "bbox": [
+            140,
+            47,
+            308,
+            61
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "page_number",
+        "text": "9",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Solution: Since $\\cot(z)$ has a simple pole at 0 we know",
+        "bbox": [
+            111,
+            93,
+            506,
+            109
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\cot (z) = \\frac {b _ {1}}{z} + a _ {0} + a _ {1} z + a _ {2} z ^ {2} + \\dots\n$$",
+        "text_format": "latex",
+        "bbox": [
+            334,
+            114,
+            601,
+            148
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "We also know",
+        "bbox": [
+            111,
+            151,
+            220,
+            167
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\cot (z) = \\frac {\\cos (z)}{\\sin (z)} = \\frac {1 - z ^ {2} / 2 + z ^ {4} / 4 ! - \\dots}{z - z ^ {3} / 3 ! + z ^ {5} / 5 ! - \\dots}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            310,
+            162,
+            625,
+            200
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Cross multiplying the two expressions we get",
+        "bbox": [
+            111,
+            204,
+            444,
+            220
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left(\\frac {b _ {1}}{z} + a _ {0} + a _ {1} z + a _ {2} z ^ {2} + \\dots\\right) \\left(z - \\frac {z ^ {3}}{3 !} + \\frac {z ^ {5}}{5 !} - \\dots\\right) = 1 - \\frac {z ^ {2}}{2} + \\frac {z ^ {4}}{4 !} - \\dots\n$$",
+        "text_format": "latex",
+        "bbox": [
+            202,
+            224,
+            735,
+            261
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "We can do the multiplication and equate the coefficients of like powers of z.",
+        "bbox": [
+            112,
+            267,
+            661,
+            284
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\nb _ {1} + a _ {0} z + \\left(- \\frac {b _ {1}}{3 !} + a _ {1}\\right) z ^ {2} + \\left(- \\frac {a _ {0}}{3 !} + a _ {2}\\right) z ^ {3} + \\left(\\frac {b _ {1}}{5 !} - \\frac {a _ {1}}{3 !} + a _ {3}\\right) z ^ {4} = 1 - \\frac {z ^ {2}}{2 !} + \\frac {z ^ {4}}{4 !}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            163,
+            289,
+            771,
+            325
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "So, starting from $b_{1}=1$ and $a_{0}=0$ , we get",
+        "bbox": [
+            111,
+            330,
+            444,
+            348
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l r l} - b _ {1} / 3! + a _ {1} = - 1 / 2! & \\Rightarrow & a _ {1} = - 1 / 3 \\\\ - a _ {0} / 3! + a _ {2} = 0 & \\Rightarrow & a _ {2} = 0 \\\\ b _ {1} / 5! - a _ {1} / 3! + a _ {3} = 1 / 4! & \\Rightarrow & a _ {3} = - 1 / 4 5. \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            225,
+            354,
+            709,
+            416
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "As noted above, all the even terms are 0 as they should be. We have",
+        "bbox": [
+            111,
+            428,
+            604,
+            444
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\cot (z) = \\frac {1}{z} - \\frac {z}{3} - \\frac {z ^ {3}}{4 5} + \\dots\n$$",
+        "text_format": "latex",
+        "bbox": [
+            367,
+            450,
+            568,
+            484
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "8.5 Cauchy Residue Theorem",
+        "text_level": 2,
+        "bbox": [
+            111,
+            503,
+            377,
+            523
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "This is one of the major theorems in 18.04. It will allow us to make systematic our previous somewhat ad hoc approach to computing integrals on contours that surround singularities.",
+        "bbox": [
+            111,
+            537,
+            826,
+            573
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Theorem. (Cauchy's residue theorem) Suppose $f(z)$ is analytic in the region $A$ except for a set of isolated singularities. Also suppose $C$ is a simple closed curve in $A$ that doesn't go through any of the singularities of $f$ and is oriented counterclockwise. Then",
+        "bbox": [
+            111,
+            578,
+            826,
+            628
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C} f (z) d z = 2 \\pi i \\sum \\text { residues   of } f \\text { inside } C\n$$",
+        "text_format": "latex",
+        "bbox": [
+            303,
+            633,
+            633,
+            670
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Proof. The proof is based on the following figures. They only show a curve with two singularities inside it, but the generalization to any number of signularities is straightforward. In what follows we are going to abuse language and say pole when we mean isolated singularity, i.e. a finite order pole or an essential singularity ('infinite order pole').",
+        "bbox": [
+            109,
+            679,
+            826,
+            750
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/5f32aed954a17c2a85ec8fe21d4ef8dc8c42944bcf3034876c9dc53c37aa8406.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            235,
+            771,
+            421,
+            900
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/748e93bd198ce64283ac286bae3d83b3f3490f58f5269c416c36bfa5942a8de5.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            493,
+            755,
+            697,
+            902
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "page_number",
+        "text": "8",
+        "bbox": [
+            114,
+            47,
+            127,
+            61
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "RESIDUE THEOREM",
+        "bbox": [
+            140,
+            47,
+            307,
+            61
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "page_number",
+        "text": "10",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "The left figure shows the curve C surrounding two poles $z_{1}$ and $z_{2}$ of f. The right figure shows the same curve with some cuts and small circles added. It is chosen so that there are no poles of f inside it and so that the little circles around each of the poles are so small that there are no other poles inside them. The right hand curve is",
+        "bbox": [
+            109,
+            92,
+            826,
+            161
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\tilde {C} = C _ {1} + C _ {2} - C _ {3} - C _ {2} + C _ {4} + C _ {5} - C _ {6} - C _ {5}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            297,
+            174,
+            638,
+            191
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "The left hand curve is $C = C_1 + C_4$ . Since there are no poles inside $\\tilde{C}$ we have, by Cauchy's theorem,",
+        "bbox": [
+            111,
+            205,
+            825,
+            223
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\tilde {C}} f (z) d z = \\int_ {C _ {1} + C _ {2} - C _ {3} - C _ {2} + C _ {4} + C _ {5} - C _ {6} - C _ {5}} f (z) d z = 0\n$$",
+        "text_format": "latex",
+        "bbox": [
+            274,
+            234,
+            663,
+            273
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Dropping $C_{2}$ and $C_{5}$ , which are both added and subtracted, this becomes",
+        "bbox": [
+            111,
+            282,
+            637,
+            300
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C _ {1} + C _ {4}} f (z) d z = \\int_ {C _ {3} + C _ {6}} f (z) d z\\tag{1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            344,
+            311,
+            591,
+            349
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "If",
+        "bbox": [
+            112,
+            359,
+            133,
+            375
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\ldots + \\frac {b _ {2}}{(z - z _ {1}) ^ {2}} + \\frac {b _ {1}}{z - z _ {1}} + a _ {0} + a _ {1} (z - z _ {1}) + \\ldots\n$$",
+        "text_format": "latex",
+        "bbox": [
+            264,
+            371,
+            669,
+            409
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "is the Laurent expansion of $f$ around $z_{1}$ then",
+        "bbox": [
+            111,
+            414,
+            439,
+            430
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} & {\\int_ {C _ {3}} f (z) d z = \\int_ {C _ {3}} \\ldots + \\frac {b _ {2}}{(z - z _ {1}) ^ {2}} + \\frac {b _ {1}}{z - z _ {1}} + a _ {0} + a _ {1} (z - z _ {1}) + \\ldots d z} \\\\ & {\\qquad = 2 \\pi i b _ {1}} \\\\ & {\\qquad = 2 \\pi i \\operatorname{Res} (f, z _ {1})} \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            212,
+            441,
+            725,
+            521
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Likewise",
+        "bbox": [
+            111,
+            536,
+            184,
+            551
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C _ {6}} f (z) d z = 2 \\pi i \\operatorname{Res} (f, z _ {2}).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            357,
+            546,
+            578,
+            585
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Using these residues and the fact that $C = C_{1} + C_{4}$ , Equation 1 becomes",
+        "bbox": [
+            111,
+            595,
+            637,
+            614
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C} f (z) d z = 2 \\pi i \\left[ \\mathrm{Res} (f, z _ {1}) + \\mathrm{Res} (f, z _ {2}) \\right].\n$$",
+        "text_format": "latex",
+        "bbox": [
+            305,
+            625,
+            630,
+            661
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "That proves the residue theorem for the case of two poles. As we said, generalizing to any number of poles is straightforward.",
+        "bbox": [
+            111,
+            670,
+            825,
+            705
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Example 8.18. Let",
+        "bbox": [
+            111,
+            710,
+            256,
+            728
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {1}{z (z ^ {2} + 1)}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            400,
+            724,
+            537,
+            758
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Compute $\\int f(z)dz$ over each of the contours $C_1, C_2, C_3, C_4$ shown.",
+        "bbox": [
+            111,
+            765,
+            614,
+            800
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "page_number",
+        "text": "8",
+        "bbox": [
+            114,
+            47,
+            127,
+            61
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "header",
+        "text": "RESIDUE THEOREM",
+        "bbox": [
+            140,
+            47,
+            307,
+            61
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "page_number",
+        "text": "11",
+        "bbox": [
+            803,
+            47,
+            823,
+            61
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/a8d965001bb02e0441e636f33fd329b109e184bef925c24991fc69f5ff7c6b7b.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            366,
+            92,
+            563,
+            285
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Solution: The poles of $f(z)$ are at $z = 0, \\pm i$ . Using the residue theorem we just need to compute the residues of each of these poles.",
+        "bbox": [
+            111,
+            301,
+            825,
+            335
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{At} z = 0:\n$$",
+        "text_format": "latex",
+        "bbox": [
+            112,
+            342,
+            187,
+            357
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng (z) = z f (z) = \\frac {1}{z ^ {2} + 1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            380,
+            353,
+            555,
+            386
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "is analytic at 0 so the pole is simple and",
+        "bbox": [
+            111,
+            388,
+            403,
+            407
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (f, 0) = g (0) = 1.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            387,
+            417,
+            550,
+            434
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{At} z = i:\n$$",
+        "text_format": "latex",
+        "bbox": [
+            112,
+            446,
+            183,
+            460
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng (z) = (z - i) f (z) = \\frac {1}{z (z + i)}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            357,
+            457,
+            578,
+            489
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "is analytic at i so the pole is simple and",
+        "bbox": [
+            111,
+            494,
+            400,
+            511
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (f, i) = g (i) = - 1 / 2.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            375,
+            522,
+            562,
+            539
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{At} z = - i:\n$$",
+        "text_format": "latex",
+        "bbox": [
+            112,
+            551,
+            194,
+            566
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng (z) = (z + i) f (z) = \\frac {1}{z (z - i)}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            357,
+            563,
+            578,
+            595
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "is analytic at -i so the pole is simple and",
+        "bbox": [
+            111,
+            599,
+            413,
+            616
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (f, - i) = g (- i) = - 1 / 2.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            362,
+            627,
+            573,
+            643
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Using the residue theorem we have",
+        "bbox": [
+            111,
+            661,
+            370,
+            678
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\int_ {C _ {1}} f (z) d z = 0 (\\text {since} f \\text {is analytic inside} C _ {1}) \\\\ \\int_ {C _ {2}} f (z) d z = 2 \\pi i \\operatorname{Res} (f, i) = - \\pi i \\\\ \\int_ {C _ {3}} f (z) d z = 2 \\pi i [ \\operatorname{Res} (f, i) + \\operatorname{Res} (f, 0) ] = \\pi i \\\\ \\int_ {C _ {4}} f (z) d z = 2 \\pi i [ \\operatorname{Res} (f, i) + \\operatorname{Res} (f, 0) + \\operatorname{Res} (f, - i) ] = 0. \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            248,
+            686,
+            684,
+            844
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Example 8.19. Compute",
+        "bbox": [
+            112,
+            857,
+            297,
+            875
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {| z | = 2} \\frac {5 z - 2}{z (z - 1)} d z.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            397,
+            869,
+            540,
+            909
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "header",
+        "text": "RESIDUE THEOREM",
+        "bbox": [
+            140,
+            47,
+            308,
+            61
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "page_number",
+        "text": "12",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Solution: Let",
+        "bbox": [
+            111,
+            116,
+            215,
+            131
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {5 z - 2}{z (z - 1)}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            403,
+            127,
+            532,
+            160
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "The poles of f are at z = 0, 1 and the contour encloses them both.",
+        "bbox": [
+            111,
+            165,
+            589,
+            181
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/e09fdd36a199ee150344c7596a14c1e4929dcda72d913401ec45cafd365d40eb.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            385,
+            189,
+            555,
+            304
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{At} z = 0:\n$$",
+        "text_format": "latex",
+        "bbox": [
+            112,
+            316,
+            186,
+            330
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng (z) = z f (z) = \\frac {5 z - 2}{(z - 1)}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            377,
+            327,
+            557,
+            359
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "is analytic at 0 so the pole is simple and",
+        "bbox": [
+            111,
+            364,
+            403,
+            382
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (f, 0) = g (0) = 2.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            387,
+            393,
+            550,
+            410
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "At $z = 1$ :",
+        "bbox": [
+            112,
+            429,
+            187,
+            444
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng (z) = (z - 1) f (z) = \\frac {5 z - 2}{z}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            359,
+            439,
+            576,
+            470
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "is analytic at 1 so the pole is simple and",
+        "bbox": [
+            111,
+            474,
+            405,
+            492
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (f, 1) = g (1) = 3.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            387,
+            503,
+            550,
+            521
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "Finally",
+        "bbox": [
+            111,
+            539,
+            169,
+            556
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C} \\frac {5 z - 2}{z (z - 1)} d z = 2 \\pi i [ \\mathrm{Res} (f, 0) + \\mathrm{Res} (f, 1) ] = 1 0 \\pi i.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            271,
+            554,
+            665,
+            589
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "Example 8.20. Compute",
+        "bbox": [
+            111,
+            599,
+            297,
+            616
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {| z | = 1} z ^ {2} \\sin (1 / z) d z.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            388,
+            613,
+            547,
+            652
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "Solution: Let",
+        "bbox": [
+            112,
+            670,
+            215,
+            686
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = z ^ {2} \\sin (1 / z).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            395,
+            684,
+            540,
+            704
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "f has an isolated singularity at z = 0. Using the Taylor series for $\\sin(w)$ we get",
+        "bbox": [
+            111,
+            710,
+            684,
+            729
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz ^ {2} \\sin (1 / z) = z ^ {2} \\left(\\frac {1}{z} - \\frac {1}{3 ! z ^ {3}} + \\frac {1}{5 ! z ^ {5}} - \\dots\\right) = z - \\frac {1 / 6}{z} + \\dots\n$$",
+        "text_format": "latex",
+        "bbox": [
+            253,
+            737,
+            683,
+            771
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "So, $\\operatorname{Res}(f,0)=b_{1}=-1/6$ . Thus the residue theorem gives",
+        "bbox": [
+            111,
+            779,
+            547,
+            797
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {| z | = 1} z ^ {2} \\sin (1 / z) d z = 2 \\pi i \\operatorname{Res} (f, 0) = - \\frac {i \\pi}{3}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            303,
+            806,
+            633,
+            844
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "Example 8.21. Compute",
+        "bbox": [
+            112,
+            859,
+            297,
+            875
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C} \\frac {d z}{z (z - 2) ^ {4}} d z,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            403,
+            873,
+            534,
+            909
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "header",
+        "text": "RESIDUE THEOREM",
+        "bbox": [
+            138,
+            47,
+            308,
+            61
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "page_number",
+        "text": "13",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "where, $C:|z - 2| = 1$",
+        "bbox": [
+            112,
+            92,
+            287,
+            109
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/81bf6be779caab13cfdc7632441c297dcf2a69bf55b03361c232a4a1851c1f2d.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            393,
+            119,
+            535,
+            203
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Solution: Let",
+        "bbox": [
+            111,
+            218,
+            215,
+            234
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {1}{z (z - 2) ^ {4}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            398,
+            229,
+            537,
+            263
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "The singularity at $z = 0$ is outside the contour of integration so it doesn't contribute to the integral. To use the residue theorem we need to find the residue of $f$ at $z = 2$ . There are a number of ways to do this. Here's one:",
+        "bbox": [
+            111,
+            268,
+            825,
+            324
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} \\frac {1}{z} & = \\frac {1}{2 + (z - 2)} \\\\ & = \\frac {1}{2} \\cdot \\frac {1}{1 + (z - 2) / 2} \\\\ & = \\frac {1}{2} \\left(1 - \\frac {z - 2}{2} + \\frac {(z - 2) ^ {2}}{4} - \\frac {(z - 2) ^ {3}}{8} + \\dots\\right) \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            290,
+            330,
+            643,
+            439
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "This is valid on $0 < |z - 2| < 2$ . So,",
+        "bbox": [
+            111,
+            449,
+            377,
+            465
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {1}{(z - 2) ^ {4}} \\cdot \\frac {1}{z} = \\frac {1}{2 (z - 2) ^ {4}} - \\frac {1}{4 (z - 2) ^ {3}} + \\frac {1}{8 (z - 2) ^ {2}} - \\frac {1}{1 6 (z - 2)} + \\dots\n$$",
+        "text_format": "latex",
+        "bbox": [
+            192,
+            474,
+            743,
+            510
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Thus, $\\operatorname{Res}(f, 2) = -1 / 16$ and",
+        "bbox": [
+            111,
+            518,
+            333,
+            536
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C} f (z) d z = 2 \\pi i \\operatorname{Res} (f, 2) = - \\frac {\\pi i}{8}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            336,
+            546,
+            601,
+            583
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Example 8.22. Compute",
+        "bbox": [
+            111,
+            597,
+            297,
+            614
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C} \\frac {1}{\\sin (z)} d z\n$$",
+        "text_format": "latex",
+        "bbox": [
+            419,
+            612,
+            519,
+            648
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "over the contour C shown.",
+        "bbox": [
+            111,
+            652,
+            308,
+            667
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/6581dc39c9406b81368626dc02f1ecf1a5679ad02cf97800e72b33cc96129aba.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            269,
+            672,
+            648,
+            811
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Solution: Let",
+        "bbox": [
+            112,
+            829,
+            215,
+            844
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = 1 / \\sin (z).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            403,
+            845,
+            532,
+            863
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "There are 3 poles of $f$ inside $C$ at $0, \\pi$ and $2\\pi$ . We can find the residues by taking the limit of $(z - z_0)f(z)$ . Each of the limits is computed using L'Hospital's rule. (This is valid, since the rule is just a statement about power series. We could also have used Property 5 from the section on residues of simple poles above.)",
+        "bbox": [
+            111,
+            871,
+            826,
+            905
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "page_number",
+        "text": "8",
+        "bbox": [
+            114,
+            47,
+            127,
+            61
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "header",
+        "text": "RESIDUE THEOREM",
+        "bbox": [
+            140,
+            47,
+            307,
+            61
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "page_number",
+        "text": "14",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            109,
+            92,
+            826,
+            127
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{At} z = 0:\n$$",
+        "text_format": "latex",
+        "bbox": [
+            112,
+            133,
+            187,
+            148
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\lim _ {z \\to 0} \\frac {z}{\\sin (z)} = \\lim _ {z \\to 0} \\frac {1}{\\cos (z)} = 1.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            359,
+            143,
+            576,
+            178
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Since the limit exists, z = 0 is a simple pole and",
+        "bbox": [
+            111,
+            181,
+            465,
+            199
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (f, 0) = 1.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            413,
+            212,
+            524,
+            228
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{At} z = \\pi :\n$$",
+        "text_format": "latex",
+        "bbox": [
+            111,
+            250,
+            189,
+            263
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\lim _ {z \\rightarrow \\pi} \\frac {z - \\pi}{\\sin (z)} = \\lim _ {z \\rightarrow \\pi} \\frac {1}{\\cos (z)} = - 1.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            352,
+            258,
+            584,
+            292
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Since the limit exists, $z = \\pi$ is a simple pole and",
+        "bbox": [
+            111,
+            297,
+            467,
+            314
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (f, \\pi) = - 1.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            406,
+            327,
+            529,
+            343
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "At $z = 2\\pi$ : The same argument shows",
+        "bbox": [
+            111,
+            362,
+            393,
+            378
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (f, 2 \\pi) = 1.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            406,
+            392,
+            529,
+            409
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Now, by the residue theorem",
+        "bbox": [
+            111,
+            422,
+            325,
+            439
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {C} f (z) d z = 2 \\pi i [ \\operatorname{Res} (f, 0) + \\operatorname{Res} (f, \\pi) + \\operatorname{Res} (f, 2 \\pi) ] = 2 \\pi i.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            240,
+            449,
+            694,
+            484
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "8.6 Residue at $\\infty$",
+        "text_level": 2,
+        "bbox": [
+            112,
+            507,
+            274,
+            525
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "The residue at $\\infty$ is a clever device that can sometimes allow us to replace the computation of many residues with the computation of a single residue.",
+        "bbox": [
+            109,
+            541,
+            825,
+            575
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Suppose that $f$ is analytic in $\\mathbf{C}$ except for a finite number of singularities. Let $C$ be a positively oriented curve that is large enough to contain all the singularities.",
+        "bbox": [
+            109,
+            580,
+            825,
+            614
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/fff50b627a68b5e697250758f3b77f2e749a94e016503e108f24192825ccbd19.jpg",
+        "image_caption": [
+            "All the poles of $f$ are inside $C$"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            388,
+            623,
+            557,
+            747
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Definition. We define the residue of f at infinity by",
+        "bbox": [
+            111,
+            776,
+            491,
+            792
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{Res} (f, \\infty) = - \\frac {1}{2 \\pi i} \\int_ {C} f (z) d z.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            352,
+            801,
+            584,
+            839
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "We should first explain the idea here. The interior of a simple closed curve is everything to left as you traverse the curve. The curve C is oriented counterclockwise, so its interior contains all the poles of f. The residue theorem says the integral over C is determined by the residues of these poles.",
+        "bbox": [
+            109,
+            853,
+            826,
+            906
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "page_number",
+        "text": "8",
+        "bbox": [
+            114,
+            47,
+            127,
+            61
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "header",
+        "text": "RESIDUE THEOREM",
+        "bbox": [
+            140,
+            47,
+            308,
+            61
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "page_number",
+        "text": "15",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "On the other hand, the interior of the curve $-C$ is everything outside of $C$ . There are no poles of $f$ in that region. If we want the residue theorem to hold (which we do -it's that important) then the only option is to have a residue at $\\infty$ and define it as we did.",
+        "bbox": [
+            109,
+            92,
+            826,
+            143
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "The definition of the residue at infinity assumes all the poles of $f$ are inside $C$ . Therefore the residue theorem implies",
+        "bbox": [
+            111,
+            148,
+            825,
+            183
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (f, \\infty) = - \\sum \\text {   the   residues   of   } f.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            330,
+            180,
+            604,
+            204
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "To make this useful we need a way to compute the residue directly. This is given by the following theorem.",
+        "bbox": [
+            111,
+            209,
+            825,
+            242
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "Theorem. If $f$ is analytic in $\\mathbf{C}$ except for a finite number of singularities then",
+        "bbox": [
+            111,
+            250,
+            674,
+            266
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (f, \\infty) = - \\operatorname{Res} \\left(\\frac {1}{w ^ {2}} f (1 / w), 0\\right).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            330,
+            277,
+            604,
+            309
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "Proof. The proof is just a change of variables: $w = 1 / z$ .",
+        "bbox": [
+            111,
+            325,
+            519,
+            343
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "image",
+        "img_path": "images/a1609ff3d637ca5216f171ff889b4e265d11b67e599e8d9b74acaa879b43f9b7.jpg",
+        "image_caption": [
+            "Change of variable: w = 1/z"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            220,
+            349,
+            718,
+            488
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "First note that z = 1/w and",
+        "bbox": [
+            111,
+            517,
+            316,
+            532
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "text": "$$\nd z = - (1 / w ^ {2}) d w.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            395,
+            532,
+            540,
+            550
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "Next, note that the map w = 1/z carries the positively oriented z-circle of radius R to the negatively oriented w-circle of radius 1/R. (To see the orientation, follow the circled points 1, 2, 3, 4 on C in the z-plane as they are mapped to points on $\\tilde{C}$ in the w-plane.) Thus,",
+        "bbox": [
+            109,
+            559,
+            825,
+            611
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{Res} (f, \\infty) = - \\frac {1}{2 \\pi i} \\int_ {C} f (z) d z = \\frac {1}{2 \\pi i} \\int_ {\\tilde {C}} f (1 / w) \\frac {1}{w ^ {2}} d w\n$$",
+        "text_format": "latex",
+        "bbox": [
+            259,
+            621,
+            676,
+            657
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "Finally, note that z = 1/w maps all the poles inside the circle C to points outside the circle $\\tilde{C}$ . So the only possible pole of $(1/w^{2})f(1/w)$ that is inside $\\tilde{C}$ is at w = 0. Now, since $\\tilde{C}$ is oriented clockwise, the residue theorem says",
+        "bbox": [
+            111,
+            669,
+            825,
+            720
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {1}{2 \\pi i} \\int_ {\\tilde {C}} f (1 / w) \\frac {1}{w ^ {2}} d w = - \\operatorname{Res} \\left(\\frac {1}{w ^ {2}} f (1 / w), 0\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            287,
+            733,
+            647,
+            768
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "Comparing this with the equation just above finishes the proof.",
+        "bbox": [
+            112,
+            780,
+            566,
+            797
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "Example 8.23. Let",
+        "bbox": [
+            112,
+            803,
+            258,
+            819
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {5 z - 2}{z (z - 1)}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            403,
+            816,
+            532,
+            851
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "Earlier we computed",
+        "bbox": [
+            112,
+            856,
+            267,
+            872
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {| z | = 2} f (z) d z = 1 0 \\pi i\n$$",
+        "text_format": "latex",
+        "bbox": [
+            387,
+            869,
+            550,
+            907
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "page_number",
+        "text": "8",
+        "bbox": [
+            114,
+            47,
+            127,
+            61
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "header",
+        "text": "RESIDUE THEOREM",
+        "bbox": [
+            140,
+            47,
+            307,
+            61
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "page_number",
+        "text": "16",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "by computing residues at z = 0 and z = 1. Recompute this integral by computing a single residue at infinity.",
+        "bbox": [
+            111,
+            93,
+            825,
+            126
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "Solution:",
+        "bbox": [
+            111,
+            133,
+            184,
+            148
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {1}{w ^ {2}} f (1 / w) = \\frac {1}{w ^ {2}} \\frac {5 / w - 2}{(1 / w) (1 / w - 1)} = \\frac {5 - 2 w}{w (1 - w)}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            290,
+            143,
+            645,
+            179
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "We easily compute that",
+        "bbox": [
+            111,
+            185,
+            287,
+            200
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\operatorname{Res} (f, \\infty) = - \\operatorname{Res} \\left(\\frac {1}{w ^ {2}} f (1 / w), 0\\right) = - 5.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            310,
+            213,
+            625,
+            244
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "Since $|z| = 2$ contains all the singularities of $f$ we have",
+        "bbox": [
+            111,
+            256,
+            517,
+            272
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {| z | = 2} f (z) d z = - 2 \\pi i \\operatorname{Res} (f, \\infty) = 1 0 \\pi i.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            315,
+            284,
+            620,
+            321
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "This is the same answer we got before!",
+        "bbox": [
+            112,
+            332,
+            397,
+            348
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "page_number",
+        "text": "8",
+        "bbox": [
+            114,
+            47,
+            127,
+            60
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "header",
+        "text": "RESIDUE THEOREM",
+        "bbox": [
+            140,
+            47,
+            307,
+            61
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "page_number",
+        "text": "17",
+        "bbox": [
+            803,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "Spring 2018",
+        "bbox": [
+            104,
+            175,
+            202,
+            193
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "18.04 Complex Variables with Applications",
+        "bbox": [
+            107,
+            152,
+            483,
+            172
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms.",
+        "bbox": [
+            104,
+            244,
+            808,
+            263
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "header",
+        "text": "MIT OpenCourseWare\nhttps://ocw.mit.edu",
+        "bbox": [
+            104,
+            70,
+            277,
+            104
+        ],
+        "page_idx": 17
+    }
+]

@@ -1,0 +1,696 @@
+[
+    {
+        "type": "text",
+        "text": "18.04 Practice problems exam 2, Spring 2018",
+        "text_level": 1,
+        "bbox": [
+            241,
+            89,
+            697,
+            109
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 1. Harmonic functions",
+        "text_level": 2,
+        "bbox": [
+            112,
+            130,
+            349,
+            145
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(a) Show $u(x, y) = x^{3} - 3xy^{2} + 3x^{2} - 3y^{2}$ is harmonic and find a harmonic conjugate.",
+        "bbox": [
+            111,
+            146,
+            738,
+            164
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(b) Find all harmonic functions $u$ on the unit disk such that $u(1/2) = 2$ and $u(z) \\geq 2$ for all $z$ in the disk.",
+        "bbox": [
+            111,
+            170,
+            823,
+            203
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(c) The temperature of the boundary of the unit disk is maintained at $T = 1$ in the first quadrant, $T = 2$ in the second quadrant, $T = 3$ in the third quadrant and $T = 4$ in the fourth quadrant. What is the temperature at the center of the disk",
+        "bbox": [
+            111,
+            210,
+            825,
+            261
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(d) Show that if u and v are conjugate harmonic functions then uv is harmonic.",
+        "bbox": [
+            111,
+            268,
+            684,
+            284
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(e) Show that if $u$ is harmonic then $u_x$ is harmonic.",
+        "bbox": [
+            111,
+            291,
+            486,
+            306
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(f) Show that if u is harmonic and $u^{2}$ is harmonic the u is constant.",
+        "bbox": [
+            112,
+            314,
+            601,
+            330
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(We always assume harmonic functions are real valued.)",
+        "bbox": [
+            112,
+            337,
+            521,
+            354
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 2.\nLet $f(z) = \\frac{1}{(z - 1)(z - 3)}$ . Find Laurent series for $f$ on each of the 3 annular regions centered at $z = 0$ where $f$ is analytic.",
+        "bbox": [
+            109,
+            367,
+            825,
+            426
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 3.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            440,
+            202,
+            455
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Find the first few terms of the Laurent series around 0 for the following.",
+        "bbox": [
+            111,
+            457,
+            630,
+            474
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(a) $f(z) = z^{2} \\cos(1/3z) \\text{ for } 0 < |z|$ .",
+        "bbox": [
+            112,
+            479,
+            377,
+            496
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(b) $f(z) = \\frac{1}{\\mathrm{e}^z - 1}$ for $0 < |z| < R$ . What is $R$ ?",
+        "bbox": [
+            112,
+            500,
+            460,
+            531
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 4.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            541,
+            202,
+            556
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "What is the annulus of convergence for $\\sum_{n = -\\infty}^{\\infty}\\frac{z^n}{2^{|n|}}$",
+        "bbox": [
+            112,
+            554,
+            473,
+            595
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 5.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            607,
+            202,
+            622
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Find and classify the isolated singularities of each of the following. Compute the residue at each such singularity.",
+        "bbox": [
+            111,
+            625,
+            825,
+            657
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(a) $f_{1}(z)=\\frac{z^{3}+1}{z^{2}(z+1)}$",
+        "bbox": [
+            112,
+            662,
+            277,
+            696
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(b) $f_{2}(z)=\\frac{1}{\\mathrm{e}^{z}-1}$",
+        "bbox": [
+            112,
+            702,
+            256,
+            732
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(c) $f_{3}(z)=\\cos(1-1/z)$",
+        "bbox": [
+            112,
+            734,
+            300,
+            752
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 6.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            766,
+            202,
+            780
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(a) Find a function $f$ that has a pole of order 2 at $z = 1 + i$ and essential singularies at $z = 0$ and $z = 1$ .",
+        "bbox": [
+            111,
+            782,
+            825,
+            815
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(b) Find a function $f$ that has a removable singularity at $z = 0$ , a pole of order 6 at $z = 1$ and an essential singularity at $z = i$ .",
+        "bbox": [
+            111,
+            823,
+            825,
+            857
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 7.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            871,
+            202,
+            885
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "True or false. If true give an argument. If false give a counterexample",
+        "bbox": [
+            112,
+            887,
+            617,
+            904
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "1",
+        "bbox": [
+            462,
+            926,
+            473,
+            939
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(a) If $f$ and $g$ have a pole at $z_0$ then $f + g$ has a pole at $z_0$ .",
+        "bbox": [
+            111,
+            92,
+            537,
+            109
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(b) If f and g have a pole at $z_{0}$ and both have nonzero residues the fg has a pole at $z_{0}$ with a nonzero residue.",
+        "bbox": [
+            111,
+            114,
+            825,
+            148
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(c) If $f$ has an essential singularity at $z = 0$ and $g$ has a pole of finite order at $z = 0$ the $f + g$ has an essential singularity at $z = 0$ .",
+        "bbox": [
+            111,
+            155,
+            825,
+            189
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(d) If $f(z)$ has a pole of order m at z = 0 then $f(z^{2})$ has a pole of order 2m",
+        "bbox": [
+            111,
+            195,
+            655,
+            213
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Problem 8.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            224,
+            202,
+            239
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Find the Laurent series for each of the following.",
+        "bbox": [
+            111,
+            242,
+            468,
+            258
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(a) $1/e^{(1-z)}$ for $1 < |z|$ .",
+        "bbox": [
+            112,
+            263,
+            290,
+            282
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Problem 9.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            294,
+            200,
+            309
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Let $h(z) = \\frac{1}{\\sin(z)} - \\frac{1}{z} + \\frac{2z}{z^2 - \\pi^2}$ in the disk $|z| < 2\\pi$ .",
+        "bbox": [
+            111,
+            305,
+            506,
+            339
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(a) Show that all the apparent singularities are removable.",
+        "bbox": [
+            111,
+            342,
+            531,
+            359
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(b) Find the first 4 terms of the Taylor series around z = 0.",
+        "bbox": [
+            112,
+            364,
+            537,
+            382
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Problem 10.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            393,
+            210,
+            409
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Find the residue at $\\infty$ of each of the following.",
+        "bbox": [
+            111,
+            411,
+            450,
+            428
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(a) $f(z) = \\mathrm{e}^{z}$",
+        "bbox": [
+            112,
+            434,
+            215,
+            450
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(b) $f(z) = \\frac{z - 1}{z + 1}.$",
+        "bbox": [
+            112,
+            455,
+            246,
+            487
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Problem 11.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            494,
+            210,
+            510
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Use the following steps to sketch the stream lines for the flow with complex potential $\\Phi(z) = z + \\log(z - i) + \\log(z + i)$",
+        "bbox": [
+            111,
+            512,
+            825,
+            546
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(i) Identify the components, i.e. sources, sinks, etc of the flow.",
+        "bbox": [
+            111,
+            551,
+            563,
+            569
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(ii) Find the stagnation points.",
+        "bbox": [
+            112,
+            575,
+            334,
+            592
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(iii) Sketch the flow near each of the sources.",
+        "bbox": [
+            111,
+            598,
+            441,
+            614
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(iv) Sketch the flow far from the sources.",
+        "bbox": [
+            112,
+            621,
+            411,
+            638
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(v) Tie the picture together.",
+        "bbox": [
+            112,
+            643,
+            315,
+            661
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Problem 12.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            674,
+            210,
+            689
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Compute the following definite integrals",
+        "bbox": [
+            111,
+            690,
+            408,
+            707
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(a) $\\int_{-\\pi}^{\\pi}\\frac{1}{1+\\sin^{2}(\\theta)}d\\theta.$ (Solution: $\\pi\\sqrt{2}$ )",
+        "bbox": [
+            111,
+            710,
+            416,
+            750
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(b) $\\int_{-\\infty}^{\\infty}\\frac{x}{(x^{2}+4x+13)^{2}}dx.$ (Solution: $-\\pi/27$ )",
+        "bbox": [
+            112,
+            753,
+            470,
+            789
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(c) p.v. $\\int_{-\\infty}^{\\infty}\\frac{x\\sin(x)}{1+x^{2}}dx.$",
+        "bbox": [
+            112,
+            792,
+            297,
+            829
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(d) p.v. $\\int_{-\\infty}^{\\infty}\\frac{\\cos(x)}{x + i} dx.$",
+        "bbox": [
+            112,
+            833,
+            290,
+            869
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(e) $I = \\mathrm{p.v.}\\int_{-\\infty}^{\\infty}\\frac{x\\mathrm{e}^{2ix}}{x^2 - 1} dx.$",
+        "bbox": [
+            112,
+            871,
+            323,
+            909
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "18.04 Practice problems exam 2, Spring 2018",
+        "bbox": [
+            114,
+            47,
+            447,
+            64
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "2",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Spring 2018",
+        "bbox": [
+            104,
+            175,
+            202,
+            193
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "18.04 Complex Variables with Applications",
+        "bbox": [
+            107,
+            152,
+            483,
+            172
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms.",
+        "bbox": [
+            104,
+            244,
+            808,
+            263
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "MIT OpenCourseWare\nhttps://ocw.mit.edu",
+        "bbox": [
+            104,
+            70,
+            277,
+            104
+        ],
+        "page_idx": 2
+    }
+]

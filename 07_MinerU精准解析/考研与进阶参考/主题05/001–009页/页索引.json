@@ -1,0 +1,1583 @@
+[
+    {
+        "type": "text",
+        "text": "Topic 5 Notes Jeremy Orloff",
+        "text_level": 1,
+        "bbox": [
+            398,
+            89,
+            539,
+            126
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "5 Introduction to harmonic functions",
+        "text_level": 2,
+        "bbox": [
+            111,
+            157,
+            508,
+            176
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "5.1 Introduction",
+        "text_level": 2,
+        "bbox": [
+            112,
+            196,
+            269,
+            214
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Harmonic functions appear regularly and play a fundamental role in math, physics and engineering. In this topic we'll learn the definition, some key properties and their tight connection to complex analysis. The key connection to 18.04 is that both the real and imaginary parts of analytic functions are harmonic. We will see that this is a simple consequence of the Cauchy-Riemann equations. In the next topic we will look at some applications to hydrodynamics.",
+        "bbox": [
+            109,
+            229,
+            826,
+            316
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "5.2 Harmonic functions",
+        "text_level": 2,
+        "bbox": [
+            112,
+            340,
+            330,
+            358
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "We start by defining harmonic functions and looking at some of their properties.",
+        "bbox": [
+            112,
+            375,
+            692,
+            392
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Definition 5.1. A function $u(x, y)$ is called harmonic if it is twice continuously differentiable and satisfies the following partial differential equation:",
+        "bbox": [
+            111,
+            397,
+            825,
+            431
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\nabla^ {2} u = u _ {x x} + u _ {y y} = 0.\\tag{1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            388,
+            444,
+            547,
+            464
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Equation 1 is called Laplace's equation. So a function is harmonic if it satisfies Laplace's equation. The operator $\\nabla^2$ is called the Laplacian and $\\nabla^2 u$ is called the Laplacian of $u$ .",
+        "bbox": [
+            111,
+            477,
+            823,
+            511
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "5.3 Del notation",
+        "text_level": 2,
+        "bbox": [
+            112,
+            536,
+            266,
+            553
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Here's a quick reminder on the use of the notation $\\nabla$ . For a function $u(x,y)$ and a vector field $\\mathbf{F}(x,y) = (u,v)$ , we have",
+        "bbox": [
+            111,
+            569,
+            825,
+            603
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(i) $\\nabla = \\left( \\frac{\\partial}{\\partial x}, \\frac{\\partial}{\\partial y} \\right)$",
+        "bbox": [
+            125,
+            619,
+            294,
+            646
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(ii) $\\operatorname{grad} u = \\nabla u = (u_x, u_y)$",
+        "bbox": [
+            120,
+            655,
+            354,
+            672
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(iii) $\\operatorname{curl} \\mathbf{F} = \\nabla \\times \\mathbf{F} = (v_x - u_y)$",
+        "bbox": [
+            117,
+            684,
+            387,
+            700
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(iv) $\\operatorname{div} \\mathbf{F} = \\nabla \\cdot \\mathbf{F} = u_x + v_y$",
+        "bbox": [
+            117,
+            712,
+            364,
+            729
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(v) div grad $u = \\nabla \\cdot \\nabla u = \\nabla^{2}u = u_{xx} + u_{yy}$",
+        "bbox": [
+            120,
+            739,
+            470,
+            758
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(vi) curl $\\operatorname{grad} u = \\nabla \\times \\nabla u = 0$",
+        "bbox": [
+            117,
+            768,
+            379,
+            785
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(vii) div curl $\\mathbf{F} = \\nabla \\cdot \\nabla \\times \\mathbf{F} = 0$ .",
+        "bbox": [
+            112,
+            797,
+            385,
+            814
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "1",
+        "bbox": [
+            462,
+            926,
+            475,
+            939
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "5.3.1 Analytic functions have harmonic pieces",
+        "text_level": 2,
+        "bbox": [
+            111,
+            93,
+            480,
+            109
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "The connection between analytic and harmonic functions is very strong. In many respects it mirrors the connection between $e^{z}$ and sine and cosine.",
+        "bbox": [
+            111,
+            125,
+            825,
+            157
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Let $z = x + iy$ and write $f(z) = u(x, y) + iv(x, y)$ .",
+        "bbox": [
+            111,
+            165,
+            475,
+            181
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Theorem 5.2. If $f(z) = u(x, y) + iv(x, y)$ is analytic on a region A then both u and v are harmonic functions on A.",
+        "bbox": [
+            111,
+            188,
+            825,
+            220
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Proof. This is a simple consequence of the Cauchy-Riemann equations. Since $u_x = v_y$ we have",
+        "bbox": [
+            111,
+            228,
+            795,
+            246
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\nu _ {x x} = v _ {y x}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            426,
+            262,
+            509,
+            277
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Likewise, $u_{y} = -v_{x}$ implies",
+        "bbox": [
+            111,
+            290,
+            318,
+            308
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\nu _ {y y} = - v _ {x y}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            423,
+            309,
+            514,
+            327
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Since $v_{xy} = v_{yx}$ we have",
+        "bbox": [
+            112,
+            333,
+            295,
+            351
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\nu _ {x x} + u _ {y y} = v _ {y x} - v _ {x y} = 0.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            369,
+            351,
+            566,
+            368
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Therefore u is harmonic. We can handle v similarly. □",
+        "bbox": [
+            111,
+            375,
+            513,
+            392
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Note. Since we know an analytic function is infinitely differentiable we know u and v have the required two continuous partial derivatives. This also ensures that the mixed partials agree, i.e. $v_{xy} = v_{yx}$ .",
+        "bbox": [
+            111,
+            398,
+            825,
+            450
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "To complete the tight connection between analytic and harmonic functions we show that any harmonic function is the real part of an analytic function.",
+        "bbox": [
+            111,
+            455,
+            825,
+            489
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Theorem 5.3. If $u(x, y)$ is harmonic on a simply connected region A, then u is the real part of an analytic function $f(z) = u(x, y) + iv(x, y)$ .",
+        "bbox": [
+            111,
+            494,
+            825,
+            530
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Proof. This is similar to our proof that an analytic function has an antiderivative. First we come up with a candidate for $f(z)$ and then show it has the properties we need. Here are the details broken down into steps 1-4.",
+        "bbox": [
+            111,
+            535,
+            826,
+            587
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "1. Find a candidate, call it $g(z)$ , for $f'(z)$ :",
+        "bbox": [
+            133,
+            604,
+            441,
+            619
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "If we had an analytic $f$ with $f = u + iv$ , then Cauchy-Riemann says that $f' = u_x - iu_y$ . So, let's define",
+        "bbox": [
+            155,
+            626,
+            823,
+            659
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng = u _ {x} - i u _ {y}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            439,
+            662,
+            540,
+            679
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "This is our candidate for $f'$ .",
+        "bbox": [
+            156,
+            686,
+            362,
+            703
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2. Show that $g(z)$ is analytic:",
+        "bbox": [
+            133,
+            714,
+            352,
+            731
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Write $g = \\phi + i\\psi$ , where $\\phi = u_x$ and $\\psi = -u_y$ . Checking the Cauchy-Riemann equations we have",
+        "bbox": [
+            155,
+            737,
+            823,
+            770
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left[ \\begin{array}{c c} \\phi_ {x} & \\phi_ {y} \\\\ \\psi_ {x} & \\psi_ {y} \\end{array} \\right] = \\left[ \\begin{array}{c c} u _ {x x} & u _ {x y} \\\\ - u _ {y x} & - u _ {y y} \\end{array} \\right]\n$$",
+        "text_format": "latex",
+        "bbox": [
+            390,
+            766,
+            591,
+            804
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Since $u$ is harmonic we know $u_{xx} = -u_{yy}$ , so $\\phi_x = \\psi_y$ . It is clear that $\\phi_y = -\\psi_x$ . Thus $g$ satisfies the Cauchy-Riemann equations, so it is analytic.",
+        "bbox": [
+            156,
+            809,
+            823,
+            843
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "3. Let $f$ be an antiderivative of $g$ :",
+        "bbox": [
+            133,
+            854,
+            387,
+            872
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "5 INTRODUCTION TO HARMONIC FUNCTIONS",
+        "bbox": [
+            112,
+            47,
+            501,
+            61
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "2",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Since $A$ is simply connected our statement of Cauchy's theorem guarantees that $g(z)$ has an antiderivative in $A$ . We'll need to fuss a little to get the constant of integration exactly right. So, pick a base point $z_0$ in $A$ . Define the antiderivative of $g(z)$ by",
+        "bbox": [
+            155,
+            92,
+            826,
+            143
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\int_ {z _ {0}} ^ {z} g (z) d z + u (x _ {0}, y _ {0}).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            374,
+            154,
+            606,
+            194
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(Again, by Cauchy's theorem this integral can be along any path in $A$ from $z_0$ to $z$ .)",
+        "bbox": [
+            156,
+            204,
+            758,
+            220
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "4. Show that the real part of $f$ is $u$ .",
+        "text_level": 2,
+        "bbox": [
+            133,
+            232,
+            393,
+            248
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Let's write $f = U + iV$ . So, $f'(z) = U_x - iU_y$ . By construction",
+        "bbox": [
+            155,
+            253,
+            622,
+            272
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf ^ {\\prime} (z) = g (z) = u _ {x} - i u _ {y}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            400,
+            284,
+            581,
+            304
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "This means the first partials of U and u are the same, so U and u differ by at most a constant. However, also by construction,",
+        "bbox": [
+            156,
+            316,
+            823,
+            349
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z _ {0}) = u (x _ {0}, y _ {0}) = U (x _ {0}, y _ {0}) + i V (x _ {0}, y _ {0}),\n$$",
+        "text_format": "latex",
+        "bbox": [
+            331,
+            364,
+            650,
+            381
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "So, $U(x_{0}, y_{0}) = u(x_{0}, y_{0})$ (and $V(x_{0}, y_{0}) = 0$ ). Since they agree at one point we must have U = u, i.e. the real part of f is u as we wanted to prove.",
+        "bbox": [
+            155,
+            393,
+            823,
+            428
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Important corollary. u is infinitely differentiable.",
+        "text_level": 2,
+        "bbox": [
+            111,
+            444,
+            478,
+            462
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Proof. By definition we only require a harmonic function u to have continuous second partials. Since the analytic f is infinitely differentiable, we have shown that so is u!",
+        "bbox": [
+            111,
+            468,
+            825,
+            503
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "5.3.2 Harmonic conjugates",
+        "text_level": 2,
+        "bbox": [
+            112,
+            527,
+            336,
+            545
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Definition. If $u$ and $v$ are the real and imaginary parts of an analytic function, then we say $u$ and $v$ are harmonic conjugates.",
+        "bbox": [
+            111,
+            560,
+            825,
+            594
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Note. If $f(z) = u + iv$ is analytic then so is if $(z) = -v + iu$ . So, if u and v are harmonic conjugates and so are u and -v.",
+        "bbox": [
+            111,
+            601,
+            825,
+            633
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "5.4 A second proof that u and v are harmonic",
+        "text_level": 2,
+        "bbox": [
+            112,
+            660,
+            509,
+            678
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "This fact is important enough that we will give a second proof using Cauchy's integral formula. One benefit of this proof is that it reminds us that Cauchy's integral formula can transfer a general question on analytic functions to a question about the function $1/z$ . We start with an easy to derive fact.",
+        "bbox": [
+            111,
+            694,
+            826,
+            761
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Fact. The real and imaginary parts of $f(z) = 1/z$ are harmonic away from the origin. Likewise for",
+        "bbox": [
+            111,
+            768,
+            825,
+            785
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng (z) = f (z - a) = \\frac {1}{z - a}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            375,
+            795,
+            560,
+            829
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "away from the point $z = a$ .",
+        "bbox": [
+            111,
+            838,
+            308,
+            854
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Proof. We have",
+        "bbox": [
+            112,
+            859,
+            232,
+            876
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n{\\frac {1}{z}} = {\\frac {x}{x ^ {2} + y ^ {2}}} - i {\\frac {y}{x ^ {2} + y ^ {2}}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            375,
+            875,
+            563,
+            909
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "5 INTRODUCTION TO HARMONIC FUNCTIONS",
+        "bbox": [
+            112,
+            47,
+            501,
+            63
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "3",
+        "bbox": [
+            810,
+            47,
+            823,
+            61
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "It is a simple matter to apply the Laplacian and see that you get 0. We'll leave the algebra to you! The statement about $g(z)$ follows in either exactly the same way, or by noting that the Laplacian is translation invariant.",
+        "bbox": [
+            109,
+            92,
+            825,
+            143
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Second proof that $f$ analytic implies $u$ and $v$ are harmonic. We are proving that if $f = u + iv$ is analytic then $u$ and $v$ are harmonic. So, suppose $f$ is analytic at the point $z_0$ . This means there is a disk of some radius, say $r$ , around $z_0$ where $f$ is analytic. Cauchy's formula says",
+        "bbox": [
+            111,
+            148,
+            826,
+            202
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {1}{2 \\pi i} \\int_ {C _ {r}} \\frac {f (w)}{w - z} d w,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            367,
+            210,
+            568,
+            248
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "where $C_{r}$ is the circle $|w - z_{0}| = r$ and z is in the disk $|z - z_{0}| < r$ .",
+        "bbox": [
+            111,
+            258,
+            601,
+            276
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Now, since the real and imaginary parts of $1 / (w - z)$ are harmonic, the same must be true of the integral, which is limit of linear combinations of such functions. Since the circle is finite and $f$ is continuous, interchanging the order of integration and differentiation is not a problem.",
+        "bbox": [
+            111,
+            282,
+            825,
+            334
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "5.5 Maximum principle and mean value property",
+        "text_level": 2,
+        "bbox": [
+            112,
+            359,
+            544,
+            377
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "These are similar to the corresponding properties of analytic functions. Indeed, we deduce them from those corresponding properties.",
+        "bbox": [
+            111,
+            392,
+            825,
+            426
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Theorem. (Mean value property) If u is a harmonic function then u satisfies the mean value property. That is, suppose u is harmonic on and inside a circle of radius r centered at $z_{0} = x_{0} + iy_{0}$ then",
+        "bbox": [
+            111,
+            431,
+            823,
+            465
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\nu (x _ {0}, y _ {0}) = \\frac {1}{2 \\pi} \\int_ {0} ^ {2 \\pi} u (z _ {0} + r \\mathrm{e} ^ {i \\theta}) d \\theta\n$$",
+        "text_format": "latex",
+        "bbox": [
+            336,
+            477,
+            601,
+            516
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Proof. Let $f = u + iv$ be an analytic function with $u$ as its real part. The mean value property for $f$ says",
+        "bbox": [
+            111,
+            529,
+            825,
+            564
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r} u (x _ {0}, y _ {0}) + i v (x _ {0}, y _ {0}) = f (z _ {0}) = \\frac {1}{2 \\pi} \\int_ {0} ^ {2 \\pi} f (z _ {0} + r e ^ {i \\theta}) d \\theta \\\\ = \\frac {1}{2 \\pi} \\int_ {0} ^ {2 \\pi} u (z _ {0} + r e ^ {i \\theta}) + i v (z _ {0} + r e ^ {i \\theta}) d \\theta \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            205,
+            574,
+            728,
+            652
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Looking at the real parts of this equation proves the theorem.",
+        "bbox": [
+            111,
+            662,
+            553,
+            679
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Theorem. (Maximum principle) Suppose $u(x, y)$ is harmonic on a open region A.",
+        "bbox": [
+            112,
+            684,
+            702,
+            702
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(i) Suppose $z_0$ is in $A$ . If $u$ has a relative maximum or minimum at $z_0$ then $u$ is constant on a disk centered at $z_0$ .",
+        "bbox": [
+            125,
+            718,
+            823,
+            752
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(ii) If A is bounded and connected and u is continuous on the boundary of A then the absolute maximum and absolute minimum of u occur on the boundary.",
+        "bbox": [
+            120,
+            763,
+            825,
+            797
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Proof. The proof for maxima is identical to the one for the maximum modulus principle. The proof for minima comes by looking at the maxima of -u.",
+        "bbox": [
+            111,
+            813,
+            825,
+            848
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Note. For analytic functions we only talked about maxima because we had to use the modulus in order to have real values. Since $| - f| = |f|$ we couldn't use the trick of turning minima into maxima by using a minus sign.",
+        "bbox": [
+            111,
+            854,
+            826,
+            905
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "5 INTRODUCTION TO HARMONIC FUNCTIONS",
+        "bbox": [
+            112,
+            47,
+            501,
+            61
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "page_number",
+        "text": "4",
+        "bbox": [
+            810,
+            49,
+            825,
+            60
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "5.6 Orthogonality of curves",
+        "text_level": 2,
+        "bbox": [
+            111,
+            92,
+            362,
+            109
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "An important property of harmonic conjugates $u$ and $v$ is that their level curves are orthogonal. We start by showing their gradients are orthogonal.",
+        "bbox": [
+            111,
+            125,
+            825,
+            159
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Lemma 5.4. Let $z = x + iy$ and suppose that $f(z) = u(x,y) + iv(x,y)$ is analytic. Then the dot product of their gradients is 0, i.e.",
+        "bbox": [
+            111,
+            164,
+            825,
+            199
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\nabla u \\cdot \\nabla v = 0.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            419,
+            199,
+            517,
+            214
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Proof. The proof is an easy application of the Cauchy-Riemann equations.",
+        "bbox": [
+            111,
+            244,
+            648,
+            263
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\nabla u \\cdot \\nabla v = (u _ {x}, u _ {y}) \\cdot (v _ {x}, v _ {y}) = u _ {x} v _ {x} + u _ {y} v _ {y} = v _ {y} v _ {x} - v _ {x} v _ {y} = 0\n$$",
+        "text_format": "latex",
+        "bbox": [
+            243,
+            272,
+            694,
+            290
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "In the last step we used the Cauchy-Riemann equations to substitute $v_{y}$ for $u_{x}$ and $-v_{x}$ for $u_{y}$ . ☐ The lemma holds whether or not the gradients are 0. To guarantee that the level curves are smooth the next theorem requires that $f'(z) \\neq 0$ .",
+        "bbox": [
+            111,
+            299,
+            825,
+            356
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Theorem. Let $z = x + iy$ and suppose that",
+        "bbox": [
+            112,
+            362,
+            426,
+            378
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = u (x, y) + i v (x, y)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            377,
+            388,
+            560,
+            405
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "is analytic. If $f'(z) \\neq 0$ then the level curve of u through $(x, y)$ is orthogonal to the level curve v through $(x, y)$ .",
+        "bbox": [
+            111,
+            414,
+            825,
+            449
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Proof. The technical requirement that $f'(z) \\neq 0$ is needed to be sure that the level curves are smooth. We need smoothness so that it even makes sense to ask if the curves are orthogonal. We'll discuss this below. Assuming the curves are smooth the proof of the theorem is trivial: We know from 18.02 that the gradient $\\nabla u$ is orthogonal to the level curves of u and the same is true for $\\nabla v$ and the level curves of v. Since, by Lemma 5.4, the gradients are orthogonal this implies the curves are orthogonal.",
+        "bbox": [
+            111,
+            454,
+            826,
+            556
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Finally, we show that $f'(z) \\neq 0$ means the curves are smooth. First note that",
+        "bbox": [
+            111,
+            563,
+            665,
+            579
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf ^ {\\prime} (z) = u _ {x} (x, y) - i u _ {y} (x, y) = v _ {y} (x, y) + i v _ {x} (x, y).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            287,
+            589,
+            650,
+            607
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Now, since $f'(z) \\neq 0$ we know that",
+        "bbox": [
+            111,
+            616,
+            372,
+            633
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\nabla u = (u _ {x}, u _ {y}) \\neq 0.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            400,
+            633,
+            537,
+            650
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Likewise, $\\nabla v \\neq 0$ . Thus, the gradients are not zero and the level curves must be smooth.",
+        "bbox": [
+            111,
+            656,
+            746,
+            672
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Example 5.5. The figures below show level curves of u and v for a number of functions. In all cases, the level curves of u are in orange and those of v are in blue. For each case we show the level curves separately and then overlayed on each other.",
+        "bbox": [
+            111,
+            679,
+            825,
+            729
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "table",
+        "img_path": "images/239fae90c619d9d9aeaf0427a0e05c3386be2158b2e856d09a0159a98749752e.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>Z = X+iy: U</td><td>Z = X+iy: V</td><td>Z = X+iy</td></tr></table>",
+        "bbox": [
+            112,
+            733,
+            879,
+            902
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "chart",
+        "img_path": "images/3ae4a6b3746e338113e8740771f9631c61b66183c930d50f101111fe456feccf.jpg",
+        "content": "",
+        "chart_caption": [],
+        "chart_footnote": [],
+        "bbox": [
+            620,
+            734,
+            879,
+            902
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "5 INTRODUCTION TO HARMONIC FUNCTIONS",
+        "bbox": [
+            112,
+            47,
+            501,
+            61
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "page_number",
+        "text": "5",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "chart",
+        "img_path": "images/9b5e01e8a77f28330d416e3613712d41456083e4099174927d8d653b9b2fbdbf.jpg",
+        "content": "",
+        "chart_caption": [],
+        "chart_footnote": [],
+        "bbox": [
+            112,
+            87,
+            880,
+            758
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "5 INTRODUCTION TO HARMONIC FUNCTIONS",
+        "bbox": [
+            112,
+            47,
+            501,
+            61
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "page_number",
+        "text": "6",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/4d86641d1ea476db241768264454cd3e6622465d6fe94f8af88b30e1659faee3.jpg",
+        "image_caption": [
+            "Example 5.6. Let's work out the gradients in a few simple examples."
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            112,
+            85,
+            880,
+            755
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(i) Let",
+        "bbox": [
+            125,
+            797,
+            184,
+            813
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = z ^ {2} = (x ^ {2} - y ^ {2}) + i 2 x y,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            374,
+            811,
+            602,
+            830
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "So",
+        "bbox": [
+            151,
+            840,
+            179,
+            854
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\nabla u = (2 x, - 2 y) \\quad \\text { and } \\quad \\nabla v = (2 y, 2 x).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            341,
+            856,
+            633,
+            873
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "It's trivial to check that $\\nabla u\\cdot \\nabla v = 0$ , so they are orthogonal.",
+        "bbox": [
+            150,
+            882,
+            588,
+            898
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "5 INTRODUCTION TO HARMONIC FUNCTIONS",
+        "bbox": [
+            111,
+            47,
+            501,
+            63
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "page_number",
+        "text": "7",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(ii) Let",
+        "bbox": [
+            120,
+            92,
+            184,
+            109
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = \\frac {1}{z} = \\frac {x}{r ^ {2}} - i \\frac {y}{r ^ {2}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            405,
+            106,
+            571,
+            138
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "So, it's easy to compute",
+        "bbox": [
+            151,
+            143,
+            330,
+            160
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\nabla u = \\left(\\frac {y ^ {2} - x ^ {2}}{r ^ {4}}, \\frac {- 2 x y}{r ^ {4}}\\right) \\qquad \\text {and} \\qquad \\nabla v = \\left(\\frac {2 x y}{r ^ {4}}, \\frac {y ^ {2} - x ^ {2}}{r ^ {4}}\\right).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            253,
+            171,
+            722,
+            209
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Again it's trivial to check that $\\nabla u\\cdot \\nabla v = 0$ , so they are orthogonal.",
+        "bbox": [
+            151,
+            220,
+            633,
+            238
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Example 5.7. (Degenerate points: $f'(z) = 0$ .) Consider",
+        "bbox": [
+            112,
+            253,
+            519,
+            271
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = z ^ {2}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            426,
+            282,
+            509,
+            301
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "From the previous example we have",
+        "bbox": [
+            111,
+            316,
+            377,
+            334
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\nu (x, y) = x ^ {2} - y ^ {2}, \\qquad v (x, y) = 2 x y, \\qquad \\nabla u = (2 x, - 2 y), \\qquad \\nabla v = (2 y, 2 x).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            181,
+            345,
+            753,
+            364
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "At $z = 0$ , the gradients are both 0 so the theorem on orthogonality doesn't apply.",
+        "bbox": [
+            111,
+            378,
+            694,
+            396
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Let's look at the level curves through the origin. The level curve (really the ‘level set’) for",
+        "bbox": [
+            111,
+            401,
+            759,
+            419
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\nu = x ^ {2} - y ^ {2} = 0\n$$",
+        "text_format": "latex",
+        "bbox": [
+            406,
+            429,
+            531,
+            448
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "is the pair of lines $y = \\pm x$ . At the origin this is not a smooth curve.",
+        "bbox": [
+            111,
+            464,
+            598,
+            479
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Look at the figures for $z^{2}$ above. It does appear that away from the origin the level curves of u intersect the lines where v = 0 at right angles. The same is true for the level curves of v and the lines where u = 0. You can see the degeneracy forming at the origin: as the level curves head towards 0 they get pointier and more right angled. So the level curve u = 0 is more properly thought of as four right angles. The level curve of u = 0, not knowing which leg of v = 0 to intersect orthogonally takes the average and comes into the origin at $45^{\\circ}$ .",
+        "bbox": [
+            111,
+            484,
+            826,
+            590
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "5 INTRODUCTION TO HARMONIC FUNCTIONS",
+        "bbox": [
+            112,
+            46,
+            501,
+            63
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "page_number",
+        "text": "8",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Spring 2018",
+        "bbox": [
+            104,
+            175,
+            202,
+            193
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "18.04 Complex Variables with Applications",
+        "bbox": [
+            107,
+            152,
+            483,
+            172
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms.",
+        "bbox": [
+            104,
+            244,
+            808,
+            263
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "header",
+        "text": "MIT OpenCourseWare\nhttps://ocw.mit.edu",
+        "bbox": [
+            104,
+            70,
+            277,
+            104
+        ],
+        "page_idx": 8
+    }
+]

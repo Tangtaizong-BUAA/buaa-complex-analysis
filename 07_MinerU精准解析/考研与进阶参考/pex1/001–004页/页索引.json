@@ -1,0 +1,730 @@
+[
+    {
+        "type": "text",
+        "text": "18.04 Practice problems exam 1, Spring 2018",
+        "text_level": 2,
+        "bbox": [
+            241,
+            89,
+            697,
+            109
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 1. Complex arithmetic",
+        "text_level": 2,
+        "bbox": [
+            111,
+            125,
+            352,
+            142
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(a) Find the real and imaginary part of $\\frac{z+2}{z-1}$ .",
+        "bbox": [
+            111,
+            141,
+            444,
+            172
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(b) Solve $z^{4}-i=0$ .",
+        "bbox": [
+            112,
+            175,
+            267,
+            191
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(c) Find all possible values of $\\sqrt{\\sqrt{i}}$ .",
+        "bbox": [
+            112,
+            196,
+            380,
+            226
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(d) Express $\\cos(4x)$ in terms of $\\cos(x)$ and $\\sin(x)$ .",
+        "bbox": [
+            111,
+            229,
+            473,
+            246
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(e) When does equality hold in the triangle inequality $|z_1 + z_2| \\leq |z_1| + |z_2|$ ?",
+        "bbox": [
+            112,
+            252,
+            674,
+            270
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(f) Draw a picture illustrating the polar coordinates of z and 1/z.",
+        "bbox": [
+            111,
+            275,
+            584,
+            292
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 2. Functions",
+        "text_level": 2,
+        "bbox": [
+            112,
+            304,
+            279,
+            320
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(a) Show that $\\sinh (z) = -i\\sin (iz)$ .",
+        "bbox": [
+            112,
+            321,
+            367,
+            338
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(b) Give the real and imaginary part of $\\cos(z)$ in terms of $x$ and $y$ using regular and hyperbolic sin and cos.",
+        "bbox": [
+            111,
+            344,
+            825,
+            378
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(c) Is it true that $|a^b| = |a|^{|b|}$ ?",
+        "bbox": [
+            112,
+            383,
+            338,
+            402
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 3. Mappings",
+        "text_level": 2,
+        "bbox": [
+            111,
+            414,
+            281,
+            430
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(a) Show that the function $f(z) = \\frac{z - i}{z + i}$ maps the upper half plane to the unit disk.",
+        "bbox": [
+            111,
+            429,
+            697,
+            449
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(i) Show it maps the real axis to the unit circle.",
+        "bbox": [
+            112,
+            449,
+            454,
+            464
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(ii) Show it maps $i$ to 0.",
+        "bbox": [
+            112,
+            465,
+            287,
+            481
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(iii) Conclude that the upper half plane is mapped to the unit disk.",
+        "bbox": [
+            112,
+            482,
+            589,
+            500
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(b) Show that the function $f(z) = \\frac{z + 2}{z - 1}$ maps the unit circle to the line x = -1/2.",
+        "bbox": [
+            111,
+            502,
+            712,
+            536
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 4. Analytic functions",
+        "text_level": 2,
+        "bbox": [
+            111,
+            542,
+            341,
+            558
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(a) Show that $f(z) = e^{z}$ is analytic using the Cauchy Riemann equations.",
+        "bbox": [
+            111,
+            559,
+            645,
+            577
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(b) Show that $f(z) = \\overline{z}$ is not analytic.",
+        "bbox": [
+            111,
+            582,
+            398,
+            599
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(c) Give a region in the z-plane for which $w = z^{3}$ is a one-to-one map onto the entire w-plane.",
+        "bbox": [
+            111,
+            604,
+            795,
+            623
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(d) Choose a branch of $z^{1/3}$ and a region of the z-plane where this branch is analytic. Do this so that the image under $z^{1/3}$ is contained in your region from part (c).",
+        "bbox": [
+            111,
+            628,
+            825,
+            664
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 5. Line integrals",
+        "text_level": 2,
+        "bbox": [
+            111,
+            674,
+            308,
+            691
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(a) Compute $\\int_{C} x dz$ , where $C$ is the unit square.",
+        "bbox": [
+            111,
+            691,
+            477,
+            724
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(b) Compute $\\int_{C} \\frac{1}{|z|} dz$ , where $C$ is the unit circle.",
+        "bbox": [
+            111,
+            729,
+            483,
+            765
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(c) Compute $\\int_{C}z\\cos (z^{2})dz$ , where $C$ is the unit circle.",
+        "bbox": [
+            111,
+            770,
+            522,
+            803
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(d) Draw the region $\\mathbf{C} - \\{x + i\\sin (x)$ for $x\\geq 0\\}$ . Is this region simply connected? Could you define a branch of log on this region?",
+        "bbox": [
+            111,
+            805,
+            823,
+            840
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(e) Compute $\\int_{C}\\frac{z^{2}}{z^{4}-1}$ over the circle of radius 3 with center 0.",
+        "bbox": [
+            111,
+            845,
+            558,
+            869
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(f) Does $\\int_{C}\\frac{e^{z}}{z^{2}}dz=0\\text{?}$ . Here C is a simple closed curve.",
+        "bbox": [
+            112,
+            873,
+            539,
+            907
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "1",
+        "bbox": [
+            462,
+            926,
+            473,
+            939
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(g) Compute $\\int_{-\\infty}^{\\infty}\\frac{1}{x^4 + 16} dx.$",
+        "bbox": [
+            111,
+            88,
+            346,
+            126
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Problem 6.",
+        "text_level": 2,
+        "bbox": [
+            111,
+            133,
+            202,
+            148
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Suppose $f(z)$ is entire and $|f(z)| > 1$ for all $z$ . Show that $f$ is a constant.",
+        "bbox": [
+            111,
+            150,
+            643,
+            169
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Problem 7.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            179,
+            202,
+            195
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Suppose $f(z)$ is analytic and $|f|$ is constant on the disk $|z - z_{0}| \\leq r$ . Show that f is constant on the disk.",
+        "bbox": [
+            111,
+            196,
+            825,
+            229
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Extra problems from pset 4",
+        "text_level": 2,
+        "bbox": [
+            111,
+            244,
+            330,
+            260
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Problem 8. (a) Let $f(z) = \\mathrm{e}^{\\cos(z)} z^{2}$ . Let A be the disk $|z - 5| \\leq 2$ . Show that $f(z)$ attains both its maximum and minimum modulus in A on the circle $|z - 5| = 2$ .",
+        "bbox": [
+            109,
+            266,
+            825,
+            300
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Hint: Consider $1/f(z)$ .",
+        "bbox": [
+            111,
+            306,
+            285,
+            323
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(b) Suppose $f(z)$ is entire. Show that if $f^{(4)}(z)$ is bounded in the whole plane then $f(z)$ is a polynomial of degree at most 4.",
+        "bbox": [
+            111,
+            329,
+            826,
+            364
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(c) The function $f(z) = 1 / z^2$ goes to 0 as $z \\to \\infty$ , but it is not constant. Does this contradict Liouville's theorem?",
+        "bbox": [
+            109,
+            369,
+            826,
+            402
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Problem 9.",
+        "text_level": 2,
+        "bbox": [
+            111,
+            416,
+            200,
+            431
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Show $\\int_0^\\pi \\mathrm{e}^{\\cos \\theta}\\cos (\\sin (\\theta))d\\theta = \\pi$ . Hint, consider $\\mathrm{e}^z /z$ over the unit circle.",
+        "bbox": [
+            111,
+            430,
+            658,
+            464
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Problem 10.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            473,
+            210,
+            488
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(a) Suppose $f(z)$ is analytic on a simply connected region $A$ and $\\gamma$ is a simple closed curve in $A$ . Fix $z_0$ in $A$ , but not on $\\gamma$ . Use the Cauchy integral formulas to show that",
+        "bbox": [
+            109,
+            489,
+            823,
+            525
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\gamma} \\frac {f ^ {\\prime} (z)}{z - z _ {0}} d z = \\int_ {\\gamma} \\frac {f (z)}{(z - z _ {0}) ^ {2}} d z.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            349,
+            531,
+            588,
+            570
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(b) Challenge: Redo part (a), but drop the assumption that $A$ is simply connected.",
+        "bbox": [
+            111,
+            582,
+            705,
+            599
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Problem 11.",
+        "bbox": [
+            111,
+            611,
+            210,
+            627
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(a) Compute $\\int_{C} \\frac{\\cos(z)}{z} dz$ , where $C$ is the unit circle.",
+        "bbox": [
+            111,
+            622,
+            506,
+            657
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(b) Compute $\\int_{C} \\frac{\\sin(z)}{z} dz$ , where $C$ is the unit circle.",
+        "bbox": [
+            111,
+            662,
+            504,
+            696
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(c) Compute $\\int_{C} \\frac{z^2}{z - 1} dz$ , where $C$ is the circle $|z| = 2$ .",
+        "bbox": [
+            111,
+            700,
+            522,
+            737
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(d) Compute $\\int_{C} \\frac{\\mathrm{e}^{z}}{z^2} dz$ , where $C$ is the circle $|z| = 1$ .",
+        "bbox": [
+            111,
+            741,
+            503,
+            776
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(e) Compute $\\int_{C} \\frac{z^2 - 1}{z^2 + 1} dz$ , where $C$ is the circle $|z| = 2$ .",
+        "bbox": [
+            111,
+            780,
+            529,
+            816
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(f) Compute $\\int_{C}\\frac{1}{z^{2}+z+1}dz$ where C is the circle $|z|=2$ .",
+        "bbox": [
+            111,
+            820,
+            557,
+            856
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Problem 12.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            864,
+            210,
+            880
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Problem 12. Suppose $f(z)$ is entire and $\\lim_{z\\to \\infty}\\frac{f(z)}{z} = 0$ . Show that $f(z)$ is constant.",
+        "bbox": [
+            111,
+            875,
+            617,
+            909
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "18.04 Practice problems exam 1, Spring 2018",
+        "bbox": [
+            114,
+            47,
+            447,
+            64
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "2",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "You may use Morera's theorem: if $g(z)$ is analytic on $A - \\{z_0\\}$ and continuous on $A$ , then $f$ is analytic on $A$ .",
+        "bbox": [
+            111,
+            92,
+            826,
+            126
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "18.04 Practice problems exam 1, Spring 2018",
+        "bbox": [
+            114,
+            47,
+            447,
+            64
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "3",
+        "bbox": [
+            810,
+            47,
+            825,
+            61
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Spring 2018",
+        "bbox": [
+            104,
+            175,
+            202,
+            193
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "18.04 Complex Variables with Applications",
+        "bbox": [
+            107,
+            152,
+            483,
+            172
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms.",
+        "bbox": [
+            104,
+            244,
+            808,
+            263
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "MIT OpenCourseWare\nhttps://ocw.mit.edu",
+        "bbox": [
+            104,
+            70,
+            277,
+            104
+        ],
+        "page_idx": 3
+    }
+]

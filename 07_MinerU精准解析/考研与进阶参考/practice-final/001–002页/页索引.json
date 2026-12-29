@@ -1,0 +1,248 @@
+[
+    {
+        "type": "text",
+        "text": "18.04 Practice problems for final exam, Spring 2018",
+        "text_level": 1,
+        "bbox": [
+            207,
+            89,
+            730,
+            109
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "On the final exam you will be given a copy of the Laplace table posted with these problems.",
+        "bbox": [
+            111,
+            131,
+            774,
+            148
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 1.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            169,
+            202,
+            184
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Which of the following are meromorphic in the whole plane.",
+        "bbox": [
+            112,
+            186,
+            560,
+            203
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(a) $z^5$",
+        "bbox": [
+            112,
+            207,
+            161,
+            224
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(b) $z^{5/2}$",
+        "bbox": [
+            112,
+            229,
+            174,
+            248
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(c) $\\mathrm{e}^{1 / z}$",
+        "bbox": [
+            114,
+            253,
+            171,
+            270
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(d) $1/\\sin(z)$ .",
+        "bbox": [
+            112,
+            277,
+            210,
+            294
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 2.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            308,
+            200,
+            324
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(a) Let $f(z) = \\frac{(z - 2)^2 z^3}{(z + 5)^3 (z + 1)^3 (z - 1)^4}$ . Compute $\\int_{|z| = 3}\\frac{f'(z)}{f(z)} dz$ .",
+        "bbox": [
+            111,
+            320,
+            593,
+            359
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(b) Find the number of roots of $g(z)=6z^{4}+z^{3}-2z^{2}+z-1=0$ in the unit disk.",
+        "bbox": [
+            112,
+            364,
+            710,
+            380
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(c) Suppose $f(z)$ is analytic on and inside the unit circle. Suppose also that $|f(z)| < 1$ for $|z| = 1$ . Show that $f(z)$ has exactly one fixed point $f(z_{0}) = z_{0}$ inside the unit circle.",
+        "bbox": [
+            111,
+            387,
+            823,
+            422
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(d) True or false: Suppose $f(z)$ is analytic on and inside a simple closed curve $\\gamma$ . If f has n zeros inside $\\gamma$ then $f'(z)$ has n - 1 zeros inside $\\gamma$ .",
+        "bbox": [
+            111,
+            426,
+            825,
+            462
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Problem 3.",
+        "text_level": 2,
+        "bbox": [
+            112,
+            474,
+            200,
+            489
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Let $A = \\{z \\mid 0 \\leq \\operatorname{Re}(z) \\leq \\pi / 2, \\operatorname{Im}(z) \\geq 0.$",
+        "bbox": [
+            111,
+            492,
+            416,
+            508
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Let $B =$ the first quadrant/",
+        "bbox": [
+            112,
+            516,
+            308,
+            531
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Show that $f(z) = \\sin(z)$ maps A conformally onto B",
+        "bbox": [
+            112,
+            539,
+            496,
+            555
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "1",
+        "bbox": [
+            462,
+            926,
+            475,
+            939
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Spring 2018",
+        "bbox": [
+            104,
+            175,
+            202,
+            193
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "18.04 Complex Variables with Applications",
+        "bbox": [
+            107,
+            152,
+            483,
+            172
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms.",
+        "bbox": [
+            104,
+            244,
+            808,
+            263
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "MIT OpenCourseWare\nhttps://ocw.mit.edu",
+        "bbox": [
+            104,
+            70,
+            277,
+            104
+        ],
+        "page_idx": 1
+    }
+]

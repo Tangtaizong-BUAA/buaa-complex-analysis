@@ -1,0 +1,5595 @@
+[
+    {
+        "type": "text",
+        "text": "在 $D(z_0, \\rho)$ 内单叶解析.",
+        "bbox": [
+            93,
+            86,
+            366,
+            106
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "证明 设 $f(z)$ 在区域 $D$ 内单叶解析. 倘若存在 $z_0 \\in D$ , 使得 $f'(z_0) = 0$ , 则 $z_0$ 是 $f(z) - f(z_0)$ 的 $m (m \\geqslant 2)$ 阶零点. 由分歧覆盖定理知, 对 $f(z_0)$ 附近的值 $w, f(z) - w$ 在 $z_0$ 附近有 $m$ 个不同的零点. 这与 $f(z)$ 的单叶性矛盾.",
+        "bbox": [
+            89,
+            112,
+            887,
+            213
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "定理1的后一部分结论是分歧覆盖定理的直接推论.证毕.",
+        "bbox": [
+            142,
+            218,
+            802,
+            239
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "推论 如果 $f(z)$ 是区域 $D$ 上的单叶解析函数, 则映射 $f$ : $D \\to f(D)$ 是解析同胚.",
+        "bbox": [
+            89,
+            245,
+            884,
+            291
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "注意 函数 $\\mathbf{e}^z$ 在 $\\mathbb{C}$ 上解析, 且它的导数恒不为零. 但它仅是局部单叶的, 而不是整体单叶的.",
+        "bbox": [
+            89,
+            297,
+            885,
+            344
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "当 $f(z)$ 在区域 $D$ 上单叶解析时，映射 $f: D \\to f(D)$ 在 $D$ 的每一点都是保角的，并且 $f(z)$ 作为解析映射同时是保向的。因此对于 $D$ 内一个以有限条光滑曲线为边界的区域，如果我们认为其几何形状是由边界曲线之间的夹角决定的，则映射 $f$ 保持这样图形的几何形状。因此 $f$ 称为共形(保形)映射(见图8.1).",
+        "bbox": [
+            87,
+            350,
+            887,
+            478
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/2d8fcb197b056e331a86c0d881ed65863c11db2f80fd8090864f5326dd469752.jpg",
+        "image_caption": [
+            "图 8.1"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            244,
+            489,
+            738,
+            633
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "定理2 若 $D \\subset \\mathbb{C}$ 为单连通区域, $f(z)$ 在区域 $D$ 内单叶解析, 则 $G = f(D)$ 为单连通区域.",
+        "bbox": [
+            84,
+            675,
+            881,
+            722
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "证明 设 $\\Gamma$ 是 $G$ 内一条可求长的 Jordan 曲线, 只要证其内部 $G_{1} \\subset G$ 即可. 由于 $f(z)$ 单叶解析, 它的反函数 $z = g(w)$ 在 $G$ 单叶解析, 把 $G$ 映成 $D$ , 并且将 $\\Gamma$ 映成 $D$ 内一条可求长的 Jordan 曲线 $\\gamma$ . 由于 $D$ 是单连通的, $\\gamma$ 的内部 $D_{1} \\subset D$ , 因此我们只要证明 $f(D_{1}) \\supset G_{1}$ 即可.",
+        "bbox": [
+            83,
+            728,
+            882,
+            828
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "任取 $w_0 \\in G_1$ ，由辐角原理知 $f(z) - w_0$ 在 $\\gamma$ 内部的零点个数 $N \\geqslant 0$ 可由下式表出",
+        "bbox": [
+            84,
+            833,
+            881,
+            880
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "§ 8.1 共形映射的性质",
+        "bbox": [
+            552,
+            42,
+            789,
+            59
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "189",
+        "bbox": [
+            827,
+            44,
+            865,
+            59
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\nN = \\frac {1}{2 \\pi \\mathrm{i}} \\int_ {\\gamma} \\frac {f ^ {\\prime} (z)}{f (z) - w _ {0}} \\mathrm{d} z = \\pm \\frac {1}{2 \\pi \\mathrm{i}} \\int_ {\\Gamma} \\frac {\\mathrm{d} w}{w - w _ {0}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            242,
+            86,
+            761,
+            126
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "在上式中, 当 $f(z)$ 将 $\\gamma$ 的正向映成 $\\Gamma$ 的正向时, 应选“+”号, 否则选“-”号. 由于 $N \\geqslant 0$ , 而",
+        "bbox": [
+            105,
+            133,
+            904,
+            180
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| \\frac {1}{2 \\pi \\mathrm{i}} \\int_ {\\Gamma} \\frac {\\mathrm{d} w}{w - w _ {0}} \\right| = 1,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            378,
+            184,
+            631,
+            226
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "由此我们推知 $N = 1$ ，且 $f(z)$ 将 $\\gamma$ 的正向映成 $\\Gamma$ 的正向。这说明 $f(z)$ 在 $\\gamma$ 的内部必能取到 $w_0$ ，从而有 $G_1 \\subset f(D_1) \\subset G$ 。证毕。",
+        "bbox": [
+            105,
+            232,
+            901,
+            281
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "以下我们来讨论单叶函数序列的极限问题, 它们将应用到 Riemann 存在定理的证明中.",
+        "bbox": [
+            103,
+            286,
+            901,
+            334
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "定理3 设函数列 $\\{f_n(z)\\}$ 在区域 $D$ 内解析, 且在 $D$ 上内闭一致收敛到一个不恒为零的函数 $f(z)$ , 再设 $\\gamma$ 是 $D$ 内可求长的简单闭曲线, 内部属于 $D$ , 且 $f(z)$ 在 $\\gamma$ 上无零点, 则存在正整数 $N$ , 使得当 $n \\geqslant N$ 时, $f_n(z)$ 和 $f(z)$ 在 $\\gamma$ 内部的零点个数 (按重数计) 是相同的.",
+        "bbox": [
+            102,
+            339,
+            902,
+            441
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "证明 利用 Morera 定理, 在第三章 §3.3 的定理 4 中, 我们证明了解析函数列内闭一致收敛的极限函数也是解析的. 因此 $f(z)$ 在 $D$ 内解析. 记",
+        "bbox": [
+            102,
+            445,
+            900,
+            519
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\alpha = \\min _ {z \\in \\gamma} | f (z) |.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            401,
+            525,
+            593,
+            553
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "由于 $f(z)$ 在 $\\gamma$ 上无零点，所以 $\\alpha > 0$ 。因为 $\\{f_n(z)\\}$ 在 $\\gamma$ 上一致收敛于 $f(z)$ ，从而 $\\exists N$ ，当 $n \\geqslant N$ 时，在 $\\gamma$ 上有",
+        "bbox": [
+            100,
+            556,
+            897,
+            604
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| f _ {n} (z) - f (z) \\right| <   a \\leqslant | f (z) |.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            314,
+            610,
+            683,
+            631
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "由Rouché定理知 $f(z)$ 与 $f_{n}(z)$ 在 $\\gamma$ 内部的零点个数相同.证毕.",
+        "bbox": [
+            102,
+            638,
+            831,
+            659
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "定理 4(Hurwitz 定理) 设对 $n=1,2,\\cdots$ ，函数 $f_{n}(z)$ 在区域 D 内单叶解析，并且函数列 $\\{f_{n}(z)\\}$ 在 D 上内闭一致收敛于函数 $f(z)$ ，则或者 $f(z)$ 恒为常数，或者 $f(z)$ 在区域 D 内单叶解析.",
+        "bbox": [
+            100,
+            665,
+            898,
+            739
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "证明 首先注意到 $f(z)$ 在区域 $D$ 内解析. 如果 $f(z)$ 恒为常数, 则定理得证.",
+        "bbox": [
+            100,
+            744,
+            897,
+            791
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "现设 $f(z)$ 不恒为常数. 倘若 $f(z)$ 在区域 $D$ 内不单叶, 则在 $D$ 内存在 $z_{1}, z_{2} (z_{1} \\neq z_{2})$ , 使得 $f(z_{1}) = f(z_{2})$ . 以 $z_{j} (j = 1, 2)$ 为圆心作充分小的圆周 $\\gamma_{j}$ , 使得 $\\gamma_{j}$ 及其内部都包含于 $D$ 内, 且 $\\gamma_{j}$ 所围的小圆盘互不相交, 并且 $f(z) - f(z_{1})$ 在 $\\gamma_{j}$ 上无零点. 由定理3可知当 $n$ 充分大时$f_{n}(z) - f(z_{1})$ 在 $\\gamma_{j}(j = 1,2)$ 的内部至少有一个零点.这与 $f_{n}(z)$ 的单叶性矛盾.证毕.",
+        "bbox": [
+            98,
+            797,
+            897,
+            900
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "190",
+        "bbox": [
+            134,
+            45,
+            173,
+            60
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "第八章 共形映射",
+        "bbox": [
+            212,
+            42,
+            396,
+            59
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            93,
+            84,
+            890,
+            133
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "例 如果令 $f_{n}(z) = \\frac{z}{n}$ , 则 $f_{n}(z)$ 在 $\\mathbb{C}$ 上是单叶解析的, 且在 $\\mathbb{C}$ 上内闭一致收敛于 0.",
+        "bbox": [
+            94,
+            142,
+            889,
+            197
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "§ 8.2 Riemann 存在定理",
+        "text_level": 2,
+        "bbox": [
+            319,
+            228,
+            669,
+            251
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Riemann 存在定理(也称 Riemann 映射定理)是单复变函数几何理论的重要基础. 1851 年 Riemann 给出了此定理, 但其证明中存在一些缺陷, 1869 年 Schwarz 用不同的方法严格地证明了此定理.",
+        "bbox": [
+            90,
+            282,
+            888,
+            356
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "定理1(Riemann 存在定理) 设 $D \\subset \\mathbb{C}$ 为单连通区域, 且不等于 $\\mathbb{C}$ , 再设任意给定 $z_0 \\in D, \\theta_0 \\in [0, 2\\pi)$ , 则存在 $D$ 上唯一的一个共形映射 $f(z)$ 满足:",
+        "bbox": [
+            93,
+            362,
+            888,
+            437
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(1) $f(z)$ 将 $D$ 映成单位圆盘 $D(0,1)$ ;",
+        "bbox": [
+            143,
+            443,
+            575,
+            463
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(2) $f(z_0) = 0, \\arg f'(z_0) = \\theta_0$ .",
+        "bbox": [
+            144,
+            470,
+            477,
+            490
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Riemann 存在定理告诉我们如果 $\\mathbb{C}$ 中单连通区域 $D \\neq \\mathbb{C}$ , 则其必解析同胚于单位圆盘. 定理 1 中的映射 $f$ 也称为是 $D$ 上的 Riemann 映射.",
+        "bbox": [
+            88,
+            498,
+            886,
+            571
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "为了证明 Riemann 存在定理, 我们需要做一些准备工作.",
+        "bbox": [
+            141,
+            577,
+            781,
+            598
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "设 $D$ 是单连通区域, $z_0 \\in D$ 是给定的点. 如果 $f: D \\to D(0,1)$ 是满足 $f(z_0) = 0$ 的解析同胚, 则对于任意 $D$ 到 $D(0,1)$ 的解析映射 $g: D \\to D(0,1)$ , 若 $g(z_0) = 0$ , 必有映射 $g \\circ f^{-1}: D(0,1) \\to D(0,1)$ 满足 $g \\circ f^{-1}(0) = 0$ . 因此由 Schwarz 引理得",
+        "bbox": [
+            87,
+            604,
+            884,
+            708
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| (g \\circ f ^ {- 1}) ^ {\\prime} (0) \\right| = \\left| g ^ {\\prime} (z _ {0}) \\cdot [ f ^ {\\prime} (z _ {0}) ] ^ {- 1} \\right| \\leqslant 1.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            217,
+            713,
+            748,
+            735
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "由此得到 $|g'(z_0)| \\leqslant |[f'(z_0)]|$ ，并且等式成立当且仅当",
+        "bbox": [
+            87,
+            741,
+            723,
+            762
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) \\equiv g (z) \\mathrm{e} ^ {\\mathrm{i} \\theta}, \\quad \\text { 其中 }   \\theta   \\text { 为常数. }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            285,
+            768,
+            677,
+            789
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "如果 Riemann 存在定理中的映射 $f$ 存在, 以上讨论告诉我们 $|f'(z_0)|$ 是所有满足 $g(z_0) = 0$ 的解析映射 $g: D \\to D(0,1)$ 中 $|g'(z_0)|$ 最大的一个. 因此我们考虑由所有满足上面条件的函数构成的空间. 定义",
+        "bbox": [
+            85,
+            796,
+            881,
+            870
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "$\\mathcal{F} = \\{g \\mid g: D \\to D(0,1)$ 为解析映射，且 $g(z_0) = 0\\}$ .",
+        "bbox": [
+            189,
+            876,
+            765,
+            897
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "§ 8.2 Riemann 存在定理",
+        "bbox": [
+            534,
+            40,
+            794,
+            58
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "191",
+        "bbox": [
+            830,
+            43,
+            867,
+            58
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "在 $\\mathcal{F}$ 上定义一个映射 $\\varphi: \\mathcal{F} \\to \\mathbb{R}, \\varphi(g) = |g'(z_0)|$ . 我们需要证明 $\\varphi$ 在 $\\mathcal{F}$ 上有最大值. 对此, 比照闭区间上连续函数最大、最小值定理及其证明, 我们希望在 $\\mathcal{F}$ 中定义一个极限, 使得 $\\varphi$ 对于这一极限是连续的, 而 $\\mathcal{F}$ 对于这一极限是紧的, 即 $\\mathcal{F}$ 中任意序列对于这一极限都有收敛子列. 对于前者, 利用我们前面已经讨论过并且较为熟悉的内闭一致收敛的概念, 我们在 $\\mathcal{F}$ 中按下面的方式定义极限.",
+        "bbox": [
+            104,
+            86,
+            903,
+            241
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "定义1 $\\mathcal{F}$ 中序列 $\\{f_n(z)\\}$ 称为在 $\\mathcal{F}$ 中收敛于 $f(z)$ , 如果 $\\{f_n(z)\\}$ 在 $D$ 上内闭一致收敛于 $f(z)$ .",
+        "bbox": [
+            106,
+            247,
+            901,
+            296
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "利用第四章 §4.2 中定理 2 的推论, 我们知道解析函数列 $\\{f_n(z)\\}$ 如果内闭一致收敛于 $f(z)$ , 则其任意阶导数 $f_n^{(k)}(z)$ 也内闭一致收敛于 $f^{(k)}(z)$ . 因此对于上面定义的极限, 映射 $\\varphi(g) = |g'(z_0)|$ 是连续的. 而对于 $\\mathcal{F}$ 相对于此极限的紧性, 我们将利用解析函数的另一重要概念——正规族进行讨论.",
+        "bbox": [
+            103,
+            303,
+            901,
+            435
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "定义2 设 $\\mathcal{F} = \\{f(z)\\}$ 为区域 $D$ 内的一族解析函数, $z_0 \\in D$ . 我们称这一函数族 $\\mathcal{F}$ 在 $z_0$ 是正规的, 若存在 $z_0$ 的邻域 $D(z_0, \\delta)$ , 使得对任何函数列 $\\{f_n(z)\\} \\subset \\mathcal{F}$ , 存在子列 $\\{f_{n_k}(z)\\} \\subset \\{f_n(z)\\}$ , 满足 $\\{f_{n_k}(z)\\}$ 在 $D(z_0, \\delta)$ 内一致收敛. 若函数族 $\\mathcal{F}$ 在 $D$ 内的每一点都正规, 则称 $\\mathcal{F}$ 在 $D$ 内正规, 或称 $\\mathcal{F}$ 是 $D$ 上的正规族.",
+        "bbox": [
+            102,
+            442,
+            900,
+            572
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "容易看出 $\\mathcal{F}$ 在 $D$ 内正规的充分必要条件是对 $\\mathcal{F}$ 中任意的函数列 $\\{f_n(z)\\}$ 和任意紧集 $K \\subset D$ , 都存在子列 $\\{f_{n_k}(z)\\} \\subset \\{f_n(z)\\}$ , 使得 $\\{f_{n_k}(z)\\}$ 在紧集 $K$ 上一致收敛.",
+        "bbox": [
+            102,
+            578,
+            899,
+            654
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "定义3 设 $D$ 是一区域, $\\mathcal{F}$ 是 $D$ 上的一族函数. 如果对任意的紧集 $K \\subset D$ , 都存在常数 $M = M(K)$ , 使得对任意的 $f(z) \\in \\mathcal{F}$ 和 $z \\in K$ 有 $|f(z)| \\leqslant M$ , 则称函数族 $\\mathcal{F}$ 在 $D$ 上内闭一致有界. 如果对任意紧集 $K \\subset D, \\forall \\varepsilon > 0, \\exists \\delta = \\delta(\\varepsilon, K) > 0$ , 使得当 $z_1, z_2 \\in K, |z_1 - z_2| < \\delta$ 时, 对任意 $f(z) \\in \\mathcal{F}$ , 有",
+        "bbox": [
+            100,
+            664,
+            898,
+            791
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| f (z _ {1}) - f (z _ {2}) \\right| <   \\varepsilon .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            370,
+            798,
+            624,
+            818
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "则称函数族 $\\mathcal{F}$ 在 $D$ 上内闭等度连续.",
+        "bbox": [
+            100,
+            825,
+            534,
+            845
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "下面给出的关于正规族的重要结果——Montel定理不仅在Riemann存在定理的证明中有重要应用，而且在复变函数的其他方面也经常被用到. Montel 定理的推广至今仍是复变函数研究的重要对象.",
+        "bbox": [
+            99,
+            852,
+            897,
+            900
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "page_number",
+        "text": "192",
+        "bbox": [
+            133,
+            45,
+            171,
+            60
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "第八章 共形映射",
+        "bbox": [
+            211,
+            42,
+            394,
+            60
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            88,
+            91,
+            885,
+            139
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "定理 2(Montel 定理) 设 F 是区域 D 上的一个内闭一致有界的解析函数族, 则 F 在 D 内正规.",
+        "bbox": [
+            88,
+            145,
+            884,
+            191
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "证明 我们分几步来证明此定理.",
+        "bbox": [
+            139,
+            195,
+            525,
+            215
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "首先我们证明 $\\mathcal{F}$ 在 $D$ 上内闭等度连续. 设紧集 $K \\subset D$ , 记 $\\rho = \\operatorname{dist}(K, \\partial D)$ , 则 $\\rho > 0$ . 构造另一紧集",
+        "bbox": [
+            86,
+            221,
+            881,
+            267
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\nK ^ {\\prime} = \\left\\{z \\mid z \\in D, \\operatorname{dist} (z, K) \\leqslant \\frac {\\rho}{2} \\right\\}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            275,
+            273,
+            688,
+            310
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "由于 $\\mathcal{F}$ 在 $K'$ 上一致有界，存在 $M = M(K') > 0$ ，使得对任意的 $f(z) \\in \\mathcal{F}, \\forall z \\in K'$ ，有",
+        "bbox": [
+            86,
+            316,
+            878,
+            361
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| f (z) \\right| \\leqslant M.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            405,
+            367,
+            561,
+            388
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "现设 $z_{1}, z_{2} \\in K$ ，且 $|z_{1} - z_{2}| < \\frac{\\rho}{4}$ ，则圆周 $\\gamma: |\\zeta - z_{1}| = \\frac{\\rho}{2}$ 的内部属于 $K'$ . 由 Cauchy 公式得",
+        "bbox": [
+            85,
+            394,
+            880,
+            450
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} | f (z _ {1}) - f (z _ {2}) | & = \\left| \\frac {1}{2 \\pi \\mathrm{i}} \\int_ {\\gamma} \\frac {f (\\zeta)}{\\zeta - z _ {1}} \\mathrm{d} \\zeta - \\frac {1}{2 \\pi \\mathrm{i}} \\int_ {\\gamma} \\frac {f (\\zeta)}{\\zeta - z _ {2}} \\mathrm{d} \\zeta \\right| \\\\ & = \\frac {| z _ {1} - z _ {2} |}{2 \\pi} \\left| \\int_ {\\gamma} \\frac {f (\\zeta)}{(\\zeta - z _ {1}) (\\zeta - z _ {2})} \\mathrm{d} \\zeta \\right| \\\\ & \\leqslant \\frac {| z _ {1} - z _ {2} |}{2 \\pi} \\cdot \\frac {M}{\\frac {\\rho}{2} \\cdot \\frac {\\rho}{4}} \\cdot 2 \\pi \\cdot \\frac {\\rho}{2} \\\\ & = \\frac {4 M}{\\rho} | z _ {1} - z _ {2} |. \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            171,
+            455,
+            791,
+            652
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "因此对于任意 $\\varepsilon > 0$ ，令",
+        "bbox": [
+            83,
+            658,
+            346,
+            678
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\delta = \\min \\left(\\frac {\\rho}{4}, \\frac {\\rho \\varepsilon}{4 M}\\right) > 0,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            344,
+            684,
+            616,
+            722
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "则当 $|z_1 - z_2| < \\delta, z_1, z_2 \\in K$ 时，就有",
+        "bbox": [
+            83,
+            728,
+            494,
+            748
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| f (z _ {1}) - f (z _ {2}) \\right| <   \\varepsilon .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            352,
+            753,
+            606,
+            774
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "这说明了函数族 $\\mathcal{F}$ 在 $D$ 上内闭等度连续.",
+        "bbox": [
+            82,
+            779,
+            569,
+            800
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "设 $\\{f_{n}(z)\\}\\subset\\mathcal{F}$ 为任意给定的一个函数列.取D中的一个序列 $\\{z_{n}\\}$ ，使得集合 $E=\\{z_{1},z_{2},\\cdots,z_{n},\\cdots\\}$ 是D的稠密子集.例如可将D中两个实坐标均为有理数的点排为序列 $\\{z_{n}\\}$ .首先我们证明存在 $\\{f_{n}(z)\\}$ 的子序列 $\\{f_{n_{k}}(z)\\}$ 在E上点点收敛.",
+        "bbox": [
+            80,
+            805,
+            878,
+            902
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "§ 8.2 Riemann 存在定理",
+        "bbox": [
+            528,
+            48,
+            789,
+            65
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "page_number",
+        "text": "193",
+        "bbox": [
+            825,
+            50,
+            864,
+            65
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "事实上， $\\{f_n(z)\\}$ 在 $z = z_1$ 有界，从而存在子列 $\\{f_{n,1}(z)\\} \\subset \\{f_n(z)\\}$ 使得 $\\{f_{n,1}(z_1)\\}$ 收敛。依次类推，我们可以证明存在 $\\{f_{n,k}(z)\\}$ 的子列 $\\{f_{n,k+1}(z)\\}$ 使得 $\\{f_{n,k+1}(z_{k+1})\\} (k=1,2,\\cdots)$ 收敛。由此我们得到下面的函数列方阵：",
+        "bbox": [
+            105,
+            94,
+            903,
+            195
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{c c c c} f _ {1, 1} (z) & f _ {2, 1} (z) & f _ {3, 1} (z) & \\dots \\\\ f _ {1, 2} (z) & f _ {2, 2} (z) & f _ {3, 2} (z) & \\dots \\\\ f _ {1, 3} (z) & f _ {2, 3} (z) & f _ {3, 3} (z) & \\dots \\\\ \\dots & \\dots & \\dots & \\dots \\\\ f _ {1, n} (z) & f _ {2, n} (z) & f _ {3, n} (z) & \\dots \\\\ \\dots & \\dots & \\dots & \\dots \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            325,
+            200,
+            680,
+            353
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "这个方阵具有以下性质：从第二行开始，每一行的函数列均是上面一行函数列的子列，且第 $k$ 行的函数列在 $z_{1}, z_{2}, \\cdots, z_{k}$ 收敛。我们取此方阵的对角线序列 $\\{f_{n,n}(z)\\}$ ，则它在 $E$ 上收敛。",
+        "bbox": [
+            102,
+            362,
+            900,
+            437
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "最后我们来证明定理：设 $\\{f_n(z)\\} \\subset \\mathcal{F}$ 和 $K \\subset D$ 是一个紧集。选 $D$ 的一个稠密子集 $E$ 和 $\\{f_{n_k}(z)\\} \\subset \\{f_n(z)\\}$ 使得 $\\{f_{n_k}(z)\\}$ 在 $E$ 上点点收敛。我们希望证明 $\\{f_{n_k}(z)\\}$ 在 $K$ 上一致收敛。",
+        "bbox": [
+            101,
+            442,
+            899,
+            516
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "由于 $\\{f_{n_k}(z)\\}$ 在 $K$ 等度连续，因此， $\\forall \\varepsilon > 0, \\exists \\delta > 0$ ，当 $z_1, z_2 \\in K$ ， $|z_1 - z_2| < \\delta$ 时，就有",
+        "bbox": [
+            104,
+            522,
+            896,
+            569
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| f _ {n _ {k}} \\left(z _ {1}\\right) - f _ {n _ {k}} \\left(z _ {2}\\right) \\right| <   \\frac {\\varepsilon}{3}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            346,
+            580,
+            650,
+            614
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "选取 D 内的有限个圆盘 $\\Gamma_{j}(j=1,2,\\cdots,N)$ 覆盖 K，使得每个 $\\Gamma_{j}$ 的半径小于 $\\frac{\\delta}{2}$ . 由 E 在 D 内稠密，从而每个 $\\Gamma_{j}$ 中必有 E 中的点. 在 $\\Gamma_{j}$ 内任取一个 E 中的点并且将其记为 $z_{j}$ . 由于 $f_{n_{k}}(z)$ 在 $\\{z_{1},z_{2},\\cdots,z_{N}\\}$ 收敛，从而存在 N，当 $k,k'\\geqslant N$ 时，有",
+        "bbox": [
+            99,
+            621,
+            899,
+            738
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| f _ {n _ {k}} (z _ {j}) - f _ {n _ {k} ^ {\\prime}} (z _ {j}) \\right| <   \\frac {\\varepsilon}{3}, \\quad 1 \\leqslant j \\leqslant N.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            261,
+            748,
+            731,
+            781
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "对任意的 $z \\in K$ ，它必属于某个 $\\Gamma_j$ ，注意到 $\\Gamma_j$ 的半径小于 $\\frac{\\delta}{2}$ ，从而 $|z - z_j| < \\delta$ 。由 $f_{n_k}(z)$ 的等度连续性，我们有",
+        "bbox": [
+            100,
+            789,
+            895,
+            847
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} & {| f _ {n _ {k}} (z) - f _ {n _ {k ^ {\\prime}}} (z) | \\leqslant | f _ {n _ {k}} (z) - f _ {n _ {k}} (z _ {j}) | + | f _ {n _ {k}} (z _ {j}) - f _ {n _ {k ^ {\\prime}}} (z _ {j}) |} \\\\ & {\\quad + | f _ {n _ {k ^ {\\prime}}} (z _ {j}) - f _ {n _ {k ^ {\\prime}}} (z) | <   \\varepsilon .} \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            135,
+            851,
+            858,
+            906
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "page_number",
+        "text": "194",
+        "bbox": [
+            134,
+            53,
+            173,
+            67
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "第八章 共形映射",
+        "bbox": [
+            213,
+            50,
+            397,
+            67
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "这表明 $f_{n_k}(z)$ 在 $K$ 上一致收敛. 证毕.",
+        "bbox": [
+            101,
+            90,
+            529,
+            111
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "经过上面准备,现在我们来证明 Riemann 存在定理(定理 1).",
+        "bbox": [
+            152,
+            117,
+            836,
+            138
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Riemann 存在定理的证明 我们可以假定 $\\theta_0 = 0$ . 事实上, 如果存在共形映射 $f(z)$ 将 $D$ 映成单位圆盘 $D(0,1)$ , 满足 $f(z_0) = 0, f'(z_0) > 0$ , 则当 $\\theta_0 \\neq 0$ 时, $\\mathrm{e}^{\\mathrm{i}\\theta_0} f(z)$ 将满足定理 1 的要求.",
+        "bbox": [
+            99,
+            144,
+            893,
+            219
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "现在假设 $\\theta_0 = 0$ ，定理的证明分以下几步进行：",
+        "bbox": [
+            150,
+            225,
+            669,
+            245
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(1) 考虑 $D$ 内解析函数族",
+        "bbox": [
+            152,
+            251,
+            451,
+            271
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathcal {F} = \\{g (z)   |   g (z _ {0}) = 0, g ^ {\\prime} (z _ {0}) > 0 \\text {且} |   g (z)   | <   1 \\}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            187,
+            278,
+            789,
+            299
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "由于我们讨论的是共形映射, 因此可以仅考虑 $\\mathcal{F}$ 中的单叶函数, 即假定 $g \\in \\mathcal{F}$ , 则 $g$ 是 $D$ 到 $D(0,1)$ 的某一子区域且满足条件 $g(z_0) = 0$ , $g'(z_0) > 0$ 的共形映射.",
+        "bbox": [
+            95,
+            306,
+            888,
+            379
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "首先我们证明在 $\\mathcal{F}$ 中这样的 $g(z)$ 是存在的. 任取 $a \\in \\mathbb{C}$ 且 $a \\notin D$ . 由于 $D$ 是单连通的, 函数 $z - a$ 在 $D$ 内处处不为零, 因而在 $D$ 内 $\\sqrt{z - a}$ 有两个单值解析分支. 将 $\\sqrt{z - a}$ 的两个单值解析分支记为",
+        "bbox": [
+            94,
+            386,
+            886,
+            466
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\xi = \\pm \\varphi (z) = \\pm \\sqrt {z - a}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            336,
+            476,
+            639,
+            496
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "对于任意 $z_{1}, z_{2} \\in D$ ，由 $[\\varphi(z_{1}) - \\varphi(z_{2})][\\varphi(z_{1}) + \\varphi(z_{2})] = z_{1} - z_{2}$ ，因此如果 $z_{1} \\neq z_{2}$ ，则 $\\varphi(z_{1}) \\neq \\varphi(z_{2})$ 。于是得 $\\varphi(z)$ 在 $D$ 内单叶。同理，如果 $\\varphi(z_{1}) = -\\varphi(z_{2})$ ，则 $z_{1} = z_{2}$ 并且 $\\varphi(z_{1}) = 0$ ，与 $z - a$ 在 $D$ 内处处不为零矛盾。所以",
+        "bbox": [
+            92,
+            503,
+            887,
+            604
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\varphi (D) \\cap \\{- \\varphi (D) \\} = \\varnothing .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            344,
+            611,
+            627,
+            631
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "记 $\\Omega = \\varphi(D)$ . 设 $\\zeta_0 = \\varphi(z_0)$ , 取 $r > 0$ 充分小, 使得 $D(\\zeta_0, r) \\subset \\Omega$ , 则 $D(-\\zeta_0, r) \\subset \\{-\\varphi(D)\\}$ , 因而 $D(-\\zeta_0, r) \\cap \\Omega = \\emptyset$ . 取一分式线性变换 $R(\\zeta)$ , 使得 $R(\\zeta_0) = 0$ , 并且将 $\\partial D(-\\zeta_0, r)$ 映为单位圆周. 因而, $R \\circ \\varphi(z)$ 将 $D$ 映成单位圆盘内的一个单连通子区域. 设",
+        "bbox": [
+            89,
+            637,
+            885,
+            739
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\theta = - \\arg (R \\circ \\varphi) ^ {\\prime} (z _ {0}),\n$$",
+        "text_format": "latex",
+        "bbox": [
+            347,
+            745,
+            623,
+            766
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "则",
+        "bbox": [
+            89,
+            772,
+            124,
+            792
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng (z) = \\mathrm{e} ^ {\\mathrm{i} \\theta} R [ \\varphi (z) ] \\in \\mathscr {F}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            336,
+            773,
+            628,
+            795
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "所以 $\\mathcal{F} \\neq \\emptyset$ .",
+        "bbox": [
+            89,
+            799,
+            245,
+            818
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(2) 记",
+        "bbox": [
+            142,
+            826,
+            225,
+            844
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\lambda = \\sup \\left\\{g ^ {\\prime} \\left(z _ {0}\\right) \\mid g \\in \\mathscr {F} \\right\\},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            337,
+            853,
+            628,
+            873
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "则 $\\lambda > 0$ . 我们先证 $\\lambda < +\\infty$ . 事实上, 取 $r_0 > 0$ , 使得 $D(z_0, r_0) \\subset D$ . 在",
+        "bbox": [
+            87,
+            879,
+            881,
+            902
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "§ 8.2 Riemann 存在定理",
+        "bbox": [
+            540,
+            47,
+            799,
+            64
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "page_number",
+        "text": "195",
+        "bbox": [
+            835,
+            50,
+            873,
+            64
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "$D(z_0,r_0)$ 上对 $g(z)\\in \\mathcal{F}$ 应用Schwarz引理得",
+        "bbox": [
+            100,
+            94,
+            625,
+            115
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| g ^ {\\prime} \\left(z _ {0}\\right) \\right| \\leqslant \\frac {1}{r _ {0}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            408,
+            125,
+            587,
+            161
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "由此证明了 $\\lambda$ 为一有限正数. 下面我们证明存在 $f(z) \\in \\mathcal{F}$ 使得",
+        "bbox": [
+            100,
+            169,
+            823,
+            190
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf ^ {\\prime} \\left(z _ {0}\\right) = \\lambda .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            425,
+            196,
+            566,
+            216
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "事实上，由上确界的定义知存在一列函数 $\\{g_n(z)\\} \\subset \\mathcal{F}$ ，使得 $g'_n(z_0) \\to \\lambda$ 。由于 $\\{g_n(z)\\}$ 在 $D$ 内一致有界，由 Montel 定理知存在子序列 $\\{g_{n_k}(z)\\}$ 在 $D$ 上内闭一致收敛于一个函数 $f(z)$ 。因而 $f(z)$ 在 $D$ 内解析，并且",
+        "bbox": [
+            99,
+            224,
+            898,
+            328
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n0 <   \\lambda = \\lim _ {k \\rightarrow \\infty} g _ {n _ {k}} ^ {\\prime} (z) = f ^ {\\prime} \\left(z _ {0}\\right),\n$$",
+        "text_format": "latex",
+        "bbox": [
+            324,
+            336,
+            668,
+            366
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "这说明 $f(z)$ 不是常数. 由Hurwitz定理知 $f(z)$ 在 $D$ 内单叶. 由于 $f(z_0) = 0$ ，从而 $f(z)\\in \\mathcal{F}$",
+        "bbox": [
+            97,
+            370,
+            896,
+            418
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "(3) 现在我们来证明 $w = f(z)$ 将 $D$ 映为 $D(0,1)$ . 倘若 $f(D) \\neq D(0,1)$ , 我们取 $a \\in D(0,1) - f(D)$ . 令",
+        "bbox": [
+            97,
+            425,
+            894,
+            472
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\varphi (z) = \\frac {z - a}{1 - \\bar {a} z},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            398,
+            483,
+            592,
+            516
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "则 $\\varphi(z)$ 在 $f(D)$ 上处处不为零. 取 $\\sqrt{\\varphi(z)}$ 的一个单值解析分支 $g(z)$ . 由于 $\\varphi(z)$ 单叶解析, 而对于任意 $z_1, z_2 \\in f(D)$ , 由",
+        "bbox": [
+            97,
+            524,
+            893,
+            573
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left[ g \\left(z _ {1}\\right) - g \\left(z _ {2}\\right) \\right] \\left[ g \\left(z _ {1}\\right) + g \\left(z _ {2}\\right) \\right] = \\frac {\\left(z _ {1} - z _ {2}\\right) \\left(1 - | a | ^ {2}\\right)}{\\left(1 - \\bar {a} z _ {1}\\right) \\left(1 - \\bar {a} z _ {2}\\right)},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            155,
+            581,
+            836,
+            620
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "因此如果 $z_{1} \\neq z_{2}$ , 则 $g(z_{1}) \\neq g(z_{2})$ . 因而 $g(z)$ 在 $f(D)$ 内也是单叶解析的. 记",
+        "bbox": [
+            97,
+            628,
+            894,
+            674
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng (0) = b = \\sqrt {- a}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            373,
+            683,
+            610,
+            706
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "显然 $0 < |b| < 1$ . 再令",
+        "bbox": [
+            97,
+            712,
+            347,
+            733
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\psi (z) = \\frac {z - b}{1 - \\bar {b} z},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            396,
+            742,
+            590,
+            778
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "则函数",
+        "bbox": [
+            96,
+            785,
+            184,
+            805
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\nh (z) = \\mathrm{e} ^ {\\mathrm{iarg} b} \\psi [ g (z) ]: f (D) \\rightarrow D (0, 1)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            281,
+            813,
+            704,
+            833
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "在 $f(D)$ 内单叶解析且满足 $h(0) = 0$ 和",
+        "bbox": [
+            94,
+            839,
+            541,
+            859
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\nh ^ {\\prime} (0) = \\mathrm{e} ^ {\\mathrm{i} \\arg b} \\psi^ {\\prime} (b) g ^ {\\prime} (0) = \\mathrm{e} ^ {\\mathrm{i} \\arg b} \\psi^ {\\prime} (b) \\frac {\\varphi^ {\\prime} (0)}{2 g (0)}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            246,
+            869,
+            737,
+            907
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "page_number",
+        "text": "196",
+        "bbox": [
+            127,
+            53,
+            167,
+            67
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "第八章 共形映射",
+        "bbox": [
+            205,
+            50,
+            391,
+            67
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} = \\mathrm{e} ^ {\\mathrm{iarg} b} \\cdot \\frac {1}{1 - | b | ^ {2}} \\cdot \\frac {1 - | a | ^ {2}}{2 b} \\\\ = \\frac {1 + | b | ^ {2}}{2 | b |} > 1. \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            325,
+            98,
+            667,
+            185
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "由于 $F(z) = h[f(z)]\\in \\mathcal{F}$ ，并且",
+        "bbox": [
+            96,
+            191,
+            464,
+            212
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\nF ^ {\\prime} \\left(z _ {0}\\right) = h ^ {\\prime} (0) f ^ {\\prime} \\left(z _ {0}\\right) > f ^ {\\prime} \\left(z _ {0}\\right) = \\lambda ,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            275,
+            217,
+            707,
+            237
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "因此与 $\\lambda$ 的定义矛盾. 这说明 $f(z)$ 将 $D$ 映满了 $D(0,1)$ .",
+        "bbox": [
+            94,
+            244,
+            730,
+            266
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "(4) 最后证明定理的唯一性部分. 设 $D \\to D(0,1)$ 的共形映射 $f_{j}(z)(j=1,2)$ 都满足 $f_{j}(z_{0}) = 0, f_{j}^{\\prime}(z_{0}) > 0$ . 考察 $D(1,0)$ 到 $D(1,0)$ 的共形映射",
+        "bbox": [
+            92,
+            272,
+            890,
+            345
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\nF (w) = f _ {1} \\circ f _ {2} ^ {- 1} (w),\n$$",
+        "text_format": "latex",
+        "bbox": [
+            359,
+            353,
+            620,
+            374
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "则 $F(0) = 0$ 。由 Schwarz 引理得 $|F(w)| \\leqslant |w|$ ，从而当 $z \\in D$ 时有即",
+        "bbox": [
+            92,
+            381,
+            862,
+            402
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| f _ {1} (z) \\right| \\leqslant \\left| f _ {2} (z) \\right|.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            373,
+            407,
+            603,
+            429
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "若考虑 $F^{-1}(w) = f_{2}\\circ f_{1}^{-1}(w)$ ，同理可推出",
+        "bbox": [
+            142,
+            434,
+            633,
+            457
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "因此",
+        "bbox": [
+            92,
+            488,
+            153,
+            508
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{c} {{| f _ {2} (z) | \\leqslant | f _ {1} (z) |, \\quad z \\in D.}} \\\\ {{| f _ {1} (z) | \\equiv | f _ {2} (z) |.}} \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            313,
+            462,
+            663,
+            511
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "由此推出,存在实常数 $\\alpha$ ,使得在 D 内成立",
+        "bbox": [
+            91,
+            516,
+            573,
+            537
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf _ {1} (z) = \\mathrm{e} ^ {\\mathrm{i} \\alpha} f _ {2} (z).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            382,
+            544,
+            587,
+            564
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "由于 $f_{1}^{\\prime}(z_{0}) = \\mathrm{e}^{\\mathrm{i}\\alpha}f_{2}^{\\prime}(z_{0})$ ，我们推知 $\\alpha = 0.$ 这样我们便证明了 $f_{1}(z)\\equiv f_{2}(z)$ .证毕.",
+        "bbox": [
+            89,
+            568,
+            885,
+            620
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "§ 8.3 边界对应",
+        "text_level": 2,
+        "bbox": [
+            361,
+            652,
+            620,
+            675
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "共形映射 $f: D \\to f(D)$ 如果可连续开拓为 $\\overline{D}$ 到 $\\overline{f(D)}$ 的一一映射，并且其逆映射 $f^{-1}: \\overline{f(D)} \\to \\overline{D}$ 也是连续的，则 $f: \\overline{D} \\to \\overline{f(D)}$ 为连续的同胚映射。这时 $f$ 必将内点映为内点，边界点映为边界点。",
+        "bbox": [
+            86,
+            705,
+            883,
+            780
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "我们知道平面内的单连通区域 $D$ 的边界可以是非常复杂的. 设 $f: D \\to \\Delta$ 是一个 Riemann 映射, 一般说来 $f$ 不可能延拓成 $\\overline{D} \\to \\overline{\\Delta}$ 的同胚映射. 但在很多理论问题中, $D$ 往往是具有较简单的情形. 本节我们主要介绍 Jordan 区域的情形.",
+        "bbox": [
+            84,
+            785,
+            883,
+            884
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "定理(边界对应原理) 设区域 D 的边界 $\\Gamma$ 是一条 Jordan 曲线，$f$ 是 $D$ 到单位圆盘 $\\Delta$ 的一个共形映射, 则 $f$ 可以扩充成 $\\overline{D} \\to \\overline{\\Delta}$ 的一个同胚映射 $\\tilde{f}$ , 即 $\\tilde{f}$ 是 $\\overline{D} \\to \\overline{\\Delta}$ 的一个一一对应, 并且 $\\tilde{f}$ 在 $\\overline{D}$ 上连续, $\\tilde{f}^{-1}$ 在 $\\overline{\\Delta}$ 上连续.",
+        "bbox": [
+            136,
+            889,
+            880,
+            912
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "header",
+        "text": "§ 8.3 边界对应",
+        "bbox": [
+            625,
+            54,
+            797,
+            72
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "page_number",
+        "text": "197",
+        "bbox": [
+            833,
+            57,
+            871,
+            72
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            98,
+            99,
+            896,
+            175
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "\\* 证明 (1) 先证明函数 $f(z)$ 在 $D$ 内一致连续.",
+        "bbox": [
+            136,
+            181,
+            677,
+            201
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "倘若 $f(z)$ 在 $D$ 内不一致连续，则存在正数 $\\varepsilon_0$ （不妨设 $\\varepsilon_0 < 1$ ）及 $D$ 内两个点列 $\\{z_n'\\}, \\{z_n''\\}$ ，使得对任意的 $n$ ，有 $|z_n' - z_n''| < \\frac{1}{n}$ ，但",
+        "bbox": [
+            98,
+            208,
+            896,
+            273
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| f (z _ {n} ^ {\\prime}) - f (z _ {n} ^ {\\prime \\prime}) \\right| \\geqslant \\varepsilon_ {0}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            362,
+            279,
+            628,
+            302
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "由于 $D$ 是有界区域, 所以 $\\{z_n'\\}$ 有一个子列收敛到一点 $\\xi$ . 为了记号简便, 我们不妨假设 $\\lim_{n \\to \\infty} z_n' = \\xi$ . 由 $|z_n' - z_n''| \\to 0 (n \\to \\infty)$ , 我们推知 $\\lim_{n \\to \\infty} z_n'' = \\xi$ . 因为 $f(z)$ 在 $D$ 内解析, 从而它在 $D$ 内连续. 由此看出 $\\xi$ 必属于 $\\Gamma$ . 这是因为倘若 $\\xi \\in D$ , 则",
+        "bbox": [
+            97,
+            309,
+            894,
+            418
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\lim _ {n \\rightarrow \\infty} | f (z _ {n} ^ {\\prime}) - f (z _ {n} ^ {\\prime \\prime}) | = | f (\\xi) - f (\\xi) | = 0.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            234,
+            425,
+            748,
+            454
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "这与 $|f(z_n') - f(z_n'')| \\geqslant \\epsilon_0$ 矛盾.",
+        "bbox": [
+            96,
+            459,
+            450,
+            482
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "现记 $w_{n}^{\\prime} = f(z_{n}^{\\prime}), w_{n}^{\\prime \\prime} = f(z_{n}^{\\prime \\prime})$ . 由于 $w_{n}^{\\prime}, w_{n}^{\\prime \\prime}$ 落在 $\\Delta$ 内, 从而它们又存在收敛的子序列. 为了记号简便起见, 我们仍设",
+        "bbox": [
+            95,
+            489,
+            891,
+            539
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\nw _ {n} ^ {\\prime} \\rightarrow w ^ {\\prime}, \\quad w _ {n} ^ {\\prime \\prime} \\rightarrow w ^ {\\prime \\prime} \\quad (n \\rightarrow \\infty).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            298,
+            546,
+            682,
+            569
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "由",
+        "bbox": [
+            97,
+            576,
+            129,
+            596
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "推知",
+        "bbox": [
+            96,
+            635,
+            156,
+            654
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} | w _ {n} ^ {\\prime} - w _ {n} ^ {\\prime \\prime} | & = | f (z _ {n} ^ {\\prime}) - f (z _ {n} ^ {\\prime \\prime}) | \\geqslant \\varepsilon_ {0}, \\\\ | w ^ {\\prime} - w ^ {\\prime \\prime} | & \\geqslant \\varepsilon_ {0}. \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            277,
+            603,
+            711,
+            656
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "由于 $f(z)$ 的反函数 $z = g(w)$ 在 $\\Delta$ 内单叶解析，我们推知 $w'$ 与 $w''$ 必落在 $\\partial \\Delta$ 上.",
+        "bbox": [
+            94,
+            664,
+            892,
+            710
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "现取定 $D$ 内一点 $z_0$ , 由于 $\\Gamma$ 是 Jordan 曲线, 我们可以作一条连结 $z_0$ 与 $\\xi$ 的连续曲线 $\\gamma$ , 使得 $\\gamma - \\{\\xi\\} \\subset D$ . 在 $\\Delta$ 内取定两点 $w_1, w_2$ , 使得当 $n$ 充分大时, 线段 $\\overline{w_1w_n'}$ 和 $\\overline{w_2w_n'}$ 之间的距离大于 $\\frac{\\varepsilon_0}{2}$ .",
+        "bbox": [
+            92,
+            716,
+            891,
+            805
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "设 $z_{1} = g(w_{1}), z_{2} = g(w_{2})$ . 以 $\\xi$ 为圆心, 作半径为 $r$ 的圆周 $C_{r}$ , 使得 $z_{0}$ 在 $C_{r}$ 的外部, 如图8.2. 由此我们可以得到 Jordan 域 $D_{r} \\subset D$ , 使得 $D_{r}$ 的边界是由两条 Jordan 弧构成, 其中一条是 $C_{r}$ 的一部分, 而另一条是 $\\Gamma$ 的一部分.",
+        "bbox": [
+            91,
+            810,
+            889,
+            911
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "page_number",
+        "text": "198",
+        "bbox": [
+            126,
+            57,
+            165,
+            72
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "第八章 共形映射",
+        "bbox": [
+            204,
+            55,
+            389,
+            72
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/44c8a56c8c3f18c29f3c82784e5c01a040f47caab28c9a9a46d27b306c59a9aa.jpg",
+        "image_caption": [
+            "图 8.2"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            140,
+            108,
+            836,
+            323
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "当 $r$ 充分小时，点 $z_{1}, z_{2}$ 落在 $D_{r}$ 的外部，设线段 $\\omega_{1}w_{n}^{\\prime}$ 和 $\\omega_{2}w_{n}^{\\prime}$ 在 $D$ 内的原象是 $\\gamma_{1}, \\gamma_{2}$ . 当 $n$ 充分大时， $z_{n}^{\\prime}, z_{n}^{\\prime \\prime}$ 都将落在 $D_{r}$ 内. 设 $\\gamma_{1}, \\gamma_{2}$ 与 $C_{r}$ 的交点分别为 $\\zeta_{1}, \\zeta_{2}$ ，于是我们有",
+        "bbox": [
+            89,
+            363,
+            886,
+            442
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} \\frac {\\varepsilon_ {0}}{2} & <   | f (\\zeta_ {1}) - f (\\zeta_ {2}) | = \\left| \\int_ {\\zeta_ {1}} ^ {\\zeta_ {2}} f ^ {\\prime} (z) \\mathrm{d} z \\right| \\\\ & = \\left| \\int_ {\\theta_ {1}} ^ {\\theta_ {2}} f ^ {\\prime} (\\zeta + r e ^ {i \\theta}) r i e ^ {i \\theta} \\mathrm{d} \\theta \\right| \\\\ & \\leqslant \\int_ {\\theta_ {1}} ^ {\\theta_ {2}} r | f ^ {\\prime} (\\zeta + r e ^ {i \\theta}) | \\mathrm{d} \\theta . \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            265,
+            446,
+            702,
+            592
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "由 Schwarz 不等式得",
+        "bbox": [
+            142,
+            602,
+            386,
+            622
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {\\varepsilon_ {0} ^ {2}}{4} \\leqslant \\left[ \\int_ {\\theta_ {1}} ^ {\\theta_ {2}} r | f ^ {\\prime} (\\zeta + r e ^ {i \\theta}) | d \\theta \\right] ^ {2} \\leqslant 2 \\pi r \\int_ {\\theta_ {1}} ^ {\\theta_ {2}} r | f ^ {\\prime} (\\zeta + r e ^ {i \\theta}) | ^ {2} d \\theta ,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            155,
+            628,
+            816,
+            675
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "即",
+        "bbox": [
+            90,
+            696,
+            122,
+            716
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {\\varepsilon_ {0} ^ {2}}{4 r} \\leqslant 2 \\pi \\int_ {\\theta_ {1}} ^ {\\theta_ {2}} r | f ^ {\\prime} (\\zeta + r e ^ {i \\theta}) | ^ {2} d \\theta .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            311,
+            683,
+            654,
+            731
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "上面不等式从 $\\rho$ 到 R 对 r 积分得",
+        "bbox": [
+            89,
+            739,
+            466,
+            759
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} \\frac {\\varepsilon_ {0} ^ {2}}{4} \\ln \\frac {R}{\\rho} & \\leqslant 2 \\pi \\int_ {\\rho} ^ {R} \\mathrm{d} r \\int_ {\\theta_ {1}} ^ {\\theta_ {2}} r | f ^ {\\prime} (\\zeta + r e ^ {i \\theta}) | ^ {2} \\mathrm{d} \\theta \\\\ & <   2 \\pi \\iint_ {D} | f ^ {\\prime} (z) | ^ {2} \\mathrm{d} \\sigma = 2 \\pi^ {2}. \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            270,
+            766,
+            703,
+            866
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "令 $\\rho \\to 0$ ，从上面不等式推出矛盾.这说明 $f(z)$ 在 $D$ 内一致连续",
+        "bbox": [
+            140,
+            870,
+            859,
+            890
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "(2) 下面我们证明 $f(z)$ 可连续延拓至 $\\overline{D}$ . 为此先定义 $\\Gamma$ 上的值.",
+        "bbox": [
+            140,
+            896,
+            861,
+            917
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "header",
+        "text": "§ 8.3 边界对应",
+        "bbox": [
+            618,
+            59,
+            788,
+            77
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "page_number",
+        "text": "199",
+        "bbox": [
+            825,
+            61,
+            863,
+            76
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "设 $\\zeta \\in \\Gamma$ ，我们将证明存在以下极限：",
+        "bbox": [
+            156,
+            103,
+            569,
+            125
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\lim _ {D \\ni z \\rightarrow \\zeta} f (z).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            435,
+            131,
+            564,
+            159
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "如若不然,则存在 $D$ 内点列 $z_{n}^{\\prime}\\rightarrow \\zeta$ 和 $z_{n}^{\\prime \\prime}\\rightarrow \\zeta$ , 使得",
+        "bbox": [
+            103,
+            173,
+            656,
+            196
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\lim _ {n \\rightarrow \\infty} f (z _ {n} ^ {\\prime}) = w ^ {\\prime}, \\quad \\lim _ {n \\rightarrow \\infty} f (z _ {n} ^ {\\prime \\prime}) = w ^ {\\prime \\prime}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            294,
+            201,
+            701,
+            231
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "且 $w' \\neq w''$ . 这样一来, 当 $n$ 充分大时, 有",
+        "bbox": [
+            103,
+            234,
+            559,
+            254
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| f (z _ {n} ^ {\\prime}) - f (z _ {n} ^ {\\prime \\prime}) \\right| > \\frac {1}{2} \\left| w ^ {\\prime} - w ^ {\\prime \\prime} \\right|.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            301,
+            263,
+            698,
+            299
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "这与 $f(z)$ 在 $D$ 内一致连续矛盾.",
+        "bbox": [
+            101,
+            306,
+            477,
+            327
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "因此对任意的 $\\zeta \\in \\Gamma$ ，我们可定义",
+        "bbox": [
+            155,
+            333,
+            528,
+            354
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (\\zeta) = \\lim _ {D \\ni z \\rightarrow \\zeta} f (z).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            386,
+            359,
+            607,
+            389
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "设 $\\zeta_0\\in \\Gamma$ ，任给 $\\varepsilon >0$ ，由 $f(z)$ 在 $D$ 内一致连续，存在 $\\delta >0$ ，使得 $D$ 内任意两点 $z_{1},z_{2}$ ，当 $|z_{1} - z_{2}| <   \\delta$ 时，有",
+        "bbox": [
+            101,
+            400,
+            901,
+            448
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| f (z _ {1}) - f (z _ {2}) \\right| <   \\varepsilon .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            370,
+            454,
+            627,
+            474
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "现对每一 $\\zeta \\in \\Gamma$ ，且 $|\\zeta -\\zeta_0| <   \\frac{\\delta}{2}$ 取",
+        "bbox": [
+            100,
+            479,
+            494,
+            514
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz \\in D, \\quad | z - \\zeta | <   \\frac {\\delta}{4}, \\quad | f (z) - f (\\zeta) | <   \\frac {\\varepsilon}{2};\n$$",
+        "text_format": "latex",
+        "bbox": [
+            210,
+            520,
+            784,
+            559
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz _ {0} \\in D, \\quad | z _ {0} - \\zeta_ {0} | <   \\frac {\\delta}{4}, \\quad | f (z _ {0}) - f (\\zeta_ {0}) | <   \\frac {\\varepsilon}{2}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            190,
+            565,
+            800,
+            605
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "这时 $z$ 与 $z_0$ 满足",
+        "bbox": [
+            99,
+            610,
+            300,
+            630
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| z - z _ {0} \\right| \\leqslant \\left| z - \\zeta \\right| + \\left| \\zeta - \\zeta_ {0} \\right| + \\left| \\zeta_ {0} - z _ {0} \\right| <   \\delta .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            206,
+            637,
+            787,
+            659
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "从而有",
+        "bbox": [
+            99,
+            664,
+            187,
+            684
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| f (z) - f \\left(z _ {0}\\right) \\right| <   \\varepsilon .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            372,
+            691,
+            620,
+            712
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "因此当 $|\\zeta - \\zeta_0| < \\frac{\\delta}{2}$ 时有",
+        "bbox": [
+            98,
+            714,
+            375,
+            750
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} & {| f (\\zeta) - f (\\zeta_ {0}) | \\leqslant | f (\\zeta) - f (z) | + | f (z) - f (z _ {0}) |} \\\\ & {\\qquad + | f (z _ {0}) - f (\\zeta_ {0}) | <   2 \\varepsilon .} \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            187,
+            754,
+            806,
+            803
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "这说明了 $f(z)$ 在 $\\Gamma$ 上连续. 由 $f(z)$ 的定义, 我们可知 $f(z)$ 在 $\\overline{D}$ 上连续. 易知 $f(\\Gamma) \\subset \\partial \\Delta$ .",
+        "bbox": [
+            96,
+            809,
+            895,
+            856
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "同理, 我们可以证明 $g(w)$ 在 $\\Delta$ 内一致连续. 类似地, 对 $W \\in \\partial \\Delta$ , 定义",
+        "bbox": [
+            98,
+            862,
+            893,
+            908
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "page_number",
+        "text": "200",
+        "bbox": [
+            130,
+            62,
+            170,
+            77
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "header",
+        "text": "第八章 共形映射",
+        "bbox": [
+            209,
+            59,
+            393,
+            77
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng (W) = \\lim _ {\\Delta \\ni w \\rightarrow W} g (w),\n$$",
+        "text_format": "latex",
+        "bbox": [
+            367,
+            92,
+            624,
+            121
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "则 $g(w)$ 在 $\\overline{\\Delta}$ 上连续，且 $g(\\partial \\Delta) \\subset \\Gamma$ 。由此 $f \\circ g(w)$ 在 $\\overline{\\Delta}$ 连续，当 $w \\in \\Delta$ 时，",
+        "bbox": [
+            97,
+            135,
+            895,
+            183
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf \\circ g (w) \\equiv w.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            400,
+            189,
+            583,
+            208
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "由连续性知上述等式在 $\\bar{\\Delta}$ 上成立. 这说明 $f(z)$ 是 $\\overline{D}$ 到 $\\bar{\\Delta}$ 的一个同胚. 证毕.",
+        "bbox": [
+            97,
+            214,
+            887,
+            263
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "§ 8.4 共形映射的例子",
+        "text_level": 2,
+        "bbox": [
+            338,
+            294,
+            658,
+            318
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "由上节证明的 Riemann 存在定理, 我们知道 $\\mathbb{C}$ 中边界多于一点的单连通区域 $D$ 都存在共形映射 $f$ , 使得将 $D$ 映为单位圆盘 $\\Delta$ . 由于 $D$ 的复杂性, 这样的 $f$ 一般不可能是初等函数. 另外, 我们知道当 $D$ 是一些特别的区域时, $f$ 可以有简单的形式, 如 $D$ 是上半平面时, $f$ 可以 (并且一定) 是一分式线性变换.",
+        "bbox": [
+            95,
+            348,
+            895,
+            477
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "在本章中, 我们讨论一些区域之间的共形映射的例子, 这些映射可以由初等函数来实现. 因此在本节中, 我们要求读者应该熟悉基本初等函数如分式线性变换、指数函数、幂函数等的映射性质.",
+        "bbox": [
+            96,
+            483,
+            893,
+            557
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "例1 设 $H$ 表示上半平面, 并令 $D = H - [0, \\mathrm{i}h](h > 0)$ , 求把 $D$ 映为 $H$ 的共形映射.",
+        "bbox": [
+            95,
+            563,
+            895,
+            610
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "解 首先利用",
+        "bbox": [
+            147,
+            616,
+            316,
+            637
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz _ {1} = z ^ {2},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            439,
+            645,
+            546,
+            664
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "把 $D$ 映为 $D_{1} = \\mathbb{C} - [-h^{2}, + \\infty)$ ; 再作平移变换",
+        "bbox": [
+            95,
+            673,
+            644,
+            693
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz _ {2} = z _ {1} + h ^ {2},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            410,
+            702,
+            576,
+            722
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "把 $D_{1}$ 映为 $D_{2} = \\mathbb{C} - [0, +\\infty)$ ; 最后作变换",
+        "bbox": [
+            95,
+            730,
+            590,
+            750
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "text": "$$\nw = \\sqrt {z _ {2}},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            424,
+            759,
+            559,
+            790
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "将 $D_{2}$ 映为上半平面 $H$ ，这里根式是取 $\\sqrt{-1} = \\mathrm{i}$ 的那个分支.所以函数",
+        "bbox": [
+            94,
+            798,
+            886,
+            819
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "text": "$$\nw = \\sqrt {z ^ {2} + h ^ {2}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            401,
+            829,
+            582,
+            850
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "把 $D$ 共形映射成为上半平面 $H$ (如图8.3). 把 $D$ 的边界 $(- \\infty, 0)$ 和 $(0, +\\infty)$ 映为 $H$ 的边界 $(- \\infty, -h)$ 和 $(h, +\\infty)$ .",
+        "bbox": [
+            94,
+            858,
+            890,
+            905
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "header",
+        "text": "§ 8.4 共形映射的例子",
+        "bbox": [
+            559,
+            49,
+            797,
+            66
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "page_number",
+        "text": "201",
+        "bbox": [
+            833,
+            51,
+            871,
+            66
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/377021cf0bbf1432a89aa6701bc55e7ad2058afbca53ff17bf1f4fd1e172e2f1.jpg",
+        "image_caption": [
+            "图 8.3"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            190,
+            102,
+            801,
+            354
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "例2 求将单位圆盘 $|z| < 1$ 内去掉线段 $\\left[\\frac{1}{2}, 1\\right)$ 的区域 $D$ 映为上半平面 $H$ 的共形映射.",
+        "bbox": [
+            95,
+            395,
+            892,
+            454
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "解 作分式线性变换",
+        "bbox": [
+            147,
+            459,
+            394,
+            481
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz _ {1} = \\mathrm{i} \\frac {1 - z}{1 + z},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            410,
+            489,
+            573,
+            526
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "把 $D$ 映为 $D_{1} = H - \\left[0, \\frac{\\mathrm{i}}{3}\\right]$ . 由例1知，变换",
+        "bbox": [
+            94,
+            528,
+            595,
+            566
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "text": "$$\nw = \\sqrt {z _ {1} ^ {2} + \\frac {1}{9}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            398,
+            572,
+            584,
+            617
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "把 $D_{1}$ 映为上半平面 H(如图 8.4). 所以变换",
+        "bbox": [
+            93,
+            625,
+            603,
+            646
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "text": "$$\nw = \\sqrt {- \\left(\\frac {1 - z}{1 + z}\\right) ^ {2} + \\frac {1}{9}} = \\frac {2 \\mathrm{i}}{3 (1 + z)} \\sqrt {(2 z - 1) (z - 2)}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            150,
+            656,
+            830,
+            701
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "把带裂缝的单位圆盘 D 映为上半平面 H.",
+        "bbox": [
+            93,
+            707,
+            569,
+            728
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "注 用两种不同的方法实现 $D$ 到 $H$ 的共形映射, 所得的映射函数在形式上可以不同, 但这两个函数只能相差一个从上半平面到上半平面的分式线性变换. 如例2中先作儒可夫斯基变换",
+        "bbox": [
+            92,
+            734,
+            890,
+            808
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz _ {1} = \\frac {1}{2} \\left(z + \\frac {1}{z}\\right),\n$$",
+        "text_format": "latex",
+        "bbox": [
+            378,
+            814,
+            598,
+            852
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "把 $D$ 映为 $D_{1} = \\mathbb{C} - \\left[-1, \\frac{5}{4}\\right]$ ; 再作变换",
+        "bbox": [
+            91,
+            855,
+            558,
+            892
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "page_number",
+        "text": "202",
+        "bbox": [
+            124,
+            54,
+            163,
+            69
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "header",
+        "text": "第八章 共形映射",
+        "bbox": [
+            203,
+            51,
+            388,
+            69
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/66cff596f374431fa5eb0107ed4a584cf24a23d6b6f2acb93a29a6835f48969d.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            224,
+            96,
+            779,
+            267
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/8c3bb4945fd35de6b77d9856fde002c2c6f8e15ec44b708bfac30e1ff00ba30c.jpg",
+        "image_caption": [
+            "图 8.4"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            386,
+            269,
+            591,
+            370
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz _ {2} = \\frac {8}{9} \\left(z _ {1} - \\frac {1}{8}\\right),\n$$",
+        "text_format": "latex",
+        "bbox": [
+            383,
+            437,
+            609,
+            475
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "把 $D_{1}$ 映为 $D_{2} = \\mathbb{C} - [-1,1]$ ; 然后作儒可夫斯基变换的逆变换",
+        "bbox": [
+            100,
+            482,
+            816,
+            504
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz _ {3} = z _ {2} + \\sqrt {z _ {2} ^ {2} - 1},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            375,
+            512,
+            618,
+            542
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "把 $D_{2}$ 映为 $|z_3| < 1$ ，其中根式取 $z_{2} > 1$ 时为负的那个分支；最后作变换",
+        "bbox": [
+            100,
+            548,
+            886,
+            570
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "text": "$$\nw _ {1} = \\mathrm{i} \\frac {1 + z _ {3}}{1 - z _ {3}},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            406,
+            577,
+            584,
+            616
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "把 $|z_3| < 1$ 映为上半平面 $H$ . 所以复合函数",
+        "bbox": [
+            99,
+            622,
+            586,
+            644
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "text": "$$\nw _ {1} = \\mathrm{i} \\frac {\\sqrt {2} (z + 1)}{\\sqrt {(2 z - 1) (z - 2)}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            336,
+            652,
+            653,
+            698
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "把 $D$ 映为 $H. w$ 与 $w_{1}$ 只相差从 $H$ 到 $H$ 的分式线性变换：",
+        "bbox": [
+            98,
+            705,
+            759,
+            726
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "text": "$$\nw = - \\frac {2 \\sqrt {2}}{3 w _ {1}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            401,
+            734,
+            580,
+            776
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "下面讨论由两个圆周所决定的区域. 当两个圆周围成一个单连通区域 $D$ 时, 我们总能求出 $D$ 到 $\\Delta$ 的共形映射 $\\varphi(z)$ . 一个基本的方法是利用一个分式线性变换将圆周上的某个点映到 $\\infty$ , 从而可使一些圆周映成了直线.",
+        "bbox": [
+            96,
+            783,
+            892,
+            884
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "header",
+        "text": "§ 8.4 . 共形映射的例子",
+        "bbox": [
+            563,
+            45,
+            799,
+            63
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "page_number",
+        "text": "203",
+        "bbox": [
+            836,
+            47,
+            875,
+            62
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "例3 设 $D$ 是圆周",
+        "bbox": [
+            148,
+            91,
+            370,
+            112
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| z - \\frac {1}{2} \\right| = \\frac {1}{2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            408,
+            115,
+            584,
+            157
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "和虚轴围成的无界区域,求把 D 映为上半平面 H 的共形映射.",
+        "bbox": [
+            95,
+            164,
+            801,
+            185
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "解 先作变换",
+        "bbox": [
+            147,
+            190,
+            316,
+            211
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz _ {1} = \\frac {1}{z},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            436,
+            218,
+            547,
+            255
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "它把虚轴变为虚轴,实轴变为实轴,因此把与实轴正交的圆周",
+        "bbox": [
+            95,
+            262,
+            787,
+            284
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| z - \\frac {1}{2} \\right| = \\frac {1}{2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            407,
+            287,
+            582,
+            328
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "映为与实轴正交的直线 $\\mathrm{Re}z_{1} = 1$ ，把 $D$ 映为 $D_{1}:0 <   \\mathrm{Re}z_{1} <   1$ ；再作变换",
+        "bbox": [
+            94,
+            334,
+            891,
+            356
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz _ {2} = \\pi \\mathrm{i} z _ {1},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            429,
+            363,
+            559,
+            382
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "它把垂直带形域 $D_{1}$ 变为水平带形域 $D_{2}: 0 < \\mathrm{Im}z_{2} < \\pi$ ; 最后作变换",
+        "bbox": [
+            95,
+            388,
+            846,
+            410
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "text": "$$\nw = e ^ {z _ {2}},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            437,
+            418,
+            544,
+            436
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "把带形域 $D_{2}$ 变为上半平面 $H$ . 所以函数",
+        "bbox": [
+            94,
+            442,
+            558,
+            464
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "text": "$$\nw = \\mathrm{e} ^ {\\frac {\\pi}{z}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            444,
+            470,
+            540,
+            497
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "把 D 映为 H(见图 8.5).",
+        "bbox": [
+            94,
+            504,
+            378,
+            524
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "image",
+        "img_path": "images/03c52b1af6f287edea687fcb34f540f921b0e2ed4ce5a1e3745f8c6e487bc658.jpg",
+        "image_caption": [
+            "图 8.5"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            187,
+            540,
+            746,
+            856
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "page_number",
+        "text": "204",
+        "bbox": [
+            122,
+            49,
+            162,
+            65
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "header",
+        "text": "第八章 共形映射",
+        "bbox": [
+            201,
+            47,
+            387,
+            65
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "例4 求把圆盘 $|z - 1| < 2$ 和圆盘 $|z + 1| < 2$ 的公共部分 $D$ 映为上半平面 $H$ 的共形映射.",
+        "bbox": [
+            104,
+            101,
+            896,
+            150
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "解 容易求出圆周 $|z + 1| = 2$ 和 $|z - 1| = 2$ 的交点为 $z = \\pm \\sqrt{3}\\mathrm{i}$ . 作分式线性变换",
+        "bbox": [
+            101,
+            153,
+            891,
+            203
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz _ {1} = \\frac {z - \\sqrt {3} \\mathrm{i}}{z + \\sqrt {3} \\mathrm{i}},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            396,
+            209,
+            596,
+            256
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "它把",
+        "bbox": [
+            102,
+            262,
+            163,
+            284
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz = - 1 \\mapsto z _ {1 1} = - \\frac {1}{2} + \\frac {\\sqrt {3}}{2} \\mathrm{i}, \\quad z = 1 \\mapsto z _ {1 2} = - \\frac {1}{2} - \\frac {\\sqrt {3}}{2} \\mathrm{i}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            156,
+            291,
+            832,
+            333
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "所以它将圆周 $|z - 1| = 2$ 变为过原点与 $z_{11}$ 的射线 $L_{1}$ , 将圆周 $|z + 1| = 2$ 变为过原点与 $z_{12}$ 的射线 $L_{2}$ (见图8.6). 为了看出 $D$ 映成了哪个角域, 我们只要注意到 $z = 0 \\mapsto z_{1} = -1$ 就可以发现它将域 $D$ 变为角域",
+        "bbox": [
+            99,
+            340,
+            894,
+            416
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "text": "$$\nD _ {1}: \\frac {2 \\pi}{3} <   \\arg z _ {1} <   \\frac {4 \\pi}{3}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            362,
+            422,
+            625,
+            459
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "image",
+        "img_path": "images/4fe1276a15190418c556fe131796767acc97d501d0c4d3019322e351a67bfd70.jpg",
+        "image_caption": [
+            "图 8.6"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            208,
+            474,
+            787,
+            820
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "再作旋转变换",
+        "bbox": [
+            97,
+            861,
+            261,
+            882
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz _ {2} = \\mathrm{e} ^ {- \\frac {2 \\pi \\mathrm{i}}{3}} z _ {1},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            414,
+            889,
+            567,
+            918
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "header",
+        "text": "§ 8.4 共形映射的例子",
+        "bbox": [
+            562,
+            56,
+            800,
+            75
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "page_number",
+        "text": "205",
+        "bbox": [
+            836,
+            59,
+            876,
+            75
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "它把 $D_{1}$ 变为角域 $D_{2}: 0 < \\arg z_{2} < \\frac{2\\pi}{3}$ . 最后作变换",
+        "bbox": [
+            93,
+            101,
+            651,
+            137
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "equation",
+        "text": "$$\nw = z _ {2} ^ {\\frac {3}{2}},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            434,
+            143,
+            541,
+            174
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "它把角域 $D_{2}$ 变为 $H$ . 所以复合函数",
+        "bbox": [
+            92,
+            182,
+            500,
+            202
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "equation",
+        "text": "$$\nw = - \\left(\\frac {z - \\sqrt {3} \\mathrm{i}}{z + \\sqrt {3} \\mathrm{i}}\\right) ^ {\\frac {3}{2}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            361,
+            210,
+            614,
+            262
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "把 D 映为 H(见图 8.6).",
+        "bbox": [
+            91,
+            271,
+            373,
+            290
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "在本章最后,我们来讨论一个给定边界条件的共形映射问题.",
+        "bbox": [
+            143,
+            297,
+            826,
+            318
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "例5 设 $R_{1}$ 与 $R_{2}$ 是平面内两个矩形区域, 证明存在 $R_{1}$ 到 $R_{2}$ 且满足顶点相互对应的共形映射的充要条件是 $R_{1}$ 与 $R_{2}$ 的对应边成比例.",
+        "bbox": [
+            92,
+            324,
+            884,
+            398
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "证明 如果 $R_{1}$ 与 $R_{2}$ 的对应边成比例, 不难看出通过平移、旋转及伸缩变换, 我们就可以将 $R_{1}$ 映成 $R_{2}$ , 并且保持 $R_{1}$ 及 $R_{2}$ 的顶点相互对应.",
+        "bbox": [
+            91,
+            406,
+            884,
+            479
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "现在假设存在 $R_{1}$ 到 $R_{2}$ 的共形映射 $f(z)$ 使得它保持 $R_{1}$ 及 $R_{2}$ 的顶点相互对应. 通过平移及旋转变换, 我们不妨假定 $R_{j}$ 的四点顶点是 $0, x_{j}, x_{j} + y_{j} \\mathrm{i}, y_{j} \\mathrm{i} (x_{j} > 0, y_{j} > 0, j = 1, 2)$ , 并且",
+        "bbox": [
+            91,
+            487,
+            883,
+            563
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (0) = 0, f \\left(x _ {1}\\right) = x _ {2}, f \\left(x _ {1} + y _ {1} \\mathrm{i}\\right) = x _ {2} + y _ {2} \\mathrm{i}, f \\left(y _ {1} \\mathrm{i}\\right) = y _ {2} \\mathrm{i}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            119,
+            570,
+            844,
+            590
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "由于矩形区域均为 Jordan 区域, 类似于边界对应定理的证明, 我们推知 $f(z)$ 可延拓成 $\\overline{R}_1$ 到 $\\overline{R}_2$ 的同胚. 再由顶点对应, 我们可知 $f(z)$ 将 $[0, x_1]$ 同胚映成 $[0, x_2]$ , 因此我们可以用对称开拓的办法将 $f(z)$ 解析开拓到矩形区域 $R_1$ 关于实轴的对称区域 $R_1'$ . 设 $R_2$ 关于实轴的对称区域为 $R_2'$ . 不难看出开拓后的函数是 $R_1 \\cup [0, x_1] \\cup R_1'$ 到 $R_2 \\cup [0, x_2] \\cup R_2'$ 的共形映射.",
+        "bbox": [
+            90,
+            597,
+            883,
+            761
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "由于 $f(z)$ 可沿着矩形区域的各边不断地解析开拓下去，我们推知 $f(z)$ 可开拓成复平面 $\\mathbb{C}$ 到自身的共形映射，从而具有形式",
+        "bbox": [
+            88,
+            768,
+            882,
+            816
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = a z + b.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            389,
+            822,
+            575,
+            841
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "由 $f(0) = 0, f'(0) > 0$ ，知 $f(z) = az (a > 0)$ . 由此我们推出",
+        "bbox": [
+            89,
+            848,
+            740,
+            868
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {y _ {2}}{x _ {2}} = \\frac {| f (y _ {1} \\mathrm{i}) |}{| f (x _ {1} \\mathrm{i}) |} = \\frac {| a y _ {1} \\mathrm{i} |}{| a x _ {1} \\mathrm{i} |} = \\frac {y _ {1}}{x _ {1}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            302,
+            875,
+            661,
+            916
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "page_number",
+        "text": "206",
+        "bbox": [
+            117,
+            62,
+            157,
+            77
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "header",
+        "text": "第八章 共形映射",
+        "bbox": [
+            197,
+            59,
+            380,
+            77
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "证毕.",
+        "bbox": [
+            102,
+            94,
+            169,
+            114
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "以上例子告诉我们矩形区域的边长的比可以认为是某种共形不变量. 这个简单的事实在其他学科(如拟共形映射)有重要的应用.",
+        "bbox": [
+            100,
+            119,
+            897,
+            167
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "习题八",
+        "text_level": 2,
+        "bbox": [
+            421,
+            194,
+            577,
+            216
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "1. 设 $f(z)$ 在区域 $D - \\{z_0\\} (z_0 \\in D)$ 内解析, $z_0$ 是 $f(z)$ 的一阶极点. $\\Gamma$ 是 $D$ 内的 Jordan 曲线, 其内部记为 $D_1, z_0 \\in D_1 \\subset D$ . 假定 $f(z)$ 将 $\\Gamma$ 一一映成 Jordan 曲线 $\\gamma$ , 且把 $\\Gamma$ 的正向映成 $\\gamma$ 的负向. 证明: $f(z)$ 必将 $\\Gamma$ 的内部单叶地映成 $\\gamma$ 的外部.",
+        "bbox": [
+            97,
+            246,
+            895,
+            342
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "2. 设 $f(z)$ 在 Jordan 区域 $D$ 内解析, 在 $D \\cup \\partial D$ 上连续. 若存在一段弧 $\\gamma \\subset \\partial D$ 使得 $f(z) = a, z \\in \\gamma$ , 证明在内 $f \\equiv a$ .",
+        "bbox": [
+            97,
+            346,
+            893,
+            393
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "3. 设 $f(z)$ 是一整函数，并且将实轴映为实轴，将虚轴映为虚轴，证明： $f(z)$ 是一奇函数。",
+        "bbox": [
+            97,
+            397,
+            891,
+            442
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "4. 设 $D \\neq \\mathcal{C}$ 是一个单连通区域和 $z_0 \\in D$ . 现已知存在一个 $D$ 到 $|z| < 1$ 的满足 $f(z_0) = 0$ 和 $f'(z_0) = 1$ 的共形映射 $f(z)$ . 试从 $f(z)$ 出发构造 $D$ 到 $|z| < 1$ 的满足 $g(z_0) = \\frac{1}{2}$ 和 $g'(z_0) > 0$ 的共形映射 $g(z)$ .",
+        "bbox": [
+            97,
+            448,
+            890,
+            532
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "5. 设 $D \\neq \\mathcal{C}$ 是一个单连通区域和 $z_0 \\in D$ , 证明: 存在唯一的正数 $r > 0$ , 使得存在 $D$ 到 $|z| < r$ 的满足 $f(z_0) = 0$ 和 $f'(z_0) = 1$ 的共形映射 $f(z)$ .",
+        "bbox": [
+            93,
+            538,
+            891,
+            608
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "6. 设 $\\Gamma_D$ 是 Jordan 曲线, 其围成的区域为 $D$ . 若 $z_1, z_2, z_3$ 是 $\\Gamma$ 上三点, $w_1, w_2, w_3$ 是单位圆周上三点, 它们均按正向排列, 证明: 存在唯一的共形映射 $f(z): D \\to |w| < 1$ , 使得 $w_j = f(z_j), j = 1, 2, 3$ .",
+        "bbox": [
+            94,
+            614,
+            889,
+            685
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "7. 设 $\\lambda$ 是过 $-1, 1$ 的任意圆周， $z_1, z_2$ 两点不在 $\\lambda$ 上，且 $z_1 z_2 = 1$ ，证明： $z_1, z_2$ 中有且仅有一点位于 $\\lambda$ 内部。",
+        "bbox": [
+            93,
+            689,
+            888,
+            734
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "8. 设 $R_{j} = \\{z \\mid 1 \\leqslant |z| \\leqslant r_{j}\\} (j = 1,2)$ 是两个圆环，证明：存在 $R_{1}$ 到 $R_{2}$ 的共形映射的充要条件是 $r_{1} = r_{2}$ .",
+        "bbox": [
+            92,
+            739,
+            886,
+            784
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "9. 设 $D$ 是可求面积的区域, $f(z)$ 是 $D$ 到 $D(0,1)$ 的 Riemann 映射, 证明: $\\iint_{D} |f'(z)|^2 \\mathrm{d}x \\mathrm{d}y \\leqslant \\pi$ .",
+        "bbox": [
+            91,
+            789,
+            885,
+            855
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "10. 设单连通区域 $D \\neq \\mathbb{C}$ 满足：",
+        "bbox": [
+            144,
+            861,
+            503,
+            881
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "(1) $0 \\in D$ ; (2) 若 $z \\in D$ , 则 $-z \\in D$ .",
+        "bbox": [
+            145,
+            886,
+            595,
+            907
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "header",
+        "text": "习题八",
+        "bbox": [
+            729,
+            51,
+            802,
+            68
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "page_number",
+        "text": "207",
+        "bbox": [
+            836,
+            52,
+            875,
+            68
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "设 $f(z)$ 是 $D$ 到 $D(0,1)$ 的Riemann映射，并且满足 $f(0) = 0$ ，证明： $f(z)$ 是一奇函数.",
+        "bbox": [
+            91,
+            98,
+            890,
+            144
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "11. 设 $D$ 是 $\\mathbb{C}$ 中的区域, $\\partial D$ 由两个不相交的圆周组成, 证明: 必存在分式线性变换将 $D$ 映为圆环 $D(0, r, 1) = \\{z \\mid 0 < |z| < 1\\}$ .",
+        "bbox": [
+            91,
+            149,
+            891,
+            195
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "12. 求出以下区域 $D$ 到上半平面的共形映射：",
+        "bbox": [
+            144,
+            200,
+            669,
+            220
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "image",
+        "img_path": "images/1377e21b86e0bdf834087ea2f7dc696a773aa22e6a472ad28c8eb177279fa3b5.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            160,
+            230,
+            451,
+            394
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "image",
+        "img_path": "images/510f1a697781936542c2dec648898ddaec8292106e7de192d50a350533308a6b.jpg",
+        "image_caption": [
+            "(2)"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            574,
+            232,
+            804,
+            379
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "image",
+        "img_path": "images/ed0e8474235b4c5a714bb37521143adaec9180098c2c157cb63d81f7a9493add.jpg",
+        "image_caption": [
+            "(3)"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            228,
+            417,
+            463,
+            533
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "image",
+        "img_path": "images/bb398a07c3d7b89cb8c41a98ec576fedd549e652c6024e160dd1ef6a389def3d.jpg",
+        "image_caption": [
+            "(4)"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            558,
+            402,
+            816,
+            527
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "image",
+        "img_path": "images/54612db1ecabb256eebb66c283666f0cf070c99518e655b4fde1935d2156ab10.jpg",
+        "image_caption": [
+            "(5)"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            170,
+            544,
+            441,
+            672
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "image",
+        "img_path": "images/8472db1e9845e3fa0b27523a704a2b1d3bb07f85947f80d18c3ffdfda4bfe415.jpg",
+        "image_caption": [
+            "(6)"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            553,
+            546,
+            819,
+            668
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "image",
+        "img_path": "images/5dfa6bc144c44ed795682ef95f34dff22ca660def10c8a684181452a9d304438.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            163,
+            692,
+            421,
+            844
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "image",
+        "img_path": "images/ed15779745e528f1245a68d354a462dc97b6a086d7501b74d49bc0fb94d18b0f.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            480,
+            689,
+            758,
+            843
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "page_number",
+        "text": "208",
+        "bbox": [
+            118,
+            56,
+            158,
+            71
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "header",
+        "text": "第八章 共形映射",
+        "bbox": [
+            197,
+            54,
+            383,
+            72
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "部分习题的参考解答或提示",
+        "text_level": 1,
+        "bbox": [
+            280,
+            166,
+            705,
+            193
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "第一章",
+        "text_level": 2,
+        "bbox": [
+            414,
+            240,
+            572,
+            262
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "1. $\\cos \\frac{n\\pi}{2} + \\mathrm{i}\\sin \\frac{n\\pi}{2}; (\\sqrt{2})^n\\cos \\frac{n\\pi}{3} + \\mathrm{i}\\sin \\frac{n\\pi}{3}; 2(\\sqrt{2})^n\\cos \\frac{n\\pi}{4}$ .",
+        "bbox": [
+            140,
+            288,
+            758,
+            320
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "2. $\\sqrt[10]{2}\\mathrm{e}^{\\mathrm{i}\\frac{7\\pi + 2k\\pi}{40}}, k = 0,1,2,3,4.$",
+        "bbox": [
+            140,
+            324,
+            444,
+            348
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "3. $c^x [\\cos (y\\ln c) + \\mathrm{i}\\sin (y\\ln c)]$",
+        "bbox": [
+            140,
+            356,
+            434,
+            374
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "4. 平行四边形对角线长度的平方和等于其四边长度的平方和.",
+        "bbox": [
+            140,
+            382,
+            749,
+            400
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "5. 旋转(乘 $\\mathrm{e}^{\\mathrm{i}\\theta}$ )后可设 $z_{1} = 1$ .",
+        "bbox": [
+            140,
+            407,
+            425,
+            424
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "8.（2）直线是以 $\\infty$ 为圆心， $+\\infty$ 为半径的圆.",
+        "bbox": [
+            139,
+            433,
+            576,
+            450
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "12. 利用 $S$ 是闭集等价于 $S$ 包含其所有极限点.",
+        "bbox": [
+            140,
+            458,
+            606,
+            476
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "14. $\\forall z_0 \\in \\Omega$ , 存在 $\\Omega$ 中唯一的最大连通开集 $O$ , 使得 $z_0 \\in O$ .",
+        "bbox": [
+            140,
+            484,
+            722,
+            502
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "18. 令 $z = \\cos \\theta + \\mathrm{i}\\sin \\theta$ .",
+        "bbox": [
+            141,
+            510,
+            361,
+            526
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "23. $(1 + \\mathrm{i})\\frac{\\partial^2}{\\partial z^2} + 2\\frac{\\partial^2}{\\partial z\\partial\\overline{z}} + (1 - \\mathrm{i})\\frac{\\partial^2}{\\partial\\overline{z}^2}$ .",
+        "bbox": [
+            139,
+            529,
+            494,
+            563
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "25. 直线或圆.",
+        "bbox": [
+            139,
+            568,
+            284,
+            585
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "\\*27. 因 $f(\\infty) = \\infty$ ，需对因变量和自变量都作坐标变换，函数为 $\\frac{1}{f\\left(\\frac{1}{w}\\right)} = ww$ .",
+        "bbox": [
+            134,
+            589,
+            883,
+            638
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "第二章",
+        "text_level": 2,
+        "bbox": [
+            413,
+            663,
+            570,
+            685
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "4. $f(\\mathbb{C})$ 中无内点，因此 $f'(z) \\equiv 0$ .",
+        "bbox": [
+            137,
+            714,
+            486,
+            731
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "6. (1) $a + c = 0; v(x, y) = bx^2 - by^2 - 2axy + \\tilde{c}$ , 其中 $\\tilde{c}$ 为任意常数.",
+        "bbox": [
+            137,
+            739,
+            774,
+            757
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "9. 对任意开集 $\\Omega, A(\\Omega) = \\iint_{\\Omega} |f'(z)|^2 \\mathrm{d}S$ ，因此 $|f'(z)| \\equiv 1$ .",
+        "bbox": [
+            137,
+            760,
+            701,
+            800
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "\\*12. (3) 令 $u = (z - z_0)h(z)$ , 则 $z \\mapsto u$ 局部是一一对应的, 而 $w = u^n$ 局部是 $n$ 对 1 的.",
+        "bbox": [
+            93,
+            805,
+            888,
+            848
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "\\*13. 参看 §4 中定理 5 的证明.",
+        "bbox": [
+            129,
+            855,
+            434,
+            873
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "18. $\\mathbf{e}^z$ 在 $D(0,1)$ 上单叶，因此 $D$ 的面积",
+        "bbox": [
+            137,
+            880,
+            531,
+            898
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "equation",
+        "text": "$$\nA (D) = \\int_ {0} ^ {1} \\int_ {0} ^ {2 \\pi} | e ^ {z} | ^ {2} r d \\theta d r = \\int_ {0} ^ {1} \\int_ {0} ^ {2 \\pi} \\left(\\sum_ {n = 0} ^ {+ \\infty} \\frac {r ^ {n} e ^ {i n \\theta}}{n !}\\right) \\left(\\sum_ {m = 0} ^ {+ \\infty} \\frac {r ^ {m} e ^ {- i m \\theta}}{m !}\\right) r d \\theta d r.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            180,
+            89,
+            812,
+            131
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "逐项积分可得.",
+        "bbox": [
+            101,
+            140,
+            251,
+            157
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "19. $(1 + \\mathrm{i})^{(1 + i)} = \\mathrm{e}^{(1 + i)\\ln (1 + i)}.$",
+        "bbox": [
+            146,
+            163,
+            417,
+            181
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "20. 由 $y > 0$ 时, $v(x, y) > 0$ , 而 $v(x, 0) = 0$ , 得 $\\frac{\\partial v(x, 0)}{\\partial y} \\geqslant 0$ , 再利用 C-R 方程.",
+        "bbox": [
+            145,
+            184,
+            886,
+            217
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "21. 利用 $z_{1} - z_{2} = (\\sqrt{z_{1}} - \\sqrt{z_{2}})(\\sqrt{z_{1}} - \\sqrt{z_{2}}); f_{1} = -f_{2}$ .",
+        "bbox": [
+            145,
+            222,
+            734,
+            246
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "28. 利用复变量表示 $f(z)$ 的微分.",
+        "bbox": [
+            145,
+            251,
+            479,
+            270
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "第三章",
+        "text_level": 2,
+        "bbox": [
+            418,
+            297,
+            576,
+            320
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "3. 证明局部有 $(z - z_0)$ 的幂级数展开.",
+        "bbox": [
+            143,
+            348,
+            511,
+            365
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "8. 令 $c = \\frac{1}{2\\pi\\mathrm{i}}\\int_{|z| = \\varepsilon}f(z)\\mathrm{d}z.$",
+        "bbox": [
+            143,
+            373,
+            395,
+            406
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "9. 利用 Morera 定理.",
+        "bbox": [
+            143,
+            409,
+            358,
+            427
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "11. 利用幂级数收敛半径的公式.",
+        "bbox": [
+            144,
+            434,
+            468,
+            451
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "15. 取 $\\overline{D(z_0, r)} \\subset \\Omega$ ，对任意 $n, f^{(n)}(z)$ 在 $\\overline{D(z_0, r)}$ 内仅有有限个零点.",
+        "bbox": [
+            144,
+            458,
+            792,
+            477
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "18. 利用 $L = \\int_{0}^{2\\pi} f'(e^{i\\theta}) \\, \\mathrm{d}\\theta$ .",
+        "bbox": [
+            144,
+            483,
+            394,
+            517
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "19. 利用 $A(D) = \\iint_{D(0,1)} |f'(z)|^2 \\mathrm{d}x \\mathrm{d}y$ .",
+        "bbox": [
+            143,
+            522,
+            500,
+            563
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "20. (1) 在 $R \\leqslant |z| \\leqslant R'$ 上对 $\\frac{f(z) - f(z_0)}{z}$ 应用 Cauchy 公式, 再令 $R' \\to \\infty$ .",
+        "bbox": [
+            142,
+            566,
+            851,
+            599
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "22. 利用最大、最小模原理.",
+        "bbox": [
+            142,
+            603,
+            411,
+            620
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "23. 在 $|z| \\geqslant R$ 对 $\\frac{f(z)}{z^n}$ 应用第20题中的(2).",
+        "bbox": [
+            141,
+            623,
+            568,
+            655
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "24. 利用平均值不等式.",
+        "bbox": [
+            141,
+            660,
+            378,
+            678
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "\\*25. 平方可积则函数有界.",
+        "bbox": [
+            135,
+            684,
+            398,
+            702
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "27. \\~31. 利用 Schwarz 引理.",
+        "bbox": [
+            141,
+            710,
+            432,
+            727
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "32. 参考 § 3.4 中的例 4.",
+        "bbox": [
+            141,
+            734,
+            388,
+            752
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "33. 令 $p(z) = \\sum_{k=0}^{n} \\frac{f^{(k)}(0)}{k!} z^k$ .",
+        "bbox": [
+            140,
+            756,
+            419,
+            794
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "第四章",
+        "text_level": 2,
+        "bbox": [
+            414,
+            820,
+            570,
+            842
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "2. 对 $\\cos \\left(1 - \\frac{1}{1 + z}\\right)$ 应用和角公式.",
+        "bbox": [
+            139,
+            864,
+            489,
+            899
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "page_number",
+        "text": "210",
+        "bbox": [
+            128,
+            46,
+            167,
+            61
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "header",
+        "text": "复变函数简明教程",
+        "bbox": [
+            207,
+            44,
+            390,
+            61
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "3. 逐项积分.",
+        "bbox": [
+            147,
+            93,
+            282,
+            110
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "4. 此题是多元复函数中可去奇点的推广形式.",
+        "bbox": [
+            147,
+            116,
+            597,
+            133
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "7. 考虑 $\\frac{f(z)}{g(z)}$ .",
+        "bbox": [
+            147,
+            136,
+            283,
+            168
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "8. 如果 $f: D(0,0,1) \\to D(0,r,R)$ 是同胚，考虑 $f(0)$ 可能的情况.",
+        "bbox": [
+            146,
+            170,
+            776,
+            188
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "9. 设 $z_0$ 是 $f^2(z)$ 和 $f^3(z)$ 的 $n$ 和 $m$ 阶零点，比较 $n$ 与 $m$ .",
+        "bbox": [
+            146,
+            192,
+            692,
+            210
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "11. 利用 Weierstrass 定理证明如果 $z_0$ 是 $f(z)$ 的本性奇点, 则其是 $g[f(z)]$ 的本性奇点.",
+        "bbox": [
+            102,
+            215,
+            895,
+            254
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "12. $f(z) - \\frac{a}{1 - z} = \\sum_{n=0}^{+\\infty}(a_n - a)z^n$ 以 $z = 1$ 为可去奇点.",
+        "bbox": [
+            145,
+            255,
+            663,
+            296
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "15. 与多项式比较.",
+        "bbox": [
+            145,
+            298,
+            336,
+            316
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "16. 比较单位圆盘上类似的定理.",
+        "bbox": [
+            145,
+            321,
+            470,
+            338
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "\\*17. 不妨设 $f(z) = u + \\mathrm{i}v$ 将上半平面映为上半平面, 则在 $\\mathbb{R}$ 上 $f'(x) = \\frac{\\partial v(x,0)}{\\partial x} \\geqslant 0, f(x)$ 严格单调 (因是一一映射). 如果 $z = \\infty$ 是 $f(z)$ 的 $n(n > 1)$ 阶极点, 则对任意 $x \\in \\mathbb{R}, f(z) = x$ 有 $n$ 个解. 但只有一个实数解, 与假设矛盾. 同理, 由 Picard 大定理, $\\infty$ 也不能是 $f(z)$ 的本性奇点.",
+        "bbox": [
+            97,
+            344,
+            891,
+            446
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "18. 前者成立,后者不成立.",
+        "bbox": [
+            143,
+            451,
+            412,
+            468
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "\\*24. 证明 $\\left(\\frac{1}{\\sin z}\\right)^2 - \\sum_{n=-\\infty}^{+\\infty} \\frac{1}{(z-\\pi n)^2}$ 在 $\\mathbb{C}$ 上解析且有界.",
+        "bbox": [
+            133,
+            471,
+            662,
+            508
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "26. (1) $z = \\mathrm{e}^{\\mathrm{i}\\theta}z + c$ ，即 $\\mathbb{C}$ 的平移和旋转.",
+        "bbox": [
+            141,
+            514,
+            531,
+            532
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "(2) $w = \\frac{az + c}{-cz + \\bar{a}}.$",
+        "bbox": [
+            143,
+            539,
+            314,
+            569
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "第五章",
+        "text_level": 2,
+        "bbox": [
+            414,
+            593,
+            572,
+            616
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "3. 注意 $z_{k}^{4} = -a^{4}$ .",
+        "bbox": [
+            140,
+            640,
+            316,
+            657
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "4. $\\operatorname{Res}(f, z_0) = 0$ 的充分必要条件是 $f(z)$ 沿任何围绕 $z_0$ 的闭曲线的积分为零.",
+        "bbox": [
+            94,
+            664,
+            887,
+            702
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "5. (1) 由留数定义并利用积分变换；(2) 证明 $\\operatorname{Res}(f,0) = 0$ .",
+        "bbox": [
+            139,
+            708,
+            745,
+            726
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "6. 5.",
+        "bbox": [
+            140,
+            731,
+            194,
+            746
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "7. 将 $f(z)=a_{n}z^{n}+a_{n-1}z^{n-1}+\\cdots+a_{0}$ 与 $a_{n}z^{n}$ 比较.",
+        "bbox": [
+            139,
+            752,
+            623,
+            770
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "9. 利用有界区域 Rouché 定理的证明方法.",
+        "bbox": [
+            138,
+            775,
+            557,
+            792
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "10. 利用 Rouché 定理及第 9 题.",
+        "bbox": [
+            139,
+            797,
+            455,
+            814
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "11. 反证法. 若 $f$ 不取 $a$ , 证明 $\\frac{1}{f - a}$ 为常数.",
+        "bbox": [
+            138,
+            819,
+            553,
+            849
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "13. $P_{n}(z)$ 在 $|z|\\leqslant \\rho$ 上一致收敛于 $\\frac{1}{(1 - z)^2}$ .",
+        "bbox": [
+            139,
+            855,
+            553,
+            885
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "14. $P_{n}(z)$ 在 $|z|\\leqslant R$ 上一致收敛于 $\\mathbf{e}^z$",
+        "bbox": [
+            138,
+            888,
+            504,
+            905
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "header",
+        "text": "部分习题的参考解答或提示",
+        "bbox": [
+            524,
+            49,
+            800,
+            66
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "page_number",
+        "text": "211",
+        "bbox": [
+            836,
+            52,
+            873,
+            66
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "第六章",
+        "text_level": 2,
+        "bbox": [
+            414,
+            106,
+            573,
+            129
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "1. 因 $\\frac{\\partial}{\\partial \\bar{z}} \\left( \\frac{\\partial u}{\\partial z} \\right) = 0.$",
+        "bbox": [
+            140,
+            144,
+            324,
+            176
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "2. 可以. 如 $\\ln |z|$ 在 $|z| = 1$ 上.",
+        "bbox": [
+            139,
+            179,
+            439,
+            197
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "3. 证明两个函数中必有一个关于 $\\bar{z}$ 的偏导数为零.",
+        "bbox": [
+            138,
+            202,
+            636,
+            220
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "10. 利用分式线性变换 $w_{1} = \\frac{1 - z}{1 + z}$ 及 $w = w_{1}^{2}$ 的映射性质.",
+        "bbox": [
+            139,
+            223,
+            687,
+            254
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "11. 利用 Poisson 公式表示 $u\\left(\\frac{1}{2}\\right)$ . 讨论 $\\operatorname{Re} \\frac{1 + z}{1 - z}$ .",
+        "bbox": [
+            140,
+            257,
+            629,
+            290
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "13. 利用调和函数平均值性质的证明方法.",
+        "bbox": [
+            140,
+            292,
+            558,
+            310
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "15. 写出 $u_{n}(z)$ 和 $u_{m}(z)$ 的 Poisson 公式, 再考虑 $u_{n}(z) - u_{m}(z)$ .",
+        "bbox": [
+            139,
+            315,
+            746,
+            333
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "第七章",
+        "text_level": 2,
+        "bbox": [
+            412,
+            351,
+            571,
+            374
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "1. 第一个级数的收敛圆盘为 $|z| < 1$ ，第二个级数的收敛圆盘为 $|z + 1| < \\sqrt{2}$ . 它们的和函数都是 $\\frac{1}{1 - az}$ .",
+        "bbox": [
+            93,
+            393,
+            888,
+            444
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "2. 求出和函数.",
+        "bbox": [
+            137,
+            450,
+            295,
+            467
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "3. 两边的函数可在原点的邻域内展成幂级数并且它们具有相同的收敛半径.",
+        "bbox": [
+            136,
+            473,
+            882,
+            492
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "4. 设极点为 $\\zeta$ . 若在 $z_0$ 收敛, 证明 $\\lim_{z \\to \\zeta} (z - \\zeta) \\sum_{n=0}^{+\\infty} z^n$ 收敛.",
+        "bbox": [
+            136,
+            494,
+            685,
+            533
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "5. 利用 $f(z) - \\frac{a}{z - \\zeta_0} (a = \\operatorname{Res}(f, \\zeta_0))$ 的幂级数的收敛圆盘半径大于 $f(z)$ 幂级数的收敛圆盘半径，再将 $\\frac{a}{z - \\zeta_0}$ 展成幂级数.",
+        "bbox": [
+            92,
+            538,
+            887,
+            604
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "6. 取 $0 < r < 1$ . 证明 $|f^{(k)}(re^{\\mathrm{i}\\theta})| \\leqslant f^{(k)}(r)$ , 对任意的 $\\theta \\in [0,2\\pi)$ 及任意 $k \\in \\mathbb{N}$ 成立. 再假定 $z = 1$ 是正则点, 进而推出矛盾.",
+        "bbox": [
+            91,
+            609,
+            890,
+            650
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "7. 反证法. 通过关于 $\\gamma$ 的对称延拓并由解析函数的唯一性定理推出矛盾.",
+        "bbox": [
+            134,
+            655,
+            847,
+            674
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "9. 不能.",
+        "bbox": [
+            136,
+            677,
+            224,
+            694
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "第八章",
+        "text_level": 2,
+        "bbox": [
+            409,
+            714,
+            567,
+            737
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "1. 利用 Rouché 定理.",
+        "bbox": [
+            135,
+            755,
+            351,
+            773
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "2. 利用 Riemann 存在定理及边界对应定理转化成单位圆盘的情形.",
+        "bbox": [
+            134,
+            778,
+            793,
+            797
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "4. 利用单位圆盘到自身的分式线性变换.",
+        "bbox": [
+            134,
+            800,
+            541,
+            819
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "5. 利用满足 $g(z_0) = 0, g'(z_0) > 0$ 的Riemann映射，再考虑 $f(z) = \\frac{g(z)}{g'(z_0)}$ .",
+        "bbox": [
+            133,
+            823,
+            850,
+            861
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "6. 利用三点对应确定的分式线性变换的唯一性.",
+        "bbox": [
+            133,
+            860,
+            608,
+            878
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "7. 利用对称延拓.",
+        "bbox": [
+            134,
+            883,
+            313,
+            901
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "page_number",
+        "text": "212",
+        "bbox": [
+            120,
+            50,
+            159,
+            65
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "header",
+        "text": "复变函数简明教程",
+        "bbox": [
+            200,
+            47,
+            383,
+            65
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "符号说明",
+        "text_level": 2,
+        "bbox": [
+            413,
+            170,
+            595,
+            200
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "C 复数域 1\nR 实数域 1\nRez 复数 z 的实部 1\nImz 复数 z 的虚部 1\n|z| 复数的模 3\nArgz 辐角 3\nargz 主辐角 3 $\\overline{z}$ 共轭复数 5 $d(z,w)=|z-w|$ 距离函数 7 $D(z_{0},\\epsilon)$ 以 $z_{0}$ 为心的 $\\epsilon$ -圆盘 11 $D_{0}(z_{0},\\epsilon)$ 以 $z_{0}$ 为心的 $\\epsilon$ -空心圆盘 11 $S^{0}$ 集合 S 的内点集 12\nS 集合 S 的闭包 12 $\\partial S$ 集合 S 的边界 12\nds=|dz| 弧长微元 15 $\\frac{\\partial}{\\partial x};\\frac{\\partial}{\\partial y}$ 关于 x,y 的偏导数 21 $\\frac{\\partial}{\\partial z};\\frac{\\partial}{\\partial\\overline{z}}$ 关于 z, $\\overline{z}$ 的形式偏导数 21\ndf 函数 f 的微分 21 $T_{p}$ p 点的切空间 22 $f^{*}:T_{p}\\rightarrow T_{f(p)}$ 切映射 23 $\\overline{C}=C\\cup\\infty$ 扩充复平面(Riemann 球面) 24 $\\Delta$ Laplace 算子 39 $A^{2}(\\Omega)$ $\\Omega$ 上平方可积函数的全体 104 $(f,g)$ 函数 $f(z)$ 和 $g(z)$ 在 $A^{2}(\\Omega)$ 中的内积 105",
+        "bbox": [
+            111,
+            236,
+            894,
+            888
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "$\\| f\\|$ $\\| f\\| = \\sqrt{(f,f)}$ 为 $f$ 的长度 106 $D(z_0,r,R)$ 以 $z_0$ 为心，以 $r,R$ 为半径的圆环 121 $A(\\Omega)$ $\\Omega$ 的全纯自同胚群 111 $m(\\Omega)$ $\\Omega$ 上亚纯函数域 133 $\\operatorname{Res}(f,z)$ 函数 $f$ 在 $z$ 点的留数 141",
+        "bbox": [
+            98,
+            88,
+            879,
+            216
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "page_number",
+        "text": "214",
+        "bbox": [
+            120,
+            46,
+            159,
+            60
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "header",
+        "text": "复变函数简明教程",
+        "bbox": [
+            198,
+            42,
+            382,
+            60
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "参考文献",
+        "text_level": 2,
+        "bbox": [
+            403,
+            166,
+            587,
+            195
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "ref_text",
+        "text": "[1] Ablfors L V. Complex Analysis. 3rd ed. New York: McGraw-Hill, 1979",
+        "bbox": [
+            100,
+            231,
+            880,
+            251
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "ref_text",
+        "text": "[2] Conway J B. Functions of One Complex variable. 2nd ed. New York: Springer-Verlag, 1978",
+        "bbox": [
+            101,
+            255,
+            888,
+            297
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "ref_text",
+        "text": "[3] Lang S H W. Complex Analysis. 2nd ed. New York: Springer-Verlag, 1985",
+        "bbox": [
+            100,
+            303,
+            888,
+            344
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "ref_text",
+        "text": "[4] Palka B. An Introduction to Complex Function Theory. New York: Springer-Verlag, 1990",
+        "bbox": [
+            100,
+            350,
+            888,
+            393
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "ref_text",
+        "text": "[5] 庄圻泰，张南岳编著．复变函数．北京：北京大学出版社，1985",
+        "bbox": [
+            99,
+            398,
+            774,
+            418
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "ref_text",
+        "text": "[6] 方企勤编著. 复变函数教程. 北京: 北京大学出版社, 1996",
+        "bbox": [
+            99,
+            422,
+            733,
+            441
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "ref_text",
+        "text": "[7] 龚升编著. 简明复分析. 北京: 北京大学出版社, 1996",
+        "bbox": [
+            98,
+            446,
+            688,
+            465
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "ref_text",
+        "text": "[8] 许以超编著. 代数学引论. 上海: 上海科学技术出版社, 1965",
+        "bbox": [
+            99,
+            470,
+            754,
+            490
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "名词索引",
+        "text_level": 2,
+        "bbox": [
+            411,
+            156,
+            589,
+            186
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "A",
+        "text_level": 2,
+        "bbox": [
+            283,
+            226,
+            308,
+            247
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "Abel 定理 50",
+        "bbox": [
+            102,
+            260,
+            479,
+            281
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "B",
+        "text_level": 2,
+        "bbox": [
+            285,
+            296,
+            307,
+            314
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "闭集 11  \n闭包 12  \n闭区间套定理 13  \n边界, 边界点 12  \n本性奇点 127",
+        "bbox": [
+            103,
+            328,
+            480,
+            446
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "C",
+        "text_level": 2,
+        "bbox": [
+            285,
+            460,
+            308,
+            479
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "Cauchy 准则 10  \nCauchy-Riemann 方程(C-R 方程) 37  \nCauchy 定理 83  \nCauchy 公式 86  \nCauchy 不等式 100  \n超越整函数 102  \nCousin 问题 1 136  \nCousin 问题 2 136",
+        "bbox": [
+            102,
+            493,
+            482,
+            682
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "D",
+        "text_level": 2,
+        "bbox": [
+            285,
+            696,
+            310,
+            715
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "单连通 18  \n连续 19  \n单叶解析函数 35  \n多值函数 57  \n单值解析分支 57  \n对数支点 61  \n代数支点 61",
+        "bbox": [
+            105,
+            730,
+            481,
+            893
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "对称点 69  \n对称映射 69  \n代数学基本定理 97  \nDirichlet问题 168  \n单值性定理 177  \n对称原理 185",
+        "bbox": [
+            509,
+            213,
+            887,
+            352
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "E",
+        "text_level": 2,
+        "bbox": [
+            693,
+            368,
+            715,
+            386
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "Euler 公式 4,56",
+        "bbox": [
+            511,
+            402,
+            887,
+            423
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "F",
+        "text_level": 2,
+        "bbox": [
+            694,
+            438,
+            714,
+            455
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "复数域 $\\mathbb{C}$ 2  \n模 $|z|$ 3  \n辐角 $\\operatorname{Arg} z$ 3  \n反解析函数 48  \n分式线性变换 65  \n分式线性变换群 67  \n非欧几何 113  \n辐角原理 147  \n分歧覆盖定理 152",
+        "bbox": [
+            511,
+            469,
+            889,
+            682
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "G",
+        "text_level": 2,
+        "bbox": [
+            693,
+            696,
+            716,
+            715
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "共轭运算 $z \\mapsto \\overline{z}$ 5  \n共轭复数 $\\overline{z}$ 5  \n孤立点 12  \n光滑曲线，逐段光滑曲线 15  \n共形映射 35  \n共轭调和函数 40  \nGreen 公式 82",
+        "bbox": [
+            512,
+            730,
+            890,
+            892
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "H",
+        "text_level": 2,
+        "bbox": [
+            281,
+            116,
+            306,
+            135
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "弧长微元 15\nHurwitz 定理 190",
+        "bbox": [
+            100,
+            150,
+            477,
+            196
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "J",
+        "text_level": 2,
+        "bbox": [
+            284,
+            211,
+            302,
+            230
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "距离函数 $d(z,w)$ 7  \n紧集 13  \n极限点原理 14  \nJordan曲线(简单闭曲线) 17  \n紧致化 25  \n解析函数 32  \nJacobi行列式 44  \n交比 71  \n解析函数的唯一性定理 95  \n极点 127  \n极点的阶 129  \n解析开拓 178",
+        "bbox": [
+            97,
+            243,
+            476,
+            530
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "K",
+        "text_level": 2,
+        "bbox": [
+            278,
+            544,
+            301,
+            564
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "开集 11  \n开覆盖 13  \n开复盖定理 13  \n扩充复平面 24  \n控制收敛原理 49  \n开映射 97  \n开映射定理 97  \n可去奇点 127",
+        "bbox": [
+            95,
+            578,
+            473,
+            769
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "L",
+        "text_level": 2,
+        "bbox": [
+            276,
+            783,
+            298,
+            803
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "连通性 14  \n连通 16  \nLaplace 算子 $\\Delta$ 39  \n路径积分 79  \n零点孤立性定理 95",
+        "bbox": [
+            93,
+            818,
+            471,
+            936
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "Liouville 定理 101  \nLauren 级数 121  \nLauren 级数的正则部分 121  \nLauren 级数的主部 121  \n留数 141  \n留数定理 142",
+        "bbox": [
+            507,
+            104,
+            884,
+            246
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "M",
+        "text_level": 2,
+        "bbox": [
+            685,
+            261,
+            714,
+            280
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "幂级数 49  \nMöbius 群 67  \nMorera 定理 90  \nMittag-Leffler 问题 134  \n正则点 174  \n奇异点 174  \nMontel 定理 193",
+        "bbox": [
+            505,
+            293,
+            882,
+            461
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "N",
+        "text_level": 2,
+        "bbox": [
+            686,
+            475,
+            709,
+            494
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "内闭一致收敛 92  \n内闭一致有界 192  \n内闭等度连续 192",
+        "bbox": [
+            505,
+            509,
+            881,
+            580
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "0",
+        "text_level": 2,
+        "bbox": [
+            684,
+            594,
+            710,
+            614
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "欧氏度量 113  \n欧氏几何 113",
+        "bbox": [
+            504,
+            628,
+            880,
+            675
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "P",
+        "text_level": 2,
+        "bbox": [
+            685,
+            689,
+            706,
+            708
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "Picard 小定理 103  \nPicard 大定理 131  \n平均值定理 103  \n平均值不等式 104  \n平方可积函数 104  \nPoincarè 度量 113  \n平均值定理(调和函数) 165  \nPossion 公式 166  \nPossion 积分 168",
+        "bbox": [
+            500,
+            722,
+            878,
+            937
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "header",
+        "text": "名词索引",
+        "bbox": [
+            704,
+            61,
+            795,
+            80
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "page_number",
+        "text": "217",
+        "bbox": [
+            833,
+            64,
+            871,
+            80
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "Q",
+        "text_level": 2,
+        "bbox": [
+            269,
+            116,
+            296,
+            137
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "曲线连通 15  \n区域 15  \n切空间,切映射 22  \n全纯函数 32  \n全纯切面 47  \n全纯切映射 47",
+        "bbox": [
+            89,
+            150,
+            466,
+            289
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "R",
+        "text_level": 2,
+        "bbox": [
+            269,
+            304,
+            292,
+            322
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "Riemann 球面 28\nRiemann 曲面 59\n儒可夫斯基函数 62\nRouché 定理 149\nRiemann 存在定理 191",
+        "bbox": [
+            86,
+            337,
+            464,
+            454
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "S",
+        "text_level": 2,
+        "bbox": [
+            270,
+            467,
+            289,
+            486
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "实部 Rez 1\n实数域 R 2\n三角不等式 8\n收敛半径 51\nSchwarz 引理 109,111",
+        "bbox": [
+            85,
+            501,
+            463,
+            617
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "T",
+        "text_level": 2,
+        "bbox": [
+            267,
+            632,
+            289,
+            650
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "调和函数 39",
+        "bbox": [
+            85,
+            666,
+            461,
+            687
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "W",
+        "text_level": 2,
+        "bbox": [
+            264,
+            702,
+            291,
+            720
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "完备性 9",
+        "bbox": [
+            84,
+            735,
+            460,
+            757
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "Weierstrass-Bolzano 定理 14\nWeierstrass 定理 102,130\n完全解析函数 173",
+        "bbox": [
+            496,
+            104,
+            874,
+            173
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "X",
+        "text_level": 2,
+        "bbox": [
+            678,
+            188,
+            701,
+            206
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "虚根 i 1\n虚部 Imz 1\n形式导数 $\\frac{\\partial}{\\partial z};\\frac{\\partial}{\\partial\\overline{z}}$ 21",
+        "bbox": [
+            496,
+            221,
+            873,
+            298
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "Y",
+        "text_level": 2,
+        "bbox": [
+            679,
+            313,
+            699,
+            332
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "$\\varepsilon$ -圆盘 11 $\\varepsilon$ -空心圆盘 11  \n一致连续定理 20  \n原函数 91  \n亚纯函数 133  \n亚纯函数域 133",
+        "bbox": [
+            494,
+            346,
+            873,
+            486
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "Z",
+        "text_level": 2,
+        "bbox": [
+            677,
+            501,
+            699,
+            519
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "主辐角 argz 3  \n最大连通分支 17  \n最大(最小)模定理 20  \n最大模原理 97  \n整函数 102  \n最大、最小值原理(调和函数) 165  \n自然定义域 173  \n自然边界 173  \n正规族 192",
+        "bbox": [
+            493,
+            533,
+            871,
+            745
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "page_number",
+        "text": "218",
+        "bbox": [
+            111,
+            62,
+            151,
+            78
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "header",
+        "text": "复变函数简明教程",
+        "bbox": [
+            190,
+            60,
+            374,
+            78
+        ],
+        "page_idx": 29
+    }
+]

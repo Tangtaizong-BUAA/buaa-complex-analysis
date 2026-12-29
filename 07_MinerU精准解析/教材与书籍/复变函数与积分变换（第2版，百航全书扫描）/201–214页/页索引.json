@@ -1,0 +1,1722 @@
+[
+    {
+        "type": "text",
+        "text": "3. (1) $\\frac{2\\pi}{\\sqrt{1 - a^2}}$ ; (2) $\\frac{\\pi}{b^2} (a - \\sqrt{a^2 - b^2})$ ; (3) $\\frac{\\pi}{2}$ ; (4) $\\frac{\\pi}{2\\sqrt{2}}$ ; (5) $\\frac{\\pi\\cos 2}{e}$ ; (6) $\\frac{\\pi}{e}$ .",
+        "bbox": [
+            108,
+            80,
+            750,
+            165
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "4. (1) $\\frac{\\pi}{2a^2} (1 - \\mathrm{e}^{-a})$ ; (2) $\\frac{\\pi}{2}\\left(1 - \\frac{3}{2\\mathrm{e}}\\right)$ .",
+        "bbox": [
+            111,
+            172,
+            532,
+            207
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "5. (1)0; (2)n.",
+        "bbox": [
+            113,
+            213,
+            276,
+            231
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "6.3.",
+        "bbox": [
+            113,
+            237,
+            172,
+            256
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "习题6",
+        "text_level": 2,
+        "bbox": [
+            453,
+            283,
+            553,
+            306
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1.（1）伸缩率 $\\frac{1}{2}$ ，旋转角 $\\frac{\\pi}{2}$ ，将 $|z| < 1$ 放大， $|z| > 1$ 缩小；",
+        "bbox": [
+            113,
+            334,
+            721,
+            368
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(2) 伸缩率 1, 旋转角 $\\frac{\\pi}{2}$ , 将 Re z > 0 放大, Re z < 0 缩小;",
+        "bbox": [
+            142,
+            378,
+            739,
+            407
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "（3）伸缩率 $2\\sqrt{2}$ ，旋转角 $\\frac{\\pi}{4}$ ，将 $|z + 2| > \\frac{1}{2}$ 放大， $|z + 2| <   \\frac{1}{2}$ 缩小.",
+        "bbox": [
+            145,
+            416,
+            836,
+            451
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "3.(1) Im w>1; (2) Im w>Re w; (3) $|w+i|>1$ , Im w<0;",
+        "bbox": [
+            111,
+            457,
+            791,
+            478
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(4) Re $w > 0$ , $\\left|w - \\frac{1}{2}\\right| > \\frac{1}{2}$ , Im w > 0.",
+        "bbox": [
+            136,
+            484,
+            541,
+            518
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "4. (1) $w = \\frac{z - 6\\mathrm{i}}{3\\mathrm{i}z - 2}$ ; (2) $w = \\frac{\\mathrm{i}(z + 1)}{1 - z}$ ; (3) $w = -\\frac{1}{z}$ ; (4) $w = \\frac{1}{1 - z}$ .",
+        "bbox": [
+            111,
+            524,
+            891,
+            560
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "5. $|c| = |d|$ 且 $ad - bc \\neq 0$ .",
+        "bbox": [
+            113,
+            565,
+            399,
+            584
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "6. a, b, c, d 均为实数，且 ad - bc > 0.",
+        "bbox": [
+            113,
+            590,
+            492,
+            607
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "7. $w = -\\frac{z - i}{z + i}.$",
+        "bbox": [
+            113,
+            615,
+            281,
+            650
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "8. $w=2i\\frac{z-i}{z+i}, R=2.$",
+        "bbox": [
+            113,
+            657,
+            346,
+            690
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "9. $w=\\frac{1-z}{z+2}.$",
+        "bbox": [
+            113,
+            698,
+            263,
+            733
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "10. $w = \\mathrm{e}^{\\mathrm{i}\\theta}\\frac{R(z - a)}{R^2 - \\bar{a}z}$ ，其中 $|a| < R, \\theta$ 为实数.",
+        "bbox": [
+            115,
+            740,
+            573,
+            775
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "11. $w = R \\frac{z - a}{\\bar{a} z - \\rho}.$",
+        "bbox": [
+            115,
+            787,
+            310,
+            822
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "12. $w = -\\frac{2z - 1}{z - 2}.$",
+        "bbox": [
+            115,
+            828,
+            312,
+            862
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "13. 角形域 $\\pi + \\alpha < \\arg w < \\pi + \\beta$ .",
+        "bbox": [
+            115,
+            869,
+            453,
+            887
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "14. $w=-\\frac{z^{2}-2i}{z^{2}+2i}.$",
+        "bbox": [
+            115,
+            893,
+            315,
+            928
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "习题答案与提示",
+        "bbox": [
+            426,
+            42,
+            575,
+            57
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            868,
+            28,
+            931,
+            63
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "189",
+        "bbox": [
+            882,
+            950,
+            916,
+            966
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "15. (1) $w = \\left(\\frac{z^3 + 1}{z^3 - 1}\\right)^2$ ; (2) $w = -\\left[\\frac{z - \\sqrt{3}i}{z + \\sqrt{3}i}\\right]^{\\frac{3}{2}}$ ; (3) $w = e^{2\\pi i\\frac{z}{z - 2}}$ .",
+        "bbox": [
+            97,
+            80,
+            777,
+            125
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "16. (1) $w = -\\mathrm{e}^z$ ; (2) $w = \\sqrt{-\\frac{z - (1 + \\mathrm{i})}{z - (2 + \\mathrm{i})}} (\\sqrt{1} = 1)$ .",
+        "bbox": [
+            99,
+            136,
+            643,
+            171
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "17. 因 $f(z)$ 在 $|z| < 1$ 内解析，在 $z = 0$ 处有零点，从而在 $|z| < 1$ 内有",
+        "bbox": [
+            99,
+            177,
+            804,
+            196
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (z) = z \\varphi (z)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            408,
+            201,
+            562,
+            219
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "其中 $\\varphi(z)$ 在 $|z| < 1$ 内解析. 当 $|z| \\leqslant r < 1$ 时, 由最大模原理",
+        "bbox": [
+            49,
+            224,
+            673,
+            243
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n| \\varphi (z) | \\leqslant \\max _ {| z | \\leqslant | r |} | \\varphi (z) | = \\max _ {| z | = r} \\frac {| f (z) |}{| z |} = \\frac {\\max _ {| z | = r} | f (z) |}{r} \\leqslant \\frac {1}{r}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            140,
+            250,
+            832,
+            292
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "令 $r \\to 1$ ，有 $|\\varphi(z)| \\leqslant 1 (|z| < 1)$ ，从而 $|f(z)| = |z\\varphi(z)| \\leqslant |z|$ ，此即(1).",
+        "bbox": [
+            49,
+            296,
+            782,
+            316
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "若对 $|z| < 1$ 内某一点 $z_0$ ，满足 $|f(z_0)| = |z_0|$ ，即 $|\\varphi(z_0)| = \\frac{|f(z_0)|}{|z_0|} = 1$ ，这意味着在 $|z| < 1$ 内，解析的函数 $\\varphi(z)$ 在 $z_0$ 处达到最大模。由最大模原理，在 $|z| < 1$ 内， $\\varphi(z) \\neq c$ （常数），且 $|c| = |\\varphi(z_0)| = 1$ ，所以 $c = \\mathrm{e}^{\\mathrm{i}\\theta} (\\theta$ 为实数）。因此在 $|z| < 1$ 内， $f(z) = z\\varphi(z) = \\mathrm{e}^{\\mathrm{i}\\theta} z$ 。",
+        "bbox": [
+            49,
+            322,
+            920,
+            431
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "18. $w = \\varphi (z) = \\frac{z - a}{1 - \\bar{a}z}$ 在 $|z| < 1$ 内解析，把 $|z| < 1$ 映为 $|w| < 1$ ，且 $\\varphi (a) = 0.$ 它的反函数 $z = \\varphi^{-1}(w)$ 在 $|w| < 1$ 内解析，把 $|w| < 1$ 映为 $|z| < 1$ ，且 $\\varphi^{-1}(0) = a.$ 于是复合函数 $F(w) = f[\\varphi^{-1}(w)]$ 在 $|w| < 1$ 内解析， $|F(0)| = f[\\varphi^{-1}(0)] = f(a) = 0$ 当 $|w| < 1$ 时， $|F(w)| = |f[\\varphi^{-1}(w)]| = |f(z)| < 1$ ，由Schwarz引理， $|F(w)| \\leqslant |w|$ ，即 $|f(z)| \\leqslant \\frac{|z - a|}{|1 - \\bar{a}z|}$ .",
+        "bbox": [
+            49,
+            440,
+            920,
+            584
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "19. $^{*}$ z = cosh w.",
+        "bbox": [
+            99,
+            590,
+            287,
+            607
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "习题7",
+        "text_level": 2,
+        "bbox": [
+            439,
+            634,
+            541,
+            657
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\nA _ {n} = 2 \\mid c _ {n} \\mid = \\frac {- 4}{(4 n ^ {2} - 1) \\pi} (n = 0, \\pm 1, \\pm 2, \\dots).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            99,
+            687,
+            600,
+            721
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n3. (1) F (\\omega) = \\frac {A (1 - \\mathrm{e} ^ {- \\mathrm{i} \\omega t})}{\\mathrm{i} \\omega}; (2) F (\\omega) = \\frac {4 (\\sin \\omega - \\omega \\cos \\omega)}{\\omega^ {3}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            99,
+            727,
+            743,
+            762
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (t) = \\frac {2}{\\pi} \\int_ {0} ^ {+ \\infty} \\frac {(5 - \\omega) ^ {2} \\cos \\omega t + 2 \\omega \\sin \\omega t}{2 5 - 6 \\omega^ {2} + \\omega^ {4}} \\mathrm{d} \\omega ; \\tag {1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            99,
+            768,
+            671,
+            804
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf (t) = \\frac {2}{\\pi} \\int_ {0} ^ {+ \\infty} \\left(\\frac {1 - \\cos \\omega}{\\omega}\\right) \\sin \\omega t \\mathrm{d} \\omega . \\tag {2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            133,
+            810,
+            571,
+            846
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n5. (1) F (\\omega) = \\frac {2 \\beta}{\\beta^ {2} + \\omega^ {2}}; (2) F (\\omega) = 2 \\mathrm{i} \\frac {\\sin \\omega \\pi}{\\omega^ {2} - 1}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            99,
+            853,
+            598,
+            887
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "6. (1) $|F(\\omega)| = \\frac{4A}{\\tau\\omega^2} \\left| 1 - \\cos \\frac{\\omega\\tau}{2} \\right|$ ;",
+        "bbox": [
+            99,
+            893,
+            492,
+            928
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            54,
+            27,
+            117,
+            60
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "复变函数与积分变换(第2版)",
+        "bbox": [
+            351,
+            40,
+            623,
+            56
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "190",
+        "bbox": [
+            72,
+            950,
+            108,
+            965
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(2) $A_{0}=2\\left|c_{0}\\right|=h;A_{n}=2\\left|c_{n}\\right|=\\frac{h}{n\\pi}$ （提示：看成以T为周期的函数，用公式(7.2)系数推广形式计算）.",
+        "bbox": [
+            147,
+            81,
+            934,
+            140
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "8. (1) $F(\\omega) = \\frac{\\mathrm{i}\\pi}{2} [\\delta (\\omega + 2) - \\delta (\\omega - 2)]$ ;",
+        "bbox": [
+            115,
+            146,
+            555,
+            178
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(2) $F(\\omega)=\\frac{3\\mathrm{i}\\pi}{4}[\\delta(\\omega+1)-\\delta(\\omega-1)]-\\frac{\\mathrm{i}\\pi}{4}[\\delta(\\omega+3)-\\delta(\\omega-3)];$",
+        "bbox": [
+            147,
+            184,
+            857,
+            221
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(3) $F(\\omega)=2\\left[\\cos a\\omega+\\cos\\frac{a\\omega}{2}\\right]$ ;",
+        "bbox": [
+            147,
+            231,
+            507,
+            262
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(4) $F(\\omega)=\\frac{\\pi}{2}\\left[(\\sqrt{3}+\\mathrm{i})\\delta(\\omega+5)+(\\sqrt{3}-\\mathrm{i})\\delta(\\omega-5)\\right]$ .",
+        "bbox": [
+            147,
+            271,
+            693,
+            301
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "9. (1) $f(t) = \\cos \\omega_0 t$ ; (2) $f(t) = \\begin{cases} A, & |t| < 1 \\\\ \\frac{A}{2}, & |t| = 1; \\\\ 0, & |t| > 1 \\end{cases}$",
+        "bbox": [
+            115,
+            307,
+            650,
+            392
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(3) $\\frac{\\mathrm{i}}{2} [\\delta (t - t_0) - \\delta (t + t_0)]$ .",
+        "bbox": [
+            149,
+            396,
+            448,
+            431
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "10. (1) $E\\mathrm{e}^{-i t_0\\omega}$ ; (2) $-\\frac{1}{\\omega^2} + i\\pi \\delta'(w)$ ;",
+        "bbox": [
+            117,
+            437,
+            519,
+            472
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(3) $-\\frac{i}{4}F'\\left(-\\frac{\\omega}{2}\\right)-F\\left(-\\frac{\\omega}{2}\\right);$",
+        "bbox": [
+            165,
+            478,
+            492,
+            515
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n(4) \\frac {1}{2} \\mathrm{e} ^ {- \\mathrm{i} \\frac {5}{2} \\omega} F \\left(\\frac {\\omega}{2}\\right).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            167,
+            519,
+            362,
+            554
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "11. (1) $\\left(\\frac{1 - \\mathrm{e}^{-2t}}{2}\\right) u(t)$ ; (2) $(t - t_0)^n$ ; (3) $\\frac{\\beta \\sin t - \\cos t + \\mathrm{e}^{-\\beta t}}{\\beta^2 + 1}$ .",
+        "bbox": [
+            117,
+            557,
+            820,
+            596
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "12. (1) $F(\\omega)=\\frac{\\omega_{0}}{\\omega_{0}^{2}-\\omega^{2}}+\\frac{\\pi i}{2}\\left[\\delta(\\omega+\\omega_{0})-\\delta(\\omega-\\omega_{0})\\right]$ ;",
+        "bbox": [
+            117,
+            601,
+            707,
+            636
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(2) $F(\\omega)=\\frac{-1}{(\\omega-\\omega_{0})^{2}}+\\pi\\mathrm{i}\\delta'(\\omega-\\omega_{0})$ ;",
+        "bbox": [
+            160,
+            643,
+            557,
+            678
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n(3) F (\\omega) = \\frac {\\omega_ {0}}{(\\beta + \\mathrm{i} \\omega) ^ {2} + \\omega_ {0} ^ {2}};\n$$",
+        "text_format": "latex",
+        "bbox": [
+            163,
+            690,
+            460,
+            721
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{e} ^ {- \\mathrm{i} (\\omega - \\omega_ {0}) t _ {0}} \\left[ \\frac {1}{\\mathrm{i} (\\omega - \\omega_ {0})} + \\pi \\delta (\\omega - \\omega_ {0}) \\right] \\tag {4}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            163,
+            728,
+            605,
+            762
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n- \\frac {1}{(\\omega - \\omega_ {0}) ^ {2}} - \\frac {1}{(\\omega + \\omega_ {0}) ^ {2}}. \\tag {5}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            163,
+            768,
+            501,
+            803
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "13.(1) $\\pi\\left(\\text{提示:取}f(t)=\\frac{\\sin t}{t}\\right)$ ; (2) $\\frac{\\pi}{2}$ (提示:取 $f(t)=\\mathrm{e}^{-|t|}$ ).",
+        "bbox": [
+            117,
+            807,
+            829,
+            843
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "14. $\\frac{\\pi}{2} [\\delta (\\omega -\\omega_0) + \\delta (\\omega +\\omega_0)]$",
+        "bbox": [
+            120,
+            851,
+            444,
+            883
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "15. $\\frac{a}{2}\\left[1 + \\mathrm{erf}\\left(\\frac{x}{2\\sqrt{t}}\\right)\\right]$ , 其中 $\\operatorname{erf}(x) = \\frac{2}{\\sqrt{\\pi}}\\int_{0}^{x}\\mathrm{e}^{-\\zeta^2}\\mathrm{d}\\zeta.$",
+        "bbox": [
+            117,
+            889,
+            675,
+            931
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "习题答案与提示",
+        "bbox": [
+            430,
+            43,
+            575,
+            57
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            870,
+            28,
+            934,
+            63
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "191",
+        "bbox": [
+            884,
+            950,
+            922,
+            968
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "习题8",
+        "text_level": 2,
+        "bbox": [
+            439,
+            100,
+            541,
+            122
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "1. (1) $\\frac{1}{s} (3 - 4\\mathrm{e}^{-2s} + \\mathrm{e}^{-4s})$ ；(2) $\\frac{3}{s} (1 - \\mathrm{e}^{-\\frac{\\pi s}{2}}) - \\frac{\\mathrm{e}^{-\\frac{\\pi s}{2}}}{s^2 + 1}$ .",
+        "bbox": [
+            99,
+            153,
+            829,
+            190
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "2. (1) $\\frac{A}{s}\\frac{1}{1 - \\mathrm{e}^{-s\\tau}}$ (提示: $f(t) = Au(t - \\tau) + 2Au(t - 2\\tau) + \\dots$ );",
+        "bbox": [
+            99,
+            195,
+            759,
+            230
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(2) $\\frac{1}{1+s^{2}}ch\\frac{\\pi s}{2}.$",
+        "bbox": [
+            138,
+            234,
+            328,
+            268
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "3. (1) $\\frac{1}{s^3} [s^2 - 2s + 2]$ ; (2) $\\frac{1}{s - 2} + 5$ ;",
+        "bbox": [
+            99,
+            272,
+            702,
+            307
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(3) $\\frac{s^2 - 4s + 5}{(s - 1)^3}$ ; (4) $-\\frac{s}{s^2 + 1}$ ;",
+        "bbox": [
+            133,
+            313,
+            709,
+            348
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(5) $\\frac{se^{-2s}}{s^{2}+1};$ (6) $\\frac{s+2}{(s+2)^{2}+1};$",
+        "bbox": [
+            133,
+            354,
+            743,
+            387
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(7) $\\frac{1}{s}$ ; (8) $\\frac{1}{s^2} e^{-s} - \\frac{1}{s} e^{-2s} \\left( \\frac{1}{s} + 1 \\right)$ .",
+        "bbox": [
+            133,
+            392,
+            850,
+            428
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "4. (1) $\\frac{1}{s}\\frac{4(s + 3)}{[(s + 3)^2 + 4]^2}$ ; (2) $\\frac{1}{s}\\left(\\frac{\\pi}{2} - \\arctan \\frac{s + 3}{2}\\right)$ .",
+        "bbox": [
+            102,
+            431,
+            841,
+            468
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "5. (1) $\\frac{1}{2} \\ln 2$ ; (2) $\\frac{1}{4}$ .",
+        "bbox": [
+            102,
+            472,
+            630,
+            506
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "6. (1) $\\frac{\\sin at}{a}$ ; (2) $\\frac{ae^{at} - be^{bt}}{a - b}$ ;",
+        "bbox": [
+            102,
+            510,
+            725,
+            546
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(3) $\\frac{c - a}{(b - a)^2}\\mathrm{e}^{-at} + \\left[\\frac{c - b}{a - b} t + \\frac{a - c}{(a - b)^2}\\right]\\mathrm{e}^{-bt};$",
+        "bbox": [
+            136,
+            551,
+            598,
+            586
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(4) $\\frac{1}{2a^{3}}(\\mathrm{sh}at-\\sin at);$ (5) $\\frac{1}{3}\\sin t-\\frac{1}{6}\\sin 2t;$",
+        "bbox": [
+            136,
+            590,
+            786,
+            625
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(6) $\\frac{e^{t}-e^{-t}}{t}.$",
+        "bbox": [
+            138,
+            628,
+            272,
+            663
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "7. (1)t;\n(2) $e^{t}-t-1$ ;",
+        "bbox": [
+            102,
+            666,
+            702,
+            687
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(3) $\\frac{m!n!}{(m+n+1)!}t^{m+n+1}$ （提示：用卷积定理）；\n(4) $\\frac{1}{2}t\\sin t;$ (5) $\\frac{1}{3}(t-1)^{3}u(t-1);$",
+        "bbox": [
+            120,
+            689,
+            795,
+            763
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "9. $^{*}$ (1) $f(0)=1,f(\\infty)=0;$ (2) $f(0)=10,f(\\infty)=4.$",
+        "bbox": [
+            102,
+            766,
+            820,
+            787
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "10. (1) $y(t) = \\frac{1}{2} t^2 e^t$ ; (2) $y(t) = \\sin t$ ;",
+        "bbox": [
+            104,
+            792,
+            727,
+            822
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(3) $f(t) = \\left\\{ \\begin{array}{ll}0, & 0\\leqslant t\\leqslant 3,\\\\ \\frac{1}{2} +\\frac{1}{2}\\mathrm{e}^{2t - 6} - \\mathrm{e}^{t - 3}, & 3\\leqslant t\\leqslant 6,\\\\ \\frac{1}{2}\\mathrm{e}^{2t - 6} - \\frac{1}{2}\\mathrm{e}^{2t - 12} + \\mathrm{e}^{t - 6} - \\mathrm{e}^{t - 3}, & t\\geqslant 6; \\end{array} \\right.$",
+        "bbox": [
+            147,
+            828,
+            700,
+            928
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            56,
+            27,
+            117,
+            62
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "复变函数与积分变换(第2版)",
+        "bbox": [
+            351,
+            40,
+            623,
+            57
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "page_number",
+        "text": "192",
+        "bbox": [
+            77,
+            950,
+            113,
+            966
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(4) $x(t) = y(t) = \\mathrm{e}^{t}$ ;",
+        "bbox": [
+            154,
+            96,
+            371,
+            113
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left\\{ \\begin{array}{l} x (t) = u (t - 1), \\\\ y (t) = 0; \\end{array} \\right. \\tag {5}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            560,
+            84,
+            780,
+            127
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left\\{ \\begin{array}{l} x (t) = \\frac {2}{3} \\mathrm{ch} (\\sqrt {2} t) + \\frac {1}{3} \\cos t, \\\\ y (t) = z (t) = - \\frac {1}{3} \\mathrm{ch} (\\sqrt {2} t) + \\frac {1}{3} \\cos t. \\end{array} \\right. \\tag {6}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            154,
+            131,
+            582,
+            207
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "11. $f(t)=te'$ .",
+        "bbox": [
+            111,
+            213,
+            263,
+            231
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "12. $H(s)=\\frac{5s+3}{s^{2}+11s+24}.$",
+        "bbox": [
+            108,
+            237,
+            399,
+            272
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "习题9",
+        "text_level": 2,
+        "bbox": [
+            451,
+            301,
+            548,
+            322
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "1. (1) $v(z) = 2(\\bar{z} - \\mathrm{i})$ ，流线为 $x(y + 1) = c_1$ ，等势线为 $x^2 - (y + 1)^2 = c_2$ .",
+        "bbox": [
+            108,
+            351,
+            857,
+            369
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(2) $v(z)=3\\bar{z}^{2}$ ，流线为 $(3x^{2}-y^{2})y=c_{1}$ ，等势线为 $x(x^{2}-3y^{2})=c_{2}$ .",
+        "bbox": [
+            142,
+            375,
+            829,
+            395
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(3) $v(z) = -\\frac{2\\bar{z}}{(\\bar{z}^2 + 1)^2}$ ，流线为 $\\frac{xy}{(x^2 - y^2 + 1)^2 + 4x^2y^2} = c_1$ ，等势线为 $\\frac{x^2 - y^2 + 1}{(x^2 - y^2 + 1)^2 + 4x^2y^2} = c_2$ .",
+        "bbox": [
+            142,
+            401,
+            929,
+            481
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(4) $v(z)=1-\\frac{1}{z^{2}}$ ，流线为 $y-\\frac{y}{x^{2}+y^{2}}=c_{1}$ ，等势线为 $y-\\frac{y}{x^{2}+y^{2}}=c_{2}$",
+        "bbox": [
+            142,
+            489,
+            877,
+            524
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "2. 等势线为 $e^{x}\\sin y = c_{1}$ ，电力线为 $e^{x}\\cos y = c_{2}$ ，电场强度为 $E = -e^{x}\\sin y - ie^{x}\\cos y$ .",
+        "bbox": [
+            63,
+            531,
+            929,
+            574
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "3. 等势线方程为 $\\ln\\sqrt{\\frac{(x-b)^{2}+y^{2}}{(x+b)^{2}+y^{2}}} = c_{1}$ ，复势为 $f(z) = \\mathrm{i}\\ln\\left(\\frac{z-b}{z+b}\\right)$ .",
+        "bbox": [
+            111,
+            581,
+            816,
+            619
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "4. $f(z) = \\frac{2v_0}{\\pi}\\ln \\frac{\\sqrt{z - a} + \\sqrt{z + a}}{\\sqrt{z - a} - \\sqrt{z + a}} -v_0i.$",
+        "bbox": [
+            111,
+            628,
+            537,
+            668
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "习题答案与提示",
+        "bbox": [
+            424,
+            45,
+            571,
+            60
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            863,
+            31,
+            927,
+            66
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "page_number",
+        "text": "193",
+        "bbox": [
+            879,
+            954,
+            916,
+            969
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "附录 傅氏变换与拉氏变换简表",
+        "text_level": 2,
+        "bbox": [
+            197,
+            121,
+            780,
+            151
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "table",
+        "img_path": "images/4a89695593a3a1e4279a091b4fa44c7170490958de7f5b2efb3c298dd98641b9.jpg",
+        "table_caption": [
+            "附表 1 傅氏变换简表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=\"2\">序号</td><td>像原函数 $f(t) = \\mathcal{F}^{-1}[F(\\omega)]$ </td><td>像函数 $F(\\omega) = \\mathcal{F}[f(t)]$ </td></tr><tr><td> $f(t) = \\frac{1}{2\\pi}\\int_{-\\infty}^{\\infty} F(\\omega)e^{i\\omega t}d\\omega$ </td><td> $F(\\omega) = \\int_{-\\infty}^{\\infty} f(t)e^{-i\\omega t}dt$ </td></tr><tr><td>1</td><td>矩形单脉冲 $f(t) = \\begin{cases} E, & |t| < \\frac{\\tau}{2} \\\\ 0, & |t| > \\frac{\\tau}{2} \\end{cases}$ </td><td> $F(\\omega) = \\frac{2E}{\\omega}\\sin \\frac{\\omega\\tau}{2}$ </td></tr><tr><td>2</td><td>指数衰减函数 $f(t) = \\begin{cases} e^{-\\beta t}, & t>0 \\\\ 0, & t<0 \\end{cases} (\\beta>0)$ </td><td> $F(\\omega) = \\frac{1}{\\beta + i\\omega}$ </td></tr><tr><td>3</td><td>三角形脉冲 $f(t) = \\begin{cases} \\frac{2A}{\\tau}\\left(\\frac{\\tau}{2}+t\\right), & -\\frac{\\tau}{2} \\leqslant t<0 \\\\ \\frac{2A}{\\tau}\\left(\\frac{\\tau}{2}-t\\right), & 0 \\leqslant t \\leqslant \\frac{\\tau}{2} \\\\ 0, & t>\\frac{\\tau}{2} \\end{cases}$ </td><td> $F(\\omega) = \\frac{4A}{\\tau\\omega^{2}}\\left(1 - \\cos \\frac{\\omega\\tau}{2}\\right)$ </td></tr><tr><td>4</td><td>钟形脉冲 $f(t) = Ae^{-\\beta t^{2}} \\quad (\\beta>0)$ </td><td> $F(\\omega) = A\\sqrt{\\frac{\\pi}{\\beta}}e^{-\\frac{\\omega^{2}}{4\\beta}}$ </td></tr><tr><td>5</td><td>Fourier核 $f(t) = \\frac{\\sin\\omega_{0}t}{\\pi t} \\quad (\\omega_{0}>0)$ </td><td> $F(\\omega) = \\begin{cases} 1, & |\\omega| < \\omega_{0} \\\\ 0, & |\\omega| < \\omega_{0} \\end{cases}$ </td></tr><tr><td>6</td><td>周期性脉冲函数 $f(t) = \\sum_{n=-\\infty}^{\\infty} \\delta(t-nT)$  $= \\frac{1}{T} + \\frac{2}{T}\\sum_{n=1}^{\\infty} \\cos \\frac{2n\\pi}{T} \\quad (T \\text{为周期})$ </td><td> $F(\\omega) = \\frac{2\\pi}{T}\\sum_{n=-\\infty}^{\\infty} \\delta\\left(\\omega - \\frac{2n\\pi}{T}\\right)$  $= 1 + 2\\sum_{n=1}^{\\infty} \\cos(nT\\omega)$ </td></tr><tr><td>7</td><td> $f(t) = \\cos\\omega_{0}t$ </td><td> $F(\\omega) = \\pi[\\delta(\\omega+\\omega_{0})+\\delta(\\omega-\\omega_{0})]$ </td></tr><tr><td>8</td><td> $f(t) = \\sin\\omega_{0}t$ </td><td> $F(\\omega) = i\\pi[\\delta(\\omega+\\omega_{0})-\\delta(\\omega-\\omega_{0})]$ </td></tr></table>",
+        "bbox": [
+            58,
+            218,
+            922,
+            872
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "page_number",
+        "text": "194",
+        "bbox": [
+            74,
+            950,
+            113,
+            966
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "table",
+        "img_path": "images/937ad342402b20c65cab200ceca252c60e6d8134c743d6a6d7ac11b2e9fcf559.jpg",
+        "table_caption": [
+            "附表1"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=\"2\">序号</td><td>像原函数 $f(t)=\\mathcal{F}^{-1}[F(\\omega)]$ </td><td>像函数 $F(\\omega)=\\mathcal{F}[f(t)]$ </td></tr><tr><td> $f(t)=\\frac{1}{2\\pi}\\int_{-\\infty}^{\\infty}F(\\omega)e^{i\\omega t}d\\omega$ </td><td> $F(\\omega)=\\int_{-\\infty}^{\\infty}f(t)e^{-i\\omega t}dt$ </td></tr><tr><td>9</td><td>单位阶跃函数 $f(t)=u(t)$ </td><td> $F(\\omega)=\\frac{1}{i\\omega}+\\pi\\delta(\\omega)$ </td></tr><tr><td>10</td><td> $f(t)=u(t-c)$ </td><td> $F(\\omega)=\\frac{1}{i\\omega}e^{-i\\omega t}+\\pi\\delta(\\omega)$ </td></tr><tr><td>11</td><td> $f(t)=tu(t)$ </td><td> $F(\\omega)=\\frac{-1}{\\omega^{2}}+\\pi i\\delta^{\\prime}(\\omega)$ </td></tr><tr><td>12</td><td> $f(t)=t\"u(t)$ </td><td> $F(\\omega)=n!/(i\\omega)^{n+1}+\\pi i^{n}\\delta^{(n)}(\\omega)$ </td></tr><tr><td>13</td><td> $f(t)=u(t)\\sin at$ </td><td> $F(\\omega)=\\frac{a}{a^{2}-\\omega^{2}}+\\frac{\\pi i}{2}[\\delta(\\omega+a)-\\delta(\\omega-a)]$ </td></tr><tr><td>14</td><td> $f(t)=u(t)\\cos at$ </td><td> $F(\\omega)=\\frac{i\\omega}{a^{2}-\\omega^{2}}+\\frac{\\pi}{2}[\\delta(\\omega+a)+\\delta(\\omega-a)]$ </td></tr><tr><td>15</td><td> $f(t)=u(t)e^{i\\omega t}$ </td><td> $F(\\omega)=\\frac{1}{i(\\omega-a)}+\\pi\\delta(\\omega-a)$ </td></tr><tr><td>16</td><td> $f(t)=u(t-c)e^{i\\omega t}$ </td><td> $F(\\omega)=\\frac{1}{i(\\omega-a)}e^{-i(\\omega-a)c}+\\pi\\delta(\\omega-a)$ </td></tr><tr><td>17</td><td> $f(t)=t^{n}u(t)e^{i\\omega t}$ </td><td> $F(\\omega)=\\frac{n!}{[i(\\omega-a)]^{n+1}}+\\pi i^{n}\\delta^{(n)}(\\omega-a)$ </td></tr><tr><td>18</td><td> $f(t)=e^{a|t|} \\quad (Re a<0)$ </td><td> $F(\\omega)=\\frac{-2a}{\\omega^{2}+a^{2}}$ </td></tr><tr><td>19</td><td>单位脉冲函数 $f(t)=\\delta(t)$ </td><td> $F(\\omega)=1$ </td></tr><tr><td>20</td><td> $f(t)=\\delta(t-c)$ </td><td> $F(\\omega)=e^{-i\\omega c}$ </td></tr><tr><td>21</td><td> $f(t)=\\delta^{\\prime}(t)$ </td><td> $F(\\omega)=i\\omega$ </td></tr><tr><td>22</td><td> $f(t)=\\delta^{(n)}(t)$ </td><td> $F(\\omega)=(i\\omega)^{n}$ </td></tr><tr><td>23</td><td> $f(t)=\\delta^{(n)}(t-c)$ </td><td> $F(\\omega)=(i\\omega)^{n}e^{-i\\omega c}$ </td></tr><tr><td>24</td><td> $f(t)=1$ </td><td> $F(\\omega)=2\\pi\\delta(\\omega)$ </td></tr><tr><td>25</td><td> $f(t)=t$ </td><td> $F(\\omega)=2\\pi i\\delta^{\\prime}(\\omega)$ </td></tr><tr><td>26</td><td> $f(t)=t^{n}$ </td><td> $F(\\omega)=2\\pi i^{n}\\delta^{(n)}(\\omega)$ </td></tr><tr><td>27</td><td> $f(t)=e^{i\\omega t}$ </td><td> $F(\\omega)=2\\pi i\\delta(\\omega-a)$ </td></tr><tr><td>28</td><td> $f(t)=t^{n}e^{i\\omega t}$ </td><td> $F(\\omega)=2\\pi i^{n}\\delta^{(n)}(\\omega-a)$ </td></tr><tr><td>29</td><td> $f(t)=t/(a^{2}+t^{2})^{2} \\quad (Re a<0)$ </td><td> $F(\\omega)=i\\omega\\pi e^{a|\\omega|}/(2a)$ </td></tr><tr><td>30</td><td> $f(t)=1/(a^{2}+t^{2}) \\quad (Re a<0)$ </td><td> $F(\\omega)=-\\pi e^{a|\\omega|}/a$ </td></tr><tr><td>31</td><td> $f(t)=e^{i\\theta t}/(a^{2}+t^{2}) \\quad (b为实数,Re a<0)$ </td><td> $F(\\omega)=-\\pi e^{a|\\omega-b|}/a$ </td></tr></table>",
+        "bbox": [
+            68,
+            110,
+            934,
+            925
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "附录 傅氏变换与拉氏变换简表",
+        "bbox": [
+            353,
+            45,
+            648,
+            62
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            870,
+            31,
+            934,
+            66
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "page_number",
+        "text": "195",
+        "bbox": [
+            882,
+            954,
+            922,
+            971
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "table",
+        "img_path": "images/98590324e7ba593b7c1fbc62bf5a4e3ea89715898f5e7b09c14ef837d8d73c1a.jpg",
+        "table_caption": [
+            "附表 1"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=\"2\">序号</td><td>像原函数 $f(t)=\\mathcal{F}^{-1}[F(\\omega)]$ </td><td>像函数 $F(\\omega)=\\mathcal{F}[f(t)]$ </td></tr><tr><td> $f(t)=\\frac{1}{2\\pi}\\int_{-\\infty}^{\\infty}F(\\omega)e^{i\\omega t}d\\omega$ </td><td> $F(\\omega)=\\int_{-\\infty}^{\\infty}f(t)e^{-i\\omega t}dt$ </td></tr><tr><td>32</td><td> $f(t)=\\cos bt/(a^{2}+t^{2})$ ( $b$ 为实数, $Re a<0$ )</td><td> $F(\\omega)=\\frac{-\\pi}{2a}[e^{a|\\omega-b|}+e^{a|\\omega+b|}]$ </td></tr><tr><td>33</td><td> $f(t)=\\sin bt/(a^{2}+t^{2})$ ( $b$ 为实数, $Re a<0$ )</td><td> $F(\\omega)=\\frac{i\\pi}{2a}[e^{a|\\omega-b|}-e^{a|\\omega+b|}]$ </td></tr><tr><td>34</td><td> $f(t)=\\operatorname{sh}at/\\operatorname{ch}\\pi t$ ( $-\\pi\\( F(\\omega)=\\frac{-2\\operatorname{isin}\\frac{a}{2}\\operatorname{sh}\\frac{\\omega}{2}}{\\operatorname{ch}\\omega+\\cos a}$ </td><td> $F(\\omega)=\\frac{-2\\operatorname{isin}\\frac{a}{2}\\operatorname{sh}\\frac{\\omega}{2}}{\\operatorname{ch}\\omega+\\cos a}$ </td></tr><tr><td>35</td><td> $f(t)=\\operatorname{ch}at/\\operatorname{ch}\\pi t$ ( $-\\pi\\( F(\\omega)=\\frac{2\\cos\\frac{a}{2}\\operatorname{ch}\\frac{\\omega}{2}}{\\operatorname{ch}\\omega+\\cos a}$ </td><td> $F(\\omega)=\\frac{2\\cos\\frac{a}{2}\\operatorname{ch}\\frac{\\omega}{2}}{\\operatorname{ch}\\omega+\\cos a}$ </td></tr><tr><td>36</td><td> $f(t)=\\operatorname{sh}at/\\operatorname{sh}\\pi t$ ( $-\\pi\\( F(\\omega)=\\sin a/(\\operatorname{ch}\\omega+\\cos a)$ </td><td> $F(\\omega)=\\sin a/(\\operatorname{ch}\\omega+\\cos a)$ </td></tr><tr><td>37</td><td> $f(t)=\\frac{1}{\\operatorname{ch}at}$ </td><td> $F(\\omega)=\\frac{\\frac{\\pi}{a}}{\\operatorname{ch}\\frac{\\pi\\omega}{2a}}$ </td></tr><tr><td>38</td><td> $f(t)=\\sin at^{2}$ ( $a>0$ )</td><td> $F(\\omega)=\\sqrt{\\frac{\\pi}{a}}\\cos\\left(\\frac{\\omega^{2}}{4a}+\\frac{\\pi}{4}\\right)$ </td></tr><tr><td>39</td><td> $f(t)\\cos at^{2}$ ( $a>0$ )</td><td> $F(\\omega)=\\sqrt{\\frac{\\pi}{a}}\\cos\\left(\\frac{\\omega^{2}}{4a}-\\frac{\\pi}{4}\\right)$ </td></tr><tr><td>40</td><td> $f(t)=\\frac{1}{t}\\sin at$ ( $a>0$ )</td><td> $F(\\omega)=\\left\\{\\begin{aligned}&\\pi, &|\\omega|\\( F(\\omega)=\\left\\{\\begin{aligned}&\\pi(a-|\\omega|/2), &|\\omega|\\leqslant 2a\\\\&0, &|\\omega>2a|\\end{aligned}\\right.$ </td></tr><tr><td>41</td><td> $f(t)=\\frac{1}{t^{2}}\\sin^{2}at$ ( $a>0$ )</td><td> $F(\\omega)=\\left\\{\\begin{aligned}&\\pi(a-|\\omega|/2), &|\\omega|\\leqslant 2a\\\\&0, &|\\omega>2a|\\end{aligned}\\right.$ </td></tr><tr><td>42</td><td> $f(t)=\\frac{\\sin at}{\\sqrt{|t|}}$ </td><td> $F(\\omega)=\\mathrm{i}\\sqrt{\\frac{\\pi}{2}}\\left(\\frac{1}{\\sqrt{|\\omega+a|}}-\\frac{1}{\\sqrt{|\\omega-a|}}\\right)$ </td></tr><tr><td>43</td><td> $f(t)=\\frac{\\cos at}{\\sqrt{|t|}}$ </td><td> $F(\\omega)=\\sqrt{\\frac{\\pi}{2}}\\left(\\frac{1}{\\sqrt{|\\omega+a|}}+\\frac{1}{\\sqrt{|\\omega-a|}}\\right)$ </td></tr><tr><td>44</td><td> $f(t)=1/\\sqrt{|t|}$ </td><td> $F(\\omega)=\\sqrt{2\\pi/|\\omega|}$ </td></tr><tr><td>45</td><td> $f(t)=\\operatorname{sgn}t$ </td><td> $F(\\omega)=\\frac{2}{\\mathrm{i}\\omega}$ </td></tr><tr><td>46</td><td> $f(t)=\\mathrm{e}^{-at^{2}}$ ( $Re a>0$ )</td><td> $F(\\omega)=\\sqrt{\\frac{\\pi}{a}}\\mathrm{e}^{-\\omega^{2}/(4a)}$ </td></tr><tr><td>47</td><td> $f(t)=|t|^{2k+1}$ ( $k=0,1,2,\\cdots$ )</td><td> $F(\\omega)=2(-1)^{k+1}(2k+1)! \\cdot \\omega^{-2k-2}$ </td></tr><tr><td>48</td><td> $f(t)=|t|^{\\alpha}$ ( $\\alpha\\neq0,\\pm1,\\pm2,\\cdots$ )</td><td> $F(\\omega)=-2\\sin\\frac{\\alpha\\pi}{2}\\Gamma(\\alpha+1)|\\omega|^{-\\alpha-1}$ </td></tr><tr><td>49</td><td> $f(t)=\\frac{1}{|t|}$ </td><td> $F(\\omega)=2\\Gamma'(1)-2\\ln|\\omega|$ </td></tr><tr><td>50</td><td> $f(t)=|t|^{2n-1}$ ( $n=1,2,\\cdots$ )</td><td> $F(\\omega)=(-1)^{n}2(2n-1)! \\omega^{-2n}$ </td></tr></table>",
+        "bbox": [
+            49,
+            110,
+            916,
+            928
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            52,
+            27,
+            115,
+            62
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "复变函数与积分变换(第2版)",
+        "bbox": [
+            346,
+            40,
+            621,
+            57
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "page_number",
+        "text": "196",
+        "bbox": [
+            70,
+            948,
+            108,
+            966
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "table",
+        "img_path": "images/a110016f2498dd69c3aff8e899f61479b30d281eeccd3aa791973bf5173f49c5.jpg",
+        "table_caption": [
+            "附表 2 拉氏变换简表"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=\"2\">序号</td><td> $f(t)=\\mathcal{L}^{-1}[F(s)]$ </td><td> $F(s)=\\mathcal{L}[f(t)]$ </td></tr><tr><td>一般函数 $f(t)$ </td><td> $F(s)=\\int_{0}^{\\infty}f(t)e^{-st}dt$ </td></tr><tr><td>1</td><td>1</td><td> $1/s$ </td></tr><tr><td>2</td><td> $e^{a}$ </td><td> $\\frac{1}{s-a}$ </td></tr><tr><td>3</td><td> $t^{m}\\quad(m>-1)$ </td><td> $\\frac{\\Gamma(m+1)}{s^{m+1}}$ </td></tr><tr><td>4</td><td> $t^{m}e^{a}\\quad(m>-1)$ </td><td> $\\frac{\\Gamma(m+1)}{(s-a)^{m+1}}$ </td></tr><tr><td>5</td><td>sinat</td><td> $\\frac{a}{s^{2}+a^{2}}$ </td></tr><tr><td>6</td><td>cos at</td><td> $\\frac{s}{s^{2}+a^{2}}$ </td></tr><tr><td>7</td><td>sh at</td><td> $\\frac{a}{s^{2}-a^{2}}$ </td></tr><tr><td>8</td><td>ch at</td><td> $\\frac{s}{s^{2}-a^{2}}$ </td></tr><tr><td>9</td><td>tsin at</td><td> $\\frac{2as}{(s^{2}+a^{2})^{2}}$ </td></tr><tr><td>10</td><td>tcos at</td><td> $\\frac{s^{2}-a^{2}}{(s^{2}+a^{2})^{2}}$ </td></tr><tr><td>11</td><td>tsh at</td><td> $\\frac{2as}{(s^{2}-a^{2})^{2}}$ </td></tr><tr><td>12</td><td>tchat</td><td> $\\frac{s^{2}+a^{2}}{(s^{2}-a^{2})^{2}}$ </td></tr><tr><td>13</td><td> $t^{m}\\sin at\\quad(m>-1)$ </td><td> $\\frac{\\Gamma(m+1)\\left[(s+ia)^{m+1}-(s-ia)^{m+1}\\right]}{2i(s^{2}+a^{2})^{m+1}}$ </td></tr><tr><td>14</td><td> $t^{m}\\cos at\\quad(m>-1)$ </td><td> $\\frac{\\Gamma(m+1)\\left[(s+ia)^{m+1}+(s-ia)^{m+1}\\right]}{2(s^{2}+a^{2})^{m+1}}$ </td></tr><tr><td>15</td><td> $e^{-b} \\sin at$ </td><td> $\\frac{a}{(s+b)^{2}+a^{2}}$ </td></tr><tr><td>16</td><td> $e^{-b} \\cos at$ </td><td> $\\frac{s+b}{(s+b)^{2}+a^{2}}$ </td></tr><tr><td>17</td><td> $e^{-b} \\sin(at+c)$ </td><td> $\\frac{(s+b)\\sin c+a\\cos c}{(s+b)^{2}+a^{2}}$ </td></tr><tr><td>18</td><td> $\\sin^{2}t$ </td><td> $\\frac{1}{2}\\left(\\frac{1}{s}-\\frac{s}{s^{2}+4}\\right)$ </td></tr><tr><td>19</td><td> $\\cos^{2}t$ </td><td> $\\frac{1}{2}\\left(\\frac{1}{s}+\\frac{s}{s^{2}+4}\\right)$ </td></tr></table>",
+        "bbox": [
+            68,
+            127,
+            936,
+            865
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "page_number",
+        "text": "197",
+        "bbox": [
+            882,
+            954,
+            920,
+            971
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "header",
+        "text": "附录 傅氏变换与拉氏变换简表",
+        "bbox": [
+            356,
+            43,
+            650,
+            60
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            870,
+            31,
+            934,
+            66
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "table",
+        "img_path": "images/3bc32086c458284433cd7d41859f0f58d22a16cc8a065a6cdf3b452818d47200.jpg",
+        "table_caption": [
+            "附表 2"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=\"2\">序号</td><td> $f(t)=\\mathcal{L}^{-1}[F(s)]$ </td><td> $F(s)=\\mathcal{L}[f(t)]$ </td></tr><tr><td>一般函数 $f(t)$ </td><td> $F(s)=\\int_{0}^{\\infty}f(t)e^{-st}dt$ </td></tr><tr><td>20</td><td> $\\sin at\\sin bt$ </td><td> $\\frac{2abs}{[s^{2}+(a+b)^{2}][s^{2}+(a-b)^{2}]}$ </td></tr><tr><td>21</td><td> $e^{at}-e^{bt}$ </td><td> $\\frac{a-b}{(s-a)(s-b)}$ </td></tr><tr><td>22</td><td> $ae^{at}-be^{bt}$ </td><td> $\\frac{(a-b)s}{(s-a)(s-b)}$ </td></tr><tr><td>23</td><td> $\\frac{1}{a}\\sin at-\\frac{1}{b}\\sin bt$ </td><td> $\\frac{b^{2}-a^{2}}{(s^{2}+a^{2})(s^{2}+b^{2})}$ </td></tr><tr><td>24</td><td> $\\cos at-\\cos bt$ </td><td> $\\frac{(b^{2}-a^{2})s}{(s^{2}+a^{2})(s^{2}+b^{2})}$ </td></tr><tr><td>25</td><td> $\\frac{1}{a^{2}}(1-\\cos at)$ </td><td> $\\frac{1}{s(s^{2}+a^{2})}$ </td></tr><tr><td>26</td><td> $\\frac{(at-\\sin at)}{a^{3}}$ </td><td> $\\frac{1}{s^{2}(s^{2}+a^{2})}$ </td></tr><tr><td>27</td><td> $\\frac{1}{a^{4}}\\left(\\frac{1}{2}a^{2}t^{2}+\\cos at-1\\right)$ </td><td> $\\frac{1}{s^{3}(s^{2}+a^{2})}$ </td></tr><tr><td>28</td><td> $\\frac{1}{a^{4}}\\left(-\\frac{1}{2}a^{2}t^{2}+\\text{ch at}-1\\right)$ </td><td> $\\frac{1}{s^{3}(s^{2}-a^{2})}$ </td></tr><tr><td>29</td><td> $\\frac{1}{2a^{3}}(\\sin at-at\\cos at)$ </td><td> $\\frac{1}{(s^{2}+a^{2})^{2}}$ </td></tr><tr><td>30</td><td> $\\frac{1}{2a}(\\sin at+at\\cos at)$ </td><td> $\\frac{s^{2}}{(s^{2}+a^{2})^{2}}$ </td></tr><tr><td>31</td><td> $(1-at)e^{-t}$ </td><td> $\\frac{s}{(s+a)^{2}}$ </td></tr><tr><td>32</td><td> $\\left(t-\\frac{a}{2}t^{2}\\right)e^{-at}$ </td><td> $\\frac{s}{(s+a)^{3}}$ </td></tr><tr><td>33</td><td> $\\frac{1}{a}(1-e^{-at})$ </td><td> $\\frac{1}{s(s+a)}$ </td></tr><tr><td>34</td><td> $\\frac{1}{ab}+\\frac{1}{b-a}\\left(\\frac{e^{-bt}}{b}-\\frac{e^{-at}}{a}\\right)$ </td><td> $\\frac{1}{s(s+a)(s+b)}$ </td></tr><tr><td>35</td><td> $\\sin at\\ ch\\ at-\\cos at\\ sh\\ at$ </td><td> $\\frac{4a^{3}}{s^{4}+4a^{4}}$ </td></tr><tr><td>36</td><td> $\\frac{1}{2a^{3}}(\\text{sh }at-\\text{sin }at)$ </td><td> $\\frac{1}{s^{4}-a^{4}}$ </td></tr><tr><td>37</td><td> $\\frac{1}{2a^{2}}(\\text{ch }at-\\text{cos }at)$ </td><td> $\\frac{s}{s^{4}-a^{4}}$ </td></tr></table>",
+        "bbox": [
+            56,
+            101,
+            920,
+            927
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            56,
+            27,
+            117,
+            60
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "复变函数与积分变换(第2版)",
+        "bbox": [
+            351,
+            40,
+            625,
+            56
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "page_number",
+        "text": "198",
+        "bbox": [
+            74,
+            950,
+            113,
+            966
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "table",
+        "img_path": "images/4eb2497887f85f3a517ecf175961d4543d9d1a71b0c8becbbac52b8ee810c957.jpg",
+        "table_caption": [
+            "附表 2"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=\"2\">序号</td><td> $f(t)=\\mathcal{D}^{-1}[F(s)]$ </td><td> $F(s)=\\mathcal{D}[f(t)]$ </td></tr><tr><td>一般函数  $f(t)$ </td><td> $F(s)=\\int_{0}^{\\infty}f(t)e^{-st}dt$ </td></tr><tr><td>38</td><td> $\\frac{1}{\\sqrt{\\pi t}}$ </td><td> $\\frac{1}{\\sqrt{s}}$ </td></tr><tr><td>39</td><td> $\\frac{2\\sqrt{t}}{\\sqrt{\\pi}}$ </td><td> $\\frac{1}{s\\sqrt{s}}$ </td></tr><tr><td>40</td><td> $\\frac{1}{\\sqrt{\\pi t}}e^{at}(1+2at)$ </td><td> $\\frac{s}{(s-a)\\sqrt{s-a}}$ </td></tr><tr><td>41</td><td> $\\frac{1}{2\\sqrt{\\pi t^{3}}} (e^{bt}-e^{at})$ </td><td> $\\sqrt{s-a}-\\sqrt{s-b}$ </td></tr><tr><td>42</td><td> $\\frac{1}{\\sqrt{\\pi t}}\\cos(2\\sqrt{at})$ </td><td> $\\frac{e^{-a/s}}{\\sqrt{s}}$ </td></tr><tr><td>43</td><td> $\\frac{1}{\\sqrt{\\pi t}}\\text{ch}(2\\sqrt{at})$ </td><td> $\\frac{e^{a/s}}{\\sqrt{s}}$ </td></tr><tr><td>44</td><td> $\\frac{\\sin(2\\sqrt{at})}{\\sqrt{\\pi t}}$ </td><td> $\\frac{e^{-a/s}}{s\\sqrt{s}}$ </td></tr><tr><td>45</td><td> $\\frac{\\text{sh}(2\\sqrt{at})}{\\sqrt{\\pi t}}$ </td><td> $\\frac{e^{a/s}}{s\\sqrt{s}}$ </td></tr><tr><td>46</td><td> $\\frac{1}{t}(e^{bt}-e^{at})$ </td><td> $\\ln \\frac{s-a}{s-b}$ </td></tr><tr><td>47</td><td> $\\frac{2}{t}(\\text{sh at})$ </td><td> $\\ln \\frac{s+a}{s-a}$ </td></tr><tr><td>48</td><td> $\\frac{2}{t}(1-\\cos at)$ </td><td> $\\ln \\frac{s^{2}+a^{2}}{s^{2}}$ </td></tr><tr><td>49</td><td> $\\frac{2}{t}(1-\\text{ch at})$ </td><td> $\\ln \\frac{s^{2}-a^{2}}{s^{2}}$ </td></tr><tr><td>50</td><td> $\\frac{1}{t}\\sin at$ </td><td> $\\frac{\\pi}{2}-\\arctan \\frac{s}{a}$ </td></tr><tr><td>51</td><td> $\\frac{1}{t}(\\text{ch at}-\\cos bt)$ </td><td> $\\ln \\sqrt{\\frac{s^{2}+b^{2}}{s^{2}-a^{2}}}$ </td></tr><tr><td>52</td><td> $\\frac{1}{\\pi t}\\sin(2a\\sqrt{t})$ </td><td> $\\text{erf}\\left(\\frac{a}{\\sqrt{s}}\\right)^{(1)}$ </td></tr><tr><td>53</td><td> $\\frac{1}{\\sqrt{\\pi t}}e^{-2a\\sqrt{t}}$ </td><td> $\\frac{1}{\\sqrt{s}}e^{a^{2}/s}\\text{erfc}\\left(\\frac{a}{\\sqrt{s}}\\right)^{(2)}$ </td></tr><tr><td>54</td><td> $\\text{erfc}\\left(\\frac{a}{2\\sqrt{t}}\\right)$ </td><td> $\\frac{1}{s}e^{-a\\sqrt{s}}$ </td></tr><tr><td>55</td><td> $\\text{erf}\\left(\\frac{t}{2a}\\right)$ </td><td> $\\frac{1}{s}e^{a^{2}s^{2}}\\text{erfc}(as)$ </td></tr></table>",
+        "bbox": [
+            68,
+            107,
+            936,
+            930
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "page_number",
+        "text": "199",
+        "bbox": [
+            884,
+            951,
+            920,
+            969
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "header",
+        "text": "附录 傅氏变换与拉氏变换简表",
+        "bbox": [
+            353,
+            43,
+            646,
+            60
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            870,
+            30,
+            931,
+            65
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "table",
+        "img_path": "images/b2929ad51b0d6bfd57c111385a3705dfa36d15958420d8b6a15482083688b454.jpg",
+        "table_caption": [
+            "附表 2"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=\"2\">序号</td><td> $f(t) = \\mathcal{L}^{-1}[F(s)]$ </td><td> $F(s) = \\mathcal{L}[f(t)]$ </td></tr><tr><td>一般函数  $f(t)$ </td><td> $F(s) = \\int_{0}^{\\infty} f(t) e^{-st} dt$ </td></tr><tr><td>56</td><td> $\\frac{1}{\\sqrt{\\pi t}} e^{-2\\sqrt{at}}$ </td><td> $\\frac{1}{\\sqrt{s}} e^{a/s} \\operatorname{erfc}\\left( \\sqrt{\\frac{a}{s}} \\right)$ </td></tr><tr><td>57</td><td> $\\frac{1}{\\sqrt{\\pi(t+a)}}$ </td><td> $\\frac{1}{\\sqrt{s}} e^{as} \\operatorname{erfc}(\\sqrt{as})$ </td></tr><tr><td>58</td><td> $\\frac{1}{\\sqrt{a}} \\operatorname{erf}(\\sqrt{at})$ </td><td> $\\frac{1}{s \\sqrt{s+a}}$ </td></tr><tr><td>59</td><td> $\\frac{1}{\\sqrt{a}} e^{at} \\operatorname{erf}(\\sqrt{at})$ </td><td> $\\frac{1}{(s-a)\\sqrt{s}}$ </td></tr><tr><td>60</td><td> $u(t)$ </td><td> $\\frac{1}{s}$ </td></tr><tr><td>61</td><td> $tu(t)$ </td><td> $\\frac{1}{s^2}$ </td></tr><tr><td>62</td><td> $t^m u(t), (m > -1)$ </td><td> $\\frac{\\Gamma(m+1)}{s^{m+1}}$ </td></tr><tr><td>63</td><td> $\\delta(t)$ </td><td>1</td></tr><tr><td>64</td><td> $\\delta'(t)$ </td><td> $s$ </td></tr><tr><td>65</td><td> $\\text{sgn } t$ </td><td> $\\frac{1}{s}$ </td></tr><tr><td>66</td><td> $J_0(at)^{\\text{2}}$ </td><td> $\\frac{1}{\\sqrt{s^2 + a^2}}$ </td></tr><tr><td>67</td><td> $I_0(at)$ </td><td> $\\frac{1}{\\sqrt{s^2 - a^2}}$ </td></tr><tr><td>68</td><td> $J_0(2\\sqrt{at})$ </td><td> $\\frac{1}{s} e^{-a/s}$ </td></tr><tr><td>69</td><td> $I_0(at)e^{-bt}$ </td><td> $\\frac{1}{\\sqrt{(s+b)^2 - a^2}}$ </td></tr><tr><td>70</td><td> $tJ_0(at)$ </td><td> $\\frac{s}{(s^2 + a^2)^{3/2}}$ </td></tr></table>",
+        "bbox": [
+            49,
+            101,
+            913,
+            890
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            49,
+            27,
+            111,
+            60
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "header",
+        "text": "复变函数与积分变换(第2版)",
+        "bbox": [
+            344,
+            40,
+            616,
+            56
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "page_number",
+        "text": "200",
+        "bbox": [
+            68,
+            950,
+            106,
+            965
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "table",
+        "img_path": "images/d3cc2c8062dfd96b29b5a06eae0cbc742fcb4521829ac4ba9e1e1e276ec8a8a7.jpg",
+        "table_caption": [
+            "附表 2"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=\"2\">序号</td><td> $f(t)=\\mathcal{L}^{-1}[F(s)]$ </td><td> $F(s)=\\mathcal{L}[f(t)]$ </td></tr><tr><td>一般函数 $f(t)$ </td><td> $F(s)=\\int_{0}^{\\infty}f(t)e^{-st}dt$ </td></tr><tr><td>71</td><td> $tI_{0}(at)$ </td><td> $\\frac{s}{(s^{2}-a^{2})^{3/2}}$ </td></tr><tr><td>72</td><td> $J_{0}(a\\sqrt{t(t+2b)})$ </td><td> $\\frac{1}{\\sqrt{s^{2}+a^{2}}}e^{b(s-\\sqrt{s^{2}+a^{2}})}$ </td></tr></table>",
+        "bbox": [
+            72,
+            107,
+            936,
+            266
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "① $\\operatorname{erf}(x) = \\frac{2}{\\sqrt{\\pi}}\\int_{0}^{x}\\mathrm{e}^{-t^2}\\mathrm{d}t$ 称为误差函数.",
+        "bbox": [
+            106,
+            272,
+            428,
+            301
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "② $\\operatorname{erfc}(x) = 1 - \\operatorname{erf}(x) = \\frac{2}{\\sqrt{\\pi}}\\int_{x}^{+\\infty}\\mathrm{e}^{-t^2}\\mathrm{d}t$ 称为余误差函数.",
+        "bbox": [
+            106,
+            309,
+            575,
+            339
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "③ $\\ln(x)=\\mathrm{i}^{-n}\\mathrm{J}_{n}(\\mathrm{i}x)$ . $J_{n}$ 称为第一类 n 阶贝塞尔 (Bessel) 函数, $\\ln(x)$ 称为第一类 n 阶修正的贝塞尔函数, 或称为虚宗量的贝塞尔函数.",
+        "bbox": [
+            106,
+            345,
+            938,
+            380
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "header",
+        "text": "附录 傅氏变换与拉氏变换简表",
+        "bbox": [
+            358,
+            43,
+            650,
+            60
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            873,
+            30,
+            934,
+            65
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "page_number",
+        "text": "201",
+        "bbox": [
+            886,
+            951,
+            922,
+            968
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "参考文献",
+        "text_level": 2,
+        "bbox": [
+            392,
+            121,
+            566,
+            153
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "ref_text",
+        "text": "[1] 余家荣. 复变函数[M]. 3版. 北京：高等教育出版社，2000.",
+        "bbox": [
+            45,
+            198,
+            716,
+            219
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "ref_text",
+        "text": "[2] 北京大学数学分析与函数论教研室. 复变函数论 [M]. 北京: 人民教育出版社, 1961.",
+        "bbox": [
+            47,
+            221,
+            911,
+            265
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "ref_text",
+        "text": "[3] 南京工业学院数学教研组. 积分变换 [M]. 北京: 高等教育出版社, 1981.",
+        "bbox": [
+            47,
+            269,
+            843,
+            290
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "ref_text",
+        "text": "[4] 闻国椿, 殷尉萍. 复变函数的应用 [M]. 北京: 首都师范大学出版社, 1999.",
+        "bbox": [
+            47,
+            293,
+            854,
+            313
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "ref_text",
+        "text": "[5] 西安交通大学高等数学教研室. 工科数学: 复变函数 [M]. 北京: 高等教育出版社, 1996.",
+        "bbox": [
+            47,
+            316,
+            911,
+            360
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "ref_text",
+        "text": "[6] 李锐夫, 等. 复变函数续论 [M]. 北京: 高等教育出版社, 1988.",
+        "bbox": [
+            47,
+            363,
+            736,
+            386
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "ref_text",
+        "text": "[7] 李忠. 复变函数[M]. 北京：高等教育出版社，2011.",
+        "bbox": [
+            47,
+            387,
+            630,
+            409
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "ref_text",
+        "text": "[8] 高宗升. 滕岩梅. 复变函数与积分变换 [M]. 北京: 北京航空航天大学出版社, 2006.",
+        "bbox": [
+            49,
+            412,
+            913,
+            454
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "ref_text",
+        "text": "[9] Saff E B, Snider A D. Fundamentals of Complex Analysis with Application to Engineering and Science[M]. 3 ed. New Jersey: Pearson Education, Inc, 2003.",
+        "bbox": [
+            49,
+            459,
+            913,
+            504
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "ref_text",
+        "text": "[10] Ahlfors L V. Complex Analysis[M]. 3 ed. New York: McGraw-Hill, 1979.",
+        "bbox": [
+            49,
+            507,
+            909,
+            528
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "ref_text",
+        "text": "[11] Brown J W, Churchill R V. Complex Analysis and Applications[M]. 7 ed. Beijing: China Machine Press, 2004.",
+        "bbox": [
+            49,
+            531,
+            909,
+            575
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "page_number",
+        "text": "202",
+        "bbox": [
+            65,
+            950,
+            104,
+            966
+        ],
+        "page_idx": 13
+    }
+]
